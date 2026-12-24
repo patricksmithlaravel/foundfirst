@@ -1,0 +1,29 @@
+{
+  "name": "foundfirst",
+  "version": "0.1.0",
+  "description": "Ask questions about a folder of documents. The search runs on your computer first, so the model usually answers in one or two calls.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" },
+    "./package.json": "./package.json"
+  },
+  "bin": { "foundfirst": "dist/cli.js" },
+  "files": ["dist", "THIRD_PARTY_NOTICES.md"],
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "prepare": "tsup"
+  },
+  "keywords": ["question-answering", "documents", "search", "retrieval", "rag", "markdown", "cli", "claude"],
+  "license": "MIT",
+  "author": "Patrick Zweil",
+  "repository": { "type": "git", "url": "git+https://github.com/patricksmithlaravel/foundfirst.git" },
+  "homepage": "https://github.com/patricksmithlaravel/foundfirst#readme",
+  "bugs": { "url": "https://github.com/patricksmithlaravel/foundfirst/issues" },
+  "engines": { "node": ">=22" },
+  "dependencies": { "@anthropic-ai/claude-agent-sdk": "^0.3.163" },
+  "devDependencies": { "@types/node": "^22.0.0", "tsup": "^8.0.0", "typescript": "^5.9.3", "vitest": "^4.0.0" }
+}
