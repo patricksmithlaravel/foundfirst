@@ -80,12 +80,14 @@ I compared FoundFirst with Claude alone, which had the same model and effort plu
   <img src="assets/results-light.svg" alt="Bar chart of cost and time per question on four sets of questions with Sonnet 5.6. FoundFirst is cheaper and faster on all four. The table below has the values." width="100%">
 </picture>
 
-| Questions, with Sonnet 5.6 | FoundFirst: right | Cost | Time | Claude alone: right | Cost | Time |
-|---|---|---|---|---|---|---|
-| Three bundled files, 16 | 16 | $0.023 | 4.3 s | 16 | $0.043 | 5.8 s |
-| Accident reports, 40 unseen | 40 | $0.024 | 4.1 s | 40 | $0.046 | 9.2 s |
-| Leisure centres, 40 unseen | 38 | $0.053 | 8.7 s | 40 | $0.091 | 9.7 s |
-| Fruit growers, 40 unseen | 37 | $0.056 | 8.9 s | 40 | $0.063 | 11.3 s |
+The table gives FoundFirst first and Claude alone second, both with Sonnet 5.6.
+
+| Documents | Questions | Right | Cost | Time |
+|---|---|---|---|---|
+| Three bundled files | 16 | 16 vs 16 | $0.023 vs $0.043 | 4.3 s vs 5.8 s |
+| Accident reports | 40, unseen | 40 vs 40 | $0.024 vs $0.046 | 4.1 s vs 9.2 s |
+| Leisure centres | 40, unseen | 38 vs 40 | $0.053 vs $0.091 | 8.7 s vs 9.7 s |
+| Fruit growers | 40, unseen | 37 vs 40 | $0.056 vs $0.063 | 8.9 s vs 11.3 s |
 
 Claude alone was more accurate on the unseen questions, with 120 right against 115. FoundFirst lost its five on the two collections full of messy tables. I fixed some of the causes afterwards.
 
