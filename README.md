@@ -1,21 +1,27 @@
-# FoundFirst
+<div align="center">
 
-Ask questions about a folder of documents. Nothing to build first.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="FoundFirst: ask your documents. Your computer searches, then the model answers." width="100%">
+</picture>
 
-```bash
-foundfirst "What was the part number of the new impeller?" --dir ./documents
-```
+[![Tests](https://github.com/patricksmithlaravel/foundfirst/actions/workflows/test.yml/badge.svg)](https://github.com/patricksmithlaravel/foundfirst/actions/workflows/test.yml)
+[![MIT licence](https://img.shields.io/badge/licence-MIT-1d2433)](LICENSE)
+[![Node 22 or newer](https://img.shields.io/badge/node-22%2B-1d2433)](package.json)
 
-FoundFirst searches the files on your computer, then sends the model your question together with the best passages. Most answers take one or two model calls, where an agent that opens the files itself usually needs three or four. That makes it faster and cheaper.
+[Install](#install) · [Use](#use) · [How it works](#how-it-works) · [Results](#results) · [Limits](#limits)
 
-- **No build step.** No index, embeddings or database. Change a file and ask again.
-- **Answers cite their files**, and a cited file that does not exist is caught and corrected.
-- **"Not recorded" is not accepted too early.** The model has to search before it may say so.
-- **Counts and totals over many similar documents** are worked out by code, not by the model.
+</div>
+
+FoundFirst answers questions about a folder of documents. It searches the files on your computer, then sends the model your question with the best passages. There is no index to build, so you can change a file and ask again.
+
+An agent that opens the files itself usually needs three or four model calls for an answer. FoundFirst usually needs one or two, so it costs less and answers sooner.
+
+![A terminal. The question is why the crane was out of use in May and what fixed it. The answer draws on two files and names both.](assets/example.svg)
 
 ## Install
 
-You need Node.js 22 or newer, and either a [Claude Code](https://claude.com/claude-code) login on your computer or an `ANTHROPIC_API_KEY`. Every question uses your Claude plan or API credit.
+You need Node.js 22 or newer, and either a [Claude Code](https://claude.com/claude-code) login on your computer or an `ANTHROPIC_API_KEY`. Each question uses your Claude plan or API credit.
 
 ```bash
 git clone https://github.com/patricksmithlaravel/foundfirst.git
@@ -24,21 +30,23 @@ npm install
 npm link
 ```
 
-## Use
+Try it on the four example files. One of them changes a price that another one gives:
 
 ```bash
-foundfirst "How long do we keep lost property?"
+foundfirst "What does a night cost for a visiting boat in July?" --dir examples/harbour
 ```
 
-It reads the Markdown and text files (`.md`, `.markdown`, `.txt`) in the current folder and its subfolders. Hidden files, symbolic links and `node_modules` are left out. Convert PDF and Word files to text first.
+## Use
 
-| Option | |
+FoundFirst reads the Markdown and text files (`.md`, `.markdown`, `.txt`) in the current folder and its subfolders. It leaves out hidden files, symbolic links and `node_modules`. Convert PDF and Word files to text first.
+
+| Option | What it does |
 |---|---|
-| `-d`, `--dir <folder>` | Folder with the documents |
-| `-m`, `--model <id>` | Claude model ID. Default: `FOUNDFIRST_MODEL`, or `claude-sonnet-5-6` |
-| `-q`, `--quiet` | Print only the answer |
+| `-d`, `--dir <folder>` | Reads another folder |
+| `-m`, `--model <id>` | Uses another Claude model. The default is `FOUNDFIRST_MODEL`, or `claude-sonnet-5-6` |
+| `-q`, `--quiet` | Prints only the answer |
 
-From code:
+You can also call it from code:
 
 ```ts
 import { ask } from "foundfirst";
@@ -46,57 +54,62 @@ import { ask } from "foundfirst";
 const answer = await ask("How long do we keep lost property?", "./documents");
 ```
 
-`ask` also takes an array of `{ file, text }` in place of a folder, and `model` can be a function, so you can put any other model behind it. Only Claude models have been tested.
+`ask` takes an array of `{ file, text }` in place of a folder. Pass a function as `model` to use a model from another provider. I have only tested Claude models.
 
 ## How it works
 
-1. **Read.** All documents are read from disk. Up to 40,000 characters together, they are sent whole and the search is skipped.
-2. **Search, on your computer.** Telling words and names are taken from the question. Passages are ranked by word overlap (BM25), and lines with those words are collected.
-3. **Tabulate, on your computer.** If many documents share a layout or hold similar tables, their facts are put in a table that code can filter, count and add up.
-4. **Ask once.** The question goes to the model with what was found, at low effort and without tools.
-5. **Look further if needed.** The model can reply with a search, a table query or documents to read instead of an answer. Your computer runs it and asks again, up to four times.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/how-it-works-dark.svg">
+  <img src="assets/how-it-works-light.svg" alt="Your computer finds the best passages in your folder and sends them to the model with the question. The model can ask for more, up to four times. The answer names the files it used." width="100%">
+</picture>
 
-## What was measured
+1. FoundFirst reads every document. If they come to 40,000 characters or less together, it sends them whole and skips the search.
+2. It takes the telling words and names from your question, ranks passages by word overlap (BM25), and collects the lines that contain those words.
+3. If many documents share a layout or hold similar tables, it puts their facts in one table. Code then does the filtering, counting and adding up.
+4. It sends the question and what it found to the model, at low effort and without tools.
+5. The model answers, or replies with a search, a table query or the documents it wants to read. Your computer runs that and asks again.
 
-Average per question, against Claude alone: the same model at low effort with tools to read and search the files. Two sets of questions, each asked once.
+Two checks run on the answer. The model may not say that something isn't recorded until it has searched for it. If it cites a file that doesn't exist, FoundFirst asks it for the right name and corrects the answer.
 
-| | Right | Cost | Time |
-|---|---|---|---|
-| **16 questions, 3 files, Sonnet 5.6** | | | |
-| FoundFirst | 16 | $0.023 | 4.3 s |
-| Claude alone | 16 | $0.043 | 5.8 s |
-| **The same, Sonnet 5.5** | | | |
-| FoundFirst | 16 | $0.015 | 2.4 s |
-| Claude alone | 14 | $0.035 | 7.9 s |
-| **120 unseen questions, 3 collections, Sonnet 5.6** | | | |
-| FoundFirst | 115 | $0.024 to $0.056 | 4.1 to 8.9 s |
-| Claude alone | 120 | $0.046 to $0.091 | 9.2 to 11.3 s |
+## Results
 
-Please read these with care:
+I compared FoundFirst with Claude alone, which had the same model and effort plus tools to read and search the files. Every question was asked once.
 
-- **Claude alone was more accurate on the unseen questions**, mostly on collections of messy tables. Some of those faults were fixed afterwards.
-- The 16 questions were not new to the tool: their set had been used to find and fix faults.
-- The figures were measured on the code FoundFirst was taken from. Its search gives the same results, but the figures were not measured again here. The test documents are not included.
-- Costs are calculated from token use, with cached text at the 5-minute price. Your costs will differ.
-- It has not been compared with other document search tools.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/results-dark.svg">
+  <img src="assets/results-light.svg" alt="Bar chart of cost and time per question on four sets of questions with Sonnet 5.6. FoundFirst is cheaper and faster on all four. The table below has the values." width="100%">
+</picture>
+
+| Questions, with Sonnet 5.6 | FoundFirst: right | Cost | Time | Claude alone: right | Cost | Time |
+|---|---|---|---|---|---|---|
+| Three bundled files, 16 | 16 | $0.023 | 4.3 s | 16 | $0.043 | 5.8 s |
+| Accident reports, 40 unseen | 40 | $0.024 | 4.1 s | 40 | $0.046 | 9.2 s |
+| Leisure centres, 40 unseen | 38 | $0.053 | 8.7 s | 40 | $0.091 | 9.7 s |
+| Fruit growers, 40 unseen | 37 | $0.056 | 8.9 s | 40 | $0.063 | 11.3 s |
+
+Claude alone was more accurate on the unseen questions, with 120 right against 115. FoundFirst lost its five on the two collections full of messy tables. I fixed some of the causes afterwards.
+
+The 16 questions on the bundled files were not new to FoundFirst, because I had used their set to find faults. With Sonnet 5.5 it got all 16 right at $0.015 and 2.4 s each. Claude alone got 14, at $0.035 and 7.9 s.
+
+I measured all this on the code FoundFirst was taken from. The search returns the same results here, but I have not repeated the cost and time measurements. Costs are calculated from token use, with cached text at the 5-minute price. The test documents are not in this repository, and I have not compared FoundFirst with other document search tools.
 
 ## Limits
 
-- It matches words, not meaning. A question worded very differently from the documents, or in another language, may need extra searches or miss something. Some of the word handling is made for English.
-- A file that bundles many documents can lead to the wrong one being named, because a file is introduced by its beginning. Separate files work better.
-- Tables that are laid out very differently are not joined.
-- Every question reads all the files again, so very large collections take longer to search.
+- The search matches words and does not know synonyms. A question worded very differently from the documents, or in another language, may take extra calls or miss something. Some of the word handling only suits English.
+- When one file bundles many documents, the answer can name the wrong one, because FoundFirst introduces a file by its first lines. Separate files work better.
+- Tables with very different layouts are not joined.
+- FoundFirst reads all files again for every question, so a very large collection takes longer.
 
 ## Privacy
 
-The search runs on your computer, but the passages it finds, and any documents the model asks to read, are sent to the model's provider. Small collections are sent whole. Do not use it on documents you may not share with them.
+The passages FoundFirst finds, and any documents the model asks to read, go to the model's provider. Small collections go there whole. Leave out documents you may not share with that provider.
 
 ## Dedication
 
-FoundFirst is dedicated to [Atomic Strata](https://github.com/atomicstrata) and the LLM Wiki team, whose [llm-wiki-compiler](https://github.com/atomicstrata/llm-wiki-compiler) inspired it. FoundFirst began as an experiment inside a copy of their project. If you want your documents turned into a lasting, linked wiki rather than single answers, use theirs.
+FoundFirst is dedicated to [Atomic Strata](https://github.com/atomicstrata) and the LLM Wiki team. Their [llm-wiki-compiler](https://github.com/atomicstrata/llm-wiki-compiler) inspired it, and FoundFirst began as an experiment inside a copy of their project. If you want your documents turned into a linked wiki that you can browse and keep, use theirs.
 
-FoundFirst is an independent project and is not affiliated with or endorsed by Atomic Strata.
+FoundFirst is independent of Atomic Strata, who have not endorsed it.
 
 ## Licence
 
-[MIT](LICENSE), copyright Patrick Zweil. Parts derived from llm-wiki-compiler are covered by its own MIT notice, in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+[MIT](LICENSE), copyright Patrick Zweil. The parts derived from llm-wiki-compiler carry their own MIT notice in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

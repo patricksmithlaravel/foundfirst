@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 250" width="960" height="250" role="img" aria-label="Your computer finds the best passages in your folder and sends them to the model with the question. The answer names the files it used.">
+<title>Your computer finds the best passages in your folder and sends them to the model with the question. The answer names the files it used.</title>
+<rect x="1" y="1" width="208" height="150" rx="12" fill="#fbf8f1" stroke="#e3dccb" stroke-width="1.5"/>
+<text x="105" y="182" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="650" fill="#1d2433" text-anchor="middle" >Your folder</text>
+<text x="105" y="205" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c6373" text-anchor="middle" >Markdown and text files</text>
+<rect x="251" y="1" width="208" height="150" rx="12" fill="#fbf8f1" stroke="#e3dccb" stroke-width="1.5"/>
+<text x="355" y="182" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="650" fill="#1d2433" text-anchor="middle" >Your computer</text>
+<text x="355" y="205" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c6373" text-anchor="middle" >Finds the best passages</text>
+<rect x="501" y="1" width="208" height="150" rx="12" fill="#fbf8f1" stroke="#e3dccb" stroke-width="1.5"/>
+<text x="605" y="182" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="650" fill="#1d2433" text-anchor="middle" >The model</text>
+<text x="605" y="205" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c6373" text-anchor="middle" >Gets them with the question</text>
+<rect x="751" y="1" width="208" height="150" rx="12" fill="#fbf8f1" stroke="#e3dccb" stroke-width="1.5"/>
+<text x="855" y="182" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="650" fill="#1d2433" text-anchor="middle" >The answer</text>
+<text x="855" y="205" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c6373" text-anchor="middle" >Names the files it used</text>
+<path d="M217 76H243 M236 71L243 76L236 81" fill="none" stroke="#5c6373" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M467 64H493 M486 59L493 64L486 69" fill="none" stroke="#5c6373" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M493 90H467 M474 85L467 90L474 95" fill="none" stroke="#5c6373" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M717 76H743 M736 71L743 76L736 81" fill="none" stroke="#5c6373" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="46" y="34" width="66" height="78" rx="4" fill="#ffffff" stroke="#e3dccb" stroke-width="1.5"/>
+<rect x="54" y="46" width="44" height="4" rx="2" fill="#d9d3c4" />
+<rect x="54" y="57" width="50" height="4" rx="2" fill="#d9d3c4" />
+<rect x="54" y="68" width="38" height="4" rx="2" fill="#d9d3c4" />
+<rect x="54" y="79" width="48" height="4" rx="2" fill="#d9d3c4" />
+<rect x="72" y="44" width="66" height="78" rx="4" fill="#ffffff" stroke="#e3dccb" stroke-width="1.5"/>
+<rect x="80" y="56" width="44" height="4" rx="2" fill="#d9d3c4" />
+<rect x="80" y="67" width="50" height="4" rx="2" fill="#d9d3c4" />
+<rect x="80" y="78" width="38" height="4" rx="2" fill="#d9d3c4" />
+<rect x="80" y="89" width="48" height="4" rx="2" fill="#d9d3c4" />
+<rect x="98" y="54" width="66" height="78" rx="4" fill="#ffffff" stroke="#e3dccb" stroke-width="1.5"/>
+<rect x="106" y="66" width="44" height="4" rx="2" fill="#d9d3c4" />
+<rect x="106" y="77" width="50" height="4" rx="2" fill="#d9d3c4" />
+<rect x="106" y="88" width="38" height="4" rx="2" fill="#d9d3c4" />
+<rect x="106" y="99" width="48" height="4" rx="2" fill="#d9d3c4" />
+<rect x="290" y="30" width="118" height="5" rx="2.5" fill="#d9d3c4" />
+<rect x="290" y="44" width="130" height="5" rx="2.5" fill="#d9d3c4" />
+<rect x="284" y="54" width="142" height="13" rx="3" fill="#ffd34d" />
+<rect x="290" y="58" width="122" height="5" rx="2.5" fill="#1d2433" />
+<rect x="290" y="72" width="96" height="5" rx="2.5" fill="#d9d3c4" />
+<rect x="290" y="86" width="124" height="5" rx="2.5" fill="#d9d3c4" />
+<rect x="284" y="96" width="142" height="13" rx="3" fill="#ffd34d" />
+<rect x="290" y="100" width="104" height="5" rx="2.5" fill="#1d2433" />
+<rect x="290" y="114" width="110" height="5" rx="2.5" fill="#d9d3c4" />
+<path d="M555 34h100a10 10 0 0 1 10 10v44a10 10 0 0 1-10 10h-62l-18 18v-18h-20a10 10 0 0 1-10-10v-44a10 10 0 0 1 10-10z" fill="#ffffff" stroke="#e3dccb" stroke-width="1.5"/>
+<rect x="560" y="50" width="84" height="12" rx="3" fill="#ffd34d" />
+<rect x="560" y="69" width="68" height="12" rx="3" fill="#ffd34d" />
+<rect x="784" y="38" width="140" height="6" rx="3" fill="#1d2433" />
+<rect x="784" y="54" width="122" height="6" rx="3" fill="#1d2433" />
+<rect x="784" y="70" width="96" height="6" rx="3" fill="#1d2433" />
+<rect x="784" y="96" width="66" height="20" rx="10" fill="#ffffff" stroke="#e3dccb" stroke-width="1.5"/>
+<rect x="794" y="104" width="46" height="4" rx="2" fill="#5c6373" />
+<rect x="858" y="96" width="58" height="20" rx="10" fill="#ffffff" stroke="#e3dccb" stroke-width="1.5"/>
+<rect x="868" y="104" width="38" height="4" rx="2" fill="#5c6373" />
+<text x="480" y="238" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c6373" text-anchor="middle" >The model can ask for more, up to four times</text>
+</svg>

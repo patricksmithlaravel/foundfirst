@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 306" width="960" height="306" role="img" aria-label="Terminal: a question about why the crane was out of use, answered from two files that are named in the answer.">
+<title>Terminal: a question about why the crane was out of use, answered from two files that are named in the answer.</title>
+<rect x="0" y="0" width="960" height="306" rx="12" fill="#151a24" />
+<circle cx="24" cy="22" r="6" fill="#3a4456"/>
+<circle cx="44" cy="22" r="6" fill="#3a4456"/>
+<circle cx="64" cy="22" r="6" fill="#3a4456"/>
+<text x="28" y="70" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" xml:space="preserve"><tspan fill="#8f98a8">$ </tspan><tspan fill="#e8e6df">foundfirst "Why was the crane out of use in May, and what fixed it?"</tspan></text>
+<text x="28" y="96" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" xml:space="preserve"><tspan fill="#8f98a8">Searching 4 document(s).</tspan></text>
+<text x="28" y="148" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" xml:space="preserve"><tspan fill="#e8e6df">Jorn Falk stopped all lifts at the 20 May committee meeting until the brake pads were</tspan></text>
+<text x="28" y="174" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" xml:space="preserve"><tspan fill="#e8e6df">replaced </tspan><tspan fill="#ffd34d">[[meeting-2026-05-20.md]]</tspan><tspan fill="#e8e6df">. The problem had shown up on 19 May, when lifting</tspan></text>
+<text x="28" y="200" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" xml:space="preserve"><tspan fill="#e8e6df">Old Marit was slow and the brake was squealing </tspan><tspan fill="#ffd34d">[[crane-log.md]]</tspan><tspan fill="#e8e6df">.</tspan></text>
+<text x="28" y="252" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" xml:space="preserve"><tspan fill="#e8e6df">Replacing the brake pads (part BP-407) on 23 May fixed it </tspan><tspan fill="#ffd34d">[[crane-log.md]]</tspan><tspan fill="#e8e6df">. At the next</tspan></text>
+<text x="28" y="278" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" xml:space="preserve"><tspan fill="#e8e6df">logged lift, Tern on 8 June, the brake was quiet </tspan><tspan fill="#ffd34d">[[crane-log.md]]</tspan><tspan fill="#e8e6df">.</tspan></text>
+</svg>
