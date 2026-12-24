@@ -1,0 +1,2162 @@
+[
+ {
+  "id": "Q01",
+  "arm": "claude-alone",
+  "time": 1,
+  "answer": "You pay the first **£175 of each accidental damage claim** (`insurance-summary-2024.md`, \"Excess\"). This is separate from the excess for theft (£400) and for basement flood (£750).\n\n- **Loaned instruments:** the borrower pays the repair cost up to the excess, and you claim on the policy for anything above it (`Loans_Policy_v2_January_2024.md`, 5.2).\n- **Date caveat:** the summary covers policy HM/MI/20773 for 1 January to 31 December 2024. I found no renewal or later terms in the documents, so check the current excess with the broker, Pellow Strake. The summary also says the full policy wording decides any dispute.",
+  "ms": 6880,
+  "calls": 4,
+  "cost": 0.042076
+ },
+ {
+  "id": "Q01",
+  "arm": "claude-alone",
+  "time": 2,
+  "answer": "**£175 for each accidental damage claim**, according to the 2024 summary of cover (Harrowgrain Mutual, policy HM/MI/20773; `insurance-summary-2024.md`).\n\n- **This may be out of date.** That summary covers 1 January to 31 December 2024. I saw no renewal or later excess figure in my searches, so check the current amount with the broker, Pellow Strake.\n- **Instruments on loan:** the borrower pays the repair cost up to the excess, and anything above that is claimed on the policy (`Loans_Policy_v2_January_2024.md`, 5.2). So for a loaned instrument, we may not end up bearing the £175 ourselves.",
+  "ms": 6127,
+  "calls": 3,
+  "cost": 0.0272336
+ },
+ {
+  "id": "Q01",
+  "arm": "claude-alone",
+  "time": 3,
+  "answer": "**£175 per claim** for accidental damage, according to the 2024 summary of cover (`insurance-summary-2024.md`, Harrowgrain Mutual, policy HM/MI/20773). Theft is £400 and basement flooding £750.\n\n- **If the instrument is on loan:** the borrower pays the repair cost up to the excess, and anything above that is claimed on the policy (`Loans_Policy_v2_January_2024.md`, 5.2).\n- **Check it's still current:** that summary covers only 1 January to 31 December 2024. I found no renewal or later figure in my search, so confirm the present excess with the broker, Pellow Strake, before relying on it.",
+  "ms": 6599,
+  "calls": 3,
+  "cost": 0.039639
+ },
+ {
+  "id": "Q01",
+  "arm": "foundfirst",
+  "time": 1,
+  "answer": "**£175 for each accidental damage claim.** This is the excess, the first part of each claim, which the Library bears as policyholder [[insurance-summary-2024.md]].\n\nIf the instrument is out on loan, the Library's loans policy has the borrower pay the repair cost up to the excess, with anything above that claimed on the insurance. This applies to loans starting on or after 1 February 2024 [[Loans_Policy_v2_January_2024.md]].\n\nThe figure comes from the summary for the 1 January to 31 December 2024 policy period, and the full policy wording decides in any dispute. The documents I have seen don't show the terms for any later period.",
+  "ms": 4746,
+  "calls": 2,
+  "cost": 0.033111800000000004
+ },
+ {
+  "id": "Q01",
+  "arm": "foundfirst",
+  "time": 2,
+  "answer": "The borrower-independent answer is **£175 for each claim** for accidental damage. This is the excess, the first part of each claim, which the policyholder bears [[insurance-summary-2024.md]]. That is the 2024 policy (1 January to 31 December 2024), and neither endorsement changes this figure [[insurance-endorsement-1.md]], [[insurance-endorsement-2.md]].\n\nIf the instrument is on loan, the Loans Policy says the borrower pays the repair cost up to the excess, and anything above that is claimed on the policy [[Loans_Policy_v2_January_2024.md]].",
+  "ms": 3437,
+  "calls": 2,
+  "cost": 0.0286593
+ },
+ {
+  "id": "Q01",
+  "arm": "foundfirst",
+  "time": 3,
+  "answer": "**£175 for each claim** for accidental damage. This is the excess, and the insurer pays the rest of the repair [[insurance-summary-2024.md]]. The two later endorsements to the policy do not change this figure [[insurance-endorsement-1.md]], [[insurance-endorsement-2.md]].\n\nIf the instrument was on loan, the loans policy says the borrower pays the repair cost up to the excess, so the Library may recover that amount from them [[Loans_Policy_v2_January_2024.md]].\n\nThese terms are for the policy period 1 January to 31 December 2024. I saw nothing giving the excess for a later year.",
+  "ms": 4628,
+  "calls": 2,
+  "cost": 0.0316843
+ },
+ {
+  "id": "Q02",
+  "arm": "claude-alone",
+  "time": 1,
+  "answer": "**The stopcock is in the cupboard behind the tea bar, bottom left, behind the buckets. Turn it clockwise. It's stiff**, so give it some force (`open-day-plan.md`).",
+  "ms": 2799,
+  "calls": 2,
+  "cost": 0.0298379
+ },
+ {
+  "id": "Q02",
+  "arm": "claude-alone",
+  "time": 2,
+  "answer": "**The stopcock is in the cupboard behind the tea bar, bottom left, behind the buckets. Turn it clockwise. It is stiff** (`open-day-plan.md`).\n\nThat note is from the June 2024 open day plan for the Old Tannery, and I found no later mention of the stopcock in the documents.",
+  "ms": 5526,
+  "calls": 3,
+  "cost": 0.0424728
+ },
+ {
+  "id": "Q02",
+  "arm": "claude-alone",
+  "time": 3,
+  "answer": "**The stopcock is in the cupboard behind the tea bar, bottom left, behind the buckets. Turn it clockwise.** It is stiff, so use some force.\n\nThis comes from `open-day-plan.md`, the plan for the open day on 8 June 2024. I saw no newer location in my search, so if it isn't there, ring someone who knows the building. The plan says Dermot was to show everybody where it was.",
+  "ms": 5158,
+  "calls": 3,
+  "cost": 0.0363974
+ },
+ {
+  "id": "Q02",
+  "arm": "foundfirst",
+  "time": 1,
+  "answer": "**The stopcock is in the cupboard behind the tea bar, bottom left, behind the buckets. Turn it clockwise. It is stiff.** [[open-day-plan.md]]\n\nThis comes from the running plan for the open day on 8 June 2024. The same note says Dermot was to show everybody where it is that morning, so he is a good person to shout for. [[open-day-plan.md]]",
+  "ms": 3951,
+  "calls": 2,
+  "cost": 0.0331771
+ },
+ {
+  "id": "Q02",
+  "arm": "foundfirst",
+  "time": 2,
+  "answer": "**The stopcock is in the cupboard behind the tea bar, bottom left, behind the buckets. Turn it clockwise. It is stiff.** [[open-day-plan.md]]\n\nThis comes from the plan for the open day on 8 June 2024.",
+  "ms": 3395,
+  "calls": 2,
+  "cost": 0.0365796
+ },
+ {
+  "id": "Q02",
+  "arm": "foundfirst",
+  "time": 3,
+  "answer": "**The stopcock is in the cupboard behind the tea bar, bottom left, behind the buckets. Turn it clockwise. It is stiff.** [[open-day-plan.md]]",
+  "ms": 4225,
+  "calls": 2,
+  "cost": 0.0380171
+ },
+ {
+  "id": "Q03",
+  "arm": "claude-alone",
+  "time": 1,
+  "answer": "**Use hot hide glue, 192 gram strength.** A violin coming apart along its edge sounds like an open seam, which `workshop-handbook.md` (section \"Glue\") covers:\n\n- Mix 1 part glue to 1.8 parts water.\n- Hold it at 60 °C.\n- Throw the pot away after three days.\n\nDon't use white wood glue: the handbook says it \"never touches a string instrument in this workshop\".",
+  "ms": 4264,
+  "calls": 3,
+  "cost": 0.0201398
+ },
+ {
+  "id": "Q03",
+  "arm": "claude-alone",
+  "time": 2,
+  "answer": "Use **hot hide glue, 192 gram strength**, mixed 1 part glue to 1.8 parts water and held at 60 °C. Throw the pot away after three days. The handbook specifies this for open seams and anything else that may one day need taking apart again (`workshop-handbook.md`).\n\n**Don't use white wood glue.** It \"never touches a string instrument in this workshop\" (`workshop-handbook.md`).\n\nI've taken \"coming apart along its edge\" to mean an open seam. The bench log records violin seams as \"reglued\" (`Bench log Apr-Jun 2024 (Ines).md`). If it's a crack in the wood or a broken neck instead, it isn't the same job.",
+  "ms": 4336,
+  "calls": 3,
+  "cost": 0.019704799999999998
+ },
+ {
+  "id": "Q03",
+  "arm": "claude-alone",
+  "time": 3,
+  "answer": "Use **hot hide glue, 192 gram strength**, mixed 1 part glue to 1.8 parts water and held at 60 °C. Throw the pot away after three days.\n\n`workshop-handbook.md` gives this for open seams and anything else \"that somebody will one day have to take apart again\". It also says white wood glue never touches a string instrument in the workshop.\n\nThis assumes the edge coming apart is an open seam. If it's a crack or a broken part instead, that line of the handbook may not apply.",
+  "ms": 4332,
+  "calls": 3,
+  "cost": 0.030604
+ },
+ {
+  "id": "Q03",
+  "arm": "foundfirst",
+  "time": 1,
+  "answer": "Use **hot hide glue, 192 gram strength**, mixed 1 part glue to 1.8 parts water and held at 60 °C; throw the pot away after three days. The handbook gives this for open seams, and says white wood glue never touches a string instrument [[workshop-handbook.md]].",
+  "ms": 2916,
+  "calls": 2,
+  "cost": 0.0216045
+ },
+ {
+  "id": "Q03",
+  "arm": "foundfirst",
+  "time": 2,
+  "answer": "Use **hot hide glue, 192 gram strength**, mixed 1 part glue to 1.8 parts water and held at 60 °C. Throw the pot away after three days. The workshop handbook gives this for open seams, and says white wood glue never touches a string instrument [[workshop-handbook.md]].",
+  "ms": 3353,
+  "calls": 2,
+  "cost": 0.0365533
+ },
+ {
+  "id": "Q03",
+  "arm": "foundfirst",
+  "time": 3,
+  "answer": "Use **hot hide glue, 192 gram strength**, mixed 1 part glue to 1.8 parts water and held at 60 °C. Throw the pot away after three days. Never use white wood glue on a string instrument. [[workshop-handbook.md]]",
+  "ms": 3415,
+  "calls": 2,
+  "cost": 0.036368300000000006
+ },
+ {
+  "id": "Q04",
+  "arm": "claude-alone",
+  "time": 1,
+  "answer": "Mrs Cordwell's harp (asset H-01) was made by **Evander Lisle in 1911**. It is a double-action pedal harp with 46 strings, numbered 318 on the brass plate (`valuation-june-2024.md`).\n\n`insurance-endorsement-1.md` confirms that H-01 is \"the Cordwell harp\", on long loan from Mrs Isolde Cordwell.",
+  "ms": 2288,
+  "calls": 2,
+  "cost": 0.0118623
+ },
+ {
+  "id": "Q04",
+  "arm": "claude-alone",
+  "time": 2,
+  "answer": "The harp Mrs Cordwell lends was made by **Evander Lisle in 1911**. It is a double-action pedal harp with 46 strings, asset H-01, numbered 318 on the brass plate (`valuation-june-2024.md`).\n\n`insurance-endorsement-1.md` confirms that H-01, \"the Cordwell harp\", is on long loan from Mrs Isolde Cordwell.",
+  "ms": 2486,
+  "calls": 2,
+  "cost": 0.011872299999999999
+ },
+ {
+  "id": "Q04",
+  "arm": "claude-alone",
+  "time": 3,
+  "answer": "The harp Mrs Cordwell lends was made by **Evander Lisle in 1911**. It is a double-action pedal harp with 46 strings, asset H-01, numbered 318 on the brass plate (`valuation-june-2024.md`).\n\n`insurance-endorsement-1.md` confirms that H-01, \"the Cordwell harp\", is on long loan from Mrs Isolde Cordwell.",
+  "ms": 2441,
+  "calls": 2,
+  "cost": 0.0255883
+ },
+ {
+  "id": "Q04",
+  "arm": "foundfirst",
+  "time": 1,
+  "answer": "The harp was made by **Evander Lisle in 1911**. It is the double-action pedal harp, asset H-01 (\"the Cordwell harp\"), numbered 318 on the brass plate [[valuation-june-2024.md]].",
+  "ms": 2585,
+  "calls": 2,
+  "cost": 0.0153207
+ },
+ {
+  "id": "Q04",
+  "arm": "foundfirst",
+  "time": 2,
+  "answer": "The harp was made by Evander Lisle in 1911, according to the June 2024 valuation [[valuation-june-2024.md]]. It is a double-action pedal harp, asset H-01, known as \"the Cordwell harp\" and on long loan from Mrs Isolde Cordwell [[insurance-endorsement-1.md]].",
+  "ms": 2478,
+  "calls": 2,
+  "cost": 0.0256739
+ },
+ {
+  "id": "Q04",
+  "arm": "foundfirst",
+  "time": 3,
+  "answer": "The harp was made by Evander Lisle in 1911; it is the pedal harp, asset H-01, known as \"the Cordwell harp\" [[valuation-june-2024.md]].",
+  "ms": 2099,
+  "calls": 2,
+  "cost": 0.017003900000000002
+ },
+ {
+  "id": "Q05",
+  "arm": "claude-alone",
+  "time": 1,
+  "answer": "Corin has to give **eight weeks' notice, in writing**.\n\nHis letter of appointment says: \"during probation, two weeks on either side. After that, eight weeks on either side. Notice is to be given in writing.\" (`letter-of-appointment-hasselby.md`)\n\nProbation was the first six months from his start on 17 June 2024, so it would have ended in mid-December 2024. I found no record of it being extended or of the notice terms changing.\n\nThe letter says the staff rules also form part of his contract. The version here, `staff-rules-expenses-and-leave.md` (1 April 2023), says nothing about notice.",
+  "ms": 6928,
+  "calls": 5,
+  "cost": 0.0413422
+ },
+ {
+  "id": "Q05",
+  "arm": "claude-alone",
+  "time": 2,
+  "answer": "Corin has to give **eight weeks' written notice**.\n\nHis letter of appointment says: \"during probation, two weeks on either side. After that, eight weeks on either side. Notice is to be given in writing\" (`letter-of-appointment-hasselby.md`). Probation is the first six months from his start on 17 June 2024, so it ended in mid-December 2024, well before today.\n\nThis assumes his probation wasn't extended and his terms haven't changed since; I found no record of either. The letter also says the staff rules form part of his contract, and I didn't find them among the documents.",
+  "ms": 5350,
+  "calls": 4,
+  "cost": 0.0199423
+ },
+ {
+  "id": "Q05",
+  "arm": "claude-alone",
+  "time": 3,
+  "answer": "Corin needs to give **eight weeks' notice, in writing**.\n\nHis letter of appointment (`letter-of-appointment-hasselby.md`) says: \"during probation, two weeks on either side. After that, eight weeks on either side. Notice is to be given in writing.\"\n\nProbation was the first six months from his start on 17 June 2024, so it would have ended in mid-December 2024. I found no record of it being extended or of the notice term changing.\n\nThe letter says the contract is the letter plus the staff rules. The staff rules here (`staff-rules-expenses-and-leave.md`, version of 1 April 2023) say nothing about notice.",
+  "ms": 6639,
+  "calls": 5,
+  "cost": 0.040613199999999995
+ },
+ {
+  "id": "Q05",
+  "arm": "foundfirst",
+  "time": 1,
+  "answer": "**Eight weeks, given in writing** [[letter-of-appointment-hasselby.md]].\n\nHis six-month probation, during which notice was two weeks, started on 17 June 2024 and so ended in mid-December 2024. The documents show no extension of it or later change to the notice terms. The letter says the staff rules also form part of his contract.",
+  "ms": 4181,
+  "calls": 2,
+  "cost": 0.027674299999999995
+ },
+ {
+  "id": "Q05",
+  "arm": "foundfirst",
+  "time": 2,
+  "answer": "**Eight weeks' notice, in writing.** His letter of appointment sets two weeks during probation and eight weeks after it. Probation was the first six months from 17 June 2024, so it ended in mid-December 2024, and I found nothing saying it was extended [[letter-of-appointment-hasselby.md]].",
+  "ms": 5042,
+  "calls": 2,
+  "cost": 0.0281768
+ },
+ {
+  "id": "Q05",
+  "arm": "foundfirst",
+  "time": 3,
+  "answer": "**Eight weeks' notice, in writing.** His appointment letter sets two weeks on either side during probation and eight weeks after that [[letter-of-appointment-hasselby.md]]. Probation was the first six months from 17 June 2024, so it ended in mid-December 2024, assuming it wasn't extended.",
+  "ms": 4384,
+  "calls": 2,
+  "cost": 0.027214299999999997
+ },
+ {
+  "id": "Q06",
+  "arm": "claude-alone",
+  "time": 1,
+  "answer": "A **yellow** tag on an instrument's case handle means it is **waiting for parts**. The work has been started, so don't move the loose bits in the bag (`workshop-handbook.md`, \"Labels\").\n\nThe handbook also says that only \"Ines and I\" (the handbook's author) change tags.",
+  "ms": 2349,
+  "calls": 2,
+  "cost": 0.0250175
+ },
+ {
+  "id": "Q06",
+  "arm": "claude-alone",
+  "time": 2,
+  "answer": "A yellow tag means the instrument is **waiting for parts**. Work on it has already been started, so don't move the loose bits in the bag (`workshop-handbook.md`).",
+  "ms": 1947,
+  "calls": 2,
+  "cost": 0.0224875
+ },
+ {
+  "id": "Q06",
+  "arm": "claude-alone",
+  "time": 3,
+  "answer": "A yellow tag on an instrument case handle means the instrument is **waiting for parts**. The work on it has been started, so don't move the loose bits in the bag (`workshop-handbook.md`, \"Labels\").\n\nOnly the handbook's author (\"I\") and Ines change tags.",
+  "ms": 2299,
+  "calls": 2,
+  "cost": 0.0115875
+ },
+ {
+  "id": "Q06",
+  "arm": "foundfirst",
+  "time": 1,
+  "answer": "A yellow tag means the instrument is **waiting for parts**. The repair work has been started, and you should not move the loose bits in the bag ([[workshop-handbook.md]]). Only Tobias Renfold and Ines change tags.",
+  "ms": 1498,
+  "calls": 1,
+  "cost": 0.0168915
+ },
+ {
+  "id": "Q06",
+  "arm": "foundfirst",
+  "time": 2,
+  "answer": "A yellow tag means the instrument is **waiting for parts**: the work has been started, and you should not move the loose bits in the bag [[workshop-handbook.md]].",
+  "ms": 1269,
+  "calls": 1,
+  "cost": 0.0166715
+ },
+ {
+  "id": "Q06",
+  "arm": "foundfirst",
+  "time": 3,
+  "answer": "A yellow tag means the instrument is waiting for parts. The work has been started, and the loose bits in the bag should not be moved. The tag hangs on the case handle, and only Tobias and Ines change tags [[workshop-handbook.md]].",
+  "ms": 1411,
+  "calls": 1,
+  "cost": 0.0169215
+ },
+ {
+  "id": "Q07",
+  "arm": "claude-alone",
+  "time": 1,
+  "answer": "**Yes, as long as the weekly routine is being followed.** A copy of the shared files is kept off the premises, at Winifred's home, in her fireproof tin (`computers-notes-renske.md`).\n\n- **Who:** Winifred takes a disk home. When she is on holiday, Renske Vool, a trustee, does it (`computers-notes-renske.md`). For example, Renske had the EVEN disk while Winifred was away in autumn 2024 (`winifred-odds-and-ends-september.md`).\n- **How often:** every Friday. She brings one of two disks (ODD and EVEN week) in, plugs it into the grey box, and takes the other one home (`computers-notes-renske.md`). A fire could therefore lose up to about a week's work, or more if a swap were missed.\n- **Not the nightly copy:** the 02:30 copy goes to a second disk in the same cupboard, so it would not protect against a fire (`computers-notes-renske.md`).\n\n**Limits**\n- **What is covered:** the notes describe copies of the grey box, where the shared files live. Anything saved only on a desktop isn't on it, and I found no mention of copying the individual computers, such as Maud's laptop.\n- **Testing:** Renske's notes say she tries to get one file back from each disk every January. I found no record of the results.\n- **How current this is:** the routine was written down in May 2024, and the latest sign I found of it operating is September 2024. It's worth asking Winifred or Renske whether it still happens.",
+  "ms": 9754,
+  "calls": 5,
+  "cost": 0.04720220000000001
+ },
+ {
+  "id": "Q07",
+  "arm": "claude-alone",
+  "time": 2,
+  "answer": "**Yes, according to the May 2024 note, there is a copy of the shared files off site. Winifred Oakes keeps it at home, and it is renewed every Friday** (`computers-notes-renske.md`).\n\n- **How it works:** there are two disks, marked ODD and EVEN for the week number. Each Friday she brings one in, plugs it into the grey box (where the shared files live), waits for the green light and takes the other one home. It is kept in her fireproof tin.\n- **Holiday cover:** Renske Vool does it when Winifred is away. A 24 September 2024 email says \"Renske has the EVEN disk this week and next\" (`winifred-odds-and-ends-september.md`).\n\n**Limits**\n- **Age of the copy:** if the rotation is being followed, a fire could lose up to about a week's work.\n- **What it covers:** only what is on the grey box. The note warns that files on a desktop computer are lost if that computer dies, so don't count on anything saved only on CLARA, ROBERT, Maud's laptop or the workshop tablet being in the copy (`computers-notes-renske.md`).\n- **The nightly copy doesn't help in a fire:** its disk sits in the same cupboard.\n- **Whether it still happens:** the latest evidence I found is from September 2024. Renske also aims to test each disk by restoring a file every January, but I found no record of a test. It is worth confirming both with Winifred or Renske.",
+  "ms": 9202,
+  "calls": 4,
+  "cost": 0.0509081
+ },
+ {
+  "id": "Q07",
+  "arm": "claude-alone",
+  "time": 3,
+  "answer": "**Yes, according to the notes, there should be a copy off-site. Winifred keeps it at home.**\n\n- **Who:** Winifred takes a disk home and keeps it in her fireproof tin. When she is on holiday, Renske Vool does it (`computers-notes-renske.md`).\n- **How often:** every Friday. Two disks, marked ODD and EVEN for the week number, take turns: she brings one in, plugs it into the grey box, waits for the green light and takes the other away (same file). Expect the home copy to be at least several days out of date after a fire, since it is only swapped weekly.\n- **Not the protection against fire:** the nightly 02:30 copy goes to a second disk in the same cupboard, so a fire could destroy it along with the original (same file).\n\n**How current this is:** the notes were last updated in May 2024. The latest confirmation I found is Winifred's email of 24 September 2024, which says \"Renske has the EVEN disk this week and next\" (`winifred-odds-and-ends-september.md`). I found nothing showing that the swaps are still happening now, in December 2026, so check with Winifred.\n\nThe notes also say Renske tries each January to get one file back from each disk. I found no record of the results, so this January would be a good time to check that it is done.",
+  "ms": 10810,
+  "calls": 4,
+  "cost": 0.04707120000000001
+ },
+ {
+  "id": "Q07",
+  "arm": "foundfirst",
+  "time": 1,
+  "answer": "**Yes, for files on the shared drive.** Winifred Oakes keeps a copy on a disk at home, in her fireproof tin. There are two disks, marked ODD and EVEN for the week number, and **every Friday** she brings one in, plugs it into the grey box, waits for the green light and takes the other home. When she is on holiday, Renske Vool does it instead [[computers-notes-renske.md]]. For example, an email of 24 September 2024 says Renske has the EVEN disk \"this week and next\" [[winifred-odds-and-ends-september.md]].\n\n- **The nightly copy would not help.** At 02:30 the grey box copies itself to a second disk in the same cupboard, which protects against a broken disk but not a fire [[computers-notes-renske.md]].\n- **Files saved only on a desktop are not covered.** Files should be saved on the shared drive, not on the desktop [[computers-notes-renske.md]].",
+  "ms": 7924,
+  "calls": 2,
+  "cost": 0.031977900000000004
+ },
+ {
+  "id": "Q07",
+  "arm": "foundfirst",
+  "time": 2,
+  "answer": "**Yes.** There is an off-site copy on a disk that **Winifred Oakes keeps at home** in her fireproof tin. It is **renewed every Friday**: she brings in one of two disks (marked ODD and EVEN for the week number), plugs it into the grey box, waits for the green light and takes the other one home. The copy can therefore be up to about a week behind [[computers-notes-renske.md]].\n\nWhen Winifred is on holiday, R. (Renske) Vool does it instead [[computers-notes-renske.md]]. For example, Winifred wrote on 24 September 2024 that Renske had the EVEN disk \"this week and next\", and that she herself would be back on 14 October [[winifred-odds-and-ends-september.md]].\n\nThe nightly 02:30 copy to a second disk would not help in a fire, because that disk is in the same cupboard. The notes also describe a once-a-year January test, restoring one file from each disk [[computers-notes-renske.md]].",
+  "ms": 7606,
+  "calls": 3,
+  "cost": 0.0338961
+ },
+ {
+  "id": "Q07",
+  "arm": "foundfirst",
+  "time": 3,
+  "answer": "**Yes.** Winifred Oakes keeps a copy at home, in her fireproof tin, and it is renewed **every Friday** [[computers-notes-renske.md]].\n\n- There are two disks, marked ODD and EVEN for the week number. Each Friday she brings one in, plugs it into the grey box (where the shared files live), waits for the green light and takes the other one home.\n- When she is on holiday, R. Vool, a trustee, does it [[computers-notes-renske.md]]. The latest mention I found, on 24 September 2024, says \"Renske has the EVEN disk this week and next\" [[winifred-odds-and-ends-september.md]].\n- The off-site copy can be up to about a week behind. The nightly 02:30 copy goes to a disk in the same cupboard, so it would not survive a fire.\n- It covers what is on the shared drive. Files saved only on a computer's desktop should not be counted on [[computers-notes-renske.md]].",
+  "ms": 8650,
+  "calls": 2,
+  "cost": 0.0297379
+ },
+ {
+  "id": "Q08",
+  "arm": "claude-alone",
+  "time": 1,
+  "answer": "A private individual can have **no more than two instruments at any one time** (`Loans_Policy_v2_January_2024.md`, §1.2). This applies to loans starting on or after 1 February 2024, and the trustees adopted it on 17 January 2024 (`minutes-2024-01-17.md`).\n\nThe old 2022 policy allowed only one (`loans-policy-2022.md`), so don't quote that one.\n\nStaff borrowing for free are limited to one at a time (`staff-rules-expenses-and-leave.md`).",
+  "ms": 5025,
+  "calls": 3,
+  "cost": 0.038717
+ },
+ {
+  "id": "Q08",
+  "arm": "claude-alone",
+  "time": 2,
+  "answer": "**Two.** Loans Policy version 2 says \"An individual may hold no more than two instruments at any one time\" (§1.2, `Loans_Policy_v2_January_2024.md`). It applies to loans starting on or after 1 February 2024.\n\n- **Old limit:** it was one instrument under the 2022 policy (`loans-policy-2022.md`), which version 2 replaces.\n- **Later changes:** the August 2024 memo changes late charges and large-instrument deposits, not this limit (`memo-2024-08-21-charges.md`).\n- **Staff:** staff borrowing for free are limited to one at a time (`staff-rules-expenses-and-leave.md`).",
+  "ms": 6347,
+  "calls": 4,
+  "cost": 0.046851899999999995
+ },
+ {
+  "id": "Q08",
+  "arm": "claude-alone",
+  "time": 3,
+  "answer": "A private individual can have **no more than two instruments** on loan at any one time (`Loans_Policy_v2_January_2024.md`, §1.2). This applies to loans starting on or after 1 February 2024. The trustees adopted it on 17 January 2024 (`minutes-2024-01-17.md`).\n\nThe older `loans-policy-2022.md` says one instrument, but version 2 replaces it. The August 2024 changes to version 2 cover late fees and deposits (`memo-2024-08-21-charges.md`).\n\nStaff borrowing for themselves are limited to one at a time (`staff-rules-expenses-and-leave.md`).",
+  "ms": 5440,
+  "calls": 3,
+  "cost": 0.0373796
+ },
+ {
+  "id": "Q08",
+  "arm": "foundfirst",
+  "time": 1,
+  "answer": "A private person can have **up to two instruments** on loan at any one time ([[Loans_Policy_v2_January_2024.md]], section 1.2). This applies to loans starting on or after 1 February 2024, and replaces the old limit of one in [[loans-policy-2022.md]].",
+  "ms": 4013,
+  "calls": 2,
+  "cost": 0.0300977
+ },
+ {
+  "id": "Q08",
+  "arm": "foundfirst",
+  "time": 2,
+  "answer": "A private individual can have **up to two instruments** on loan at any one time [[Loans_Policy_v2_January_2024.md]] (section 1.2). This applies to loans starting on or after 1 February 2024. The 2022 policy it replaced allowed only one [[loans-policy-2022.md]].",
+  "ms": 3723,
+  "calls": 2,
+  "cost": 0.030790199999999997
+ },
+ {
+  "id": "Q08",
+  "arm": "foundfirst",
+  "time": 3,
+  "answer": "**Two.** An individual may hold no more than two instruments at any one time [[Loans_Policy_v2_January_2024.md]]. This applies to loans starting on or after 1 February 2024, and replaces the old limit of one [[loans-policy-2022.md]].",
+  "ms": 4023,
+  "calls": 2,
+  "cost": 0.0289877
+ },
+ {
+  "id": "Q09",
+  "arm": "claude-alone",
+  "time": 1,
+  "answer": "The bass was a gift from the family of the late **Ambrose Tull**, given to the library in April 2024. Tull was bandmaster at Tolswick for thirty-four years and had played it at weddings (`newsletter-summer-2024.md`).\n\nIt's the double bass with a lion's head in place of the scroll. `valuation-june-2024.md` describes the same carved head, on an unlabelled three-quarter bass, probably from a provincial workshop of about 1890.",
+  "ms": 5315,
+  "calls": 4,
+  "cost": 0.033754900000000004
+ },
+ {
+  "id": "Q09",
+  "arm": "claude-alone",
+  "time": 2,
+  "answer": "The old bass with a lion's head in place of the scroll **was given to us in April 2024 by the family of the late Ambrose Tull**. He was bandmaster at Tolswick for thirty-four years and had played it at weddings between there and Harnby (`newsletter-summer-2024.md`).\n\nIt is asset S-090, and was valued at £7,800 for insurance on 11 June 2024 (`valuation-june-2024.md`).",
+  "ms": 5592,
+  "calls": 4,
+  "cost": 0.0371915
+ },
+ {
+  "id": "Q09",
+  "arm": "claude-alone",
+  "time": 3,
+  "answer": "It was a gift from the family of the late Ambrose Tull, who was bandmaster at Tolswick for thirty-four years. They gave it to us in April, and the summer 2024 newsletter says he had played it at weddings (`newsletter-summer-2024.md`).\n\nIt's the double bass with a lion's head in place of the scroll. The June 2024 valuation lists a lion-headed double bass as asset S-090 (`valuation-june-2024.md`).",
+  "ms": 4252,
+  "calls": 3,
+  "cost": 0.0320806
+ },
+ {
+  "id": "Q09",
+  "arm": "foundfirst",
+  "time": 1,
+  "answer": "It was given to the Library in April 2024 by the family of the late Ambrose Tull, bandmaster at Tolswick for thirty-four years [[newsletter-summer-2024.md]]. It is the double bass with a lion's head in place of the scroll, which matches asset S-090, described as having a head carved as a lion [[valuation-june-2024.md]].",
+  "ms": 2749,
+  "calls": 2,
+  "cost": 0.024694299999999995
+ },
+ {
+  "id": "Q09",
+  "arm": "foundfirst",
+  "time": 2,
+  "answer": "The old lion-headed double bass (asset S-090) was given to the library in April 2024 by the family of the late Ambrose Tull, who was bandmaster at Tolswick for thirty-four years and had played it at weddings [[newsletter-summer-2024.md]]. The lion's head stands where the scroll would normally be, and the June 2024 valuation records the same feature [[valuation-june-2024.md]].",
+  "ms": 3206,
+  "calls": 2,
+  "cost": 0.023776799999999997
+ },
+ {
+  "id": "Q09",
+  "arm": "foundfirst",
+  "time": 3,
+  "answer": "The bass with the lion's head (asset S-090) was given to the library in April 2024 by the family of the late Ambrose Tull, who was bandmaster at Tolswick for thirty-four years and had played it at weddings [[newsletter-summer-2024.md]]. The carved head is also described in [[valuation-june-2024.md]].",
+  "ms": 3152,
+  "calls": 2,
+  "cost": 0.0234843
+ },
+ {
+  "id": "Q10",
+  "arm": "claude-alone",
+  "time": 1,
+  "answer": "You can claim **42p a mile** for using your own car on Library business, plus **4p a mile for each passenger** who is also on Library business (`staff-rules-expenses-and-leave.md`, version of 1 April 2023). Volunteers get the same mileage rate as staff (`volunteer-policy.md`).\n\nConditions from the staff rules:\n- Use the van instead if it's free.\n- Travel between home and work doesn't count.\n- Your insurance must cover business use, and you show Winifred the paper once a year.\n- Claim on the blue form, with receipts, before the 10th of the following month. Claims older than three months aren't paid.",
+  "ms": 5149,
+  "calls": 3,
+  "cost": 0.03909089999999999
+ },
+ {
+  "id": "Q10",
+  "arm": "claude-alone",
+  "time": 2,
+  "answer": "You can claim **42p a mile** for using your own car on Library business, plus **4p a mile for each passenger** who is also on Library business (`staff-rules-expenses-and-leave.md`, version of 1 April 2023). I found no later change to this rate in my search.\n\nThe same rules add these conditions:\n- **Commuting:** travel to work and home again doesn't count.\n- **Van:** use it if it's free.\n- **Insurance:** yours must cover business use, and you show Winifred the document once a year.\n- **Claiming:** use the blue form, with receipts, before the 10th of the following month. Claims older than three months aren't paid.\n\nVolunteers get the same mileage rate as staff (`volunteer-policy.md`).",
+  "ms": 5237,
+  "calls": 3,
+  "cost": 0.0355695
+ },
+ {
+  "id": "Q10",
+  "arm": "claude-alone",
+  "time": 3,
+  "answer": "You can claim **42p a mile** for using your own car on Library business (`staff-rules-expenses-and-leave.md`, version of 1 April 2023). I found no later change to that rate.\n\n- **Passengers:** add 4p a mile for each passenger who is also on Library business.\n- **Commuting:** travel between home and work doesn't count.\n- **Van:** use the Library van if it's free.\n- **Insurance:** yours has to cover business use, and you show Winifred the paper once a year.\n- **Claiming:** use the blue form, with receipts, before the 10th of the following month. Claims older than three months aren't paid.",
+  "ms": 5037,
+  "calls": 3,
+  "cost": 0.0313898
+ },
+ {
+  "id": "Q10",
+  "arm": "foundfirst",
+  "time": 1,
+  "answer": "You can claim **42p a mile** for using your own car on Library business, plus 4p a mile for each passenger who is also on Library business [[staff-rules-expenses-and-leave.md]]. That version of the rules is dated 1 April 2023, and I found no later rate.\n\n- Travel between home and work doesn't count.\n- Your insurance must cover business use, and you show Winifred the paper once a year.\n- Claim on the blue form, with receipts, before the 10th of the following month. Claims older than three months aren't paid.",
+  "ms": 3209,
+  "calls": 2,
+  "cost": 0.0224129
+ },
+ {
+  "id": "Q10",
+  "arm": "foundfirst",
+  "time": 2,
+  "answer": "You can claim 42p a mile for using your own car on Library business, plus 4p a mile for each passenger who is also on Library business. Going to and from work doesn't count, and your insurance has to cover business use [[staff-rules-expenses-and-leave.md]].",
+  "ms": 2873,
+  "calls": 2,
+  "cost": 0.020230400000000003
+ },
+ {
+  "id": "Q10",
+  "arm": "foundfirst",
+  "time": 3,
+  "answer": "You can claim **42p a mile** for using your own car on Library business, plus 4p a mile for each passenger who is also on Library business. Going to work and home again doesn't count [[staff-rules-expenses-and-leave.md]].\n\n- **Conditions:** use the Library van if it is free. Your own insurance must cover business use, and you show Winifred the paper once a year.\n- **How to claim:** use the blue form with receipts, before the 10th of the following month. Claims older than three months are not paid.\n\nThis is from the version of the staff rules dated 1 April 2023.",
+  "ms": 3438,
+  "calls": 2,
+  "cost": 0.0216379
+ },
+ {
+  "id": "Q11",
+  "arm": "claude-alone",
+  "time": 1,
+  "answer": "The self-closing arm on the workshop's varnish cupboard was broken, so the door didn't latch. It was standing open by a hand's width when the inspector, Ms B. Quarrington, arrived on 13 February 2024. She gave 2 weeks to fix it (point 1, `fire-inspection-2024-02.md`).",
+  "ms": 3914,
+  "calls": 3,
+  "cost": 0.028770599999999997
+ },
+ {
+  "id": "Q11",
+  "arm": "claude-alone",
+  "time": 2,
+  "answer": "The self-closing arm on the workshop's varnish cupboard was broken and the door did not latch; it \"stood open by a hand's width\" when the inspector arrived. It was point 1 of the report, with 2 weeks allowed to fix it (`fire-inspection-2024-02.md`).",
+  "ms": 2389,
+  "calls": 2,
+  "cost": 0.023196099999999997
+ },
+ {
+  "id": "Q11",
+  "arm": "claude-alone",
+  "time": 3,
+  "answer": "The varnish cupboard in the workshop had a **broken self-closing arm, so the door didn't latch**. It was standing open by a hand's width when the inspector arrived, and the report gave 2 weeks to fix it (`fire-inspection-2024-02.md`).",
+  "ms": 2506,
+  "calls": 2,
+  "cost": 0.023456099999999997
+ },
+ {
+  "id": "Q11",
+  "arm": "foundfirst",
+  "time": 1,
+  "answer": "The self-closing arm on the workshop varnish cupboard was broken, so the door did not latch. It stood open by about a hand's width when the inspector arrived on 13 February 2024, and she gave two weeks to fix it [[fire-inspection-2024-02.md]].\n\nAt the second visit, reported on 12 June 2024, the point was closed: a new arm had been fitted and the door latched by itself from any position [[fire-revisit-2024-06.md]].",
+  "ms": 1880,
+  "calls": 1,
+  "cost": 0.017919
+ },
+ {
+  "id": "Q11",
+  "arm": "foundfirst",
+  "time": 2,
+  "answer": "The self-closing arm on the workshop varnish cupboard was broken and the door did not latch. It stood open by a hand's width when the inspector, Ms B. Quarrington, arrived on 13 February 2024. She gave two weeks to fix it [[fire-inspection-2024-02.md]]. At the June revisit it was closed out: a new arm had been fitted and the door latched by itself from any position [[fire-revisit-2024-06.md]].",
+  "ms": 1850,
+  "calls": 1,
+  "cost": 0.017899
+ },
+ {
+  "id": "Q11",
+  "arm": "foundfirst",
+  "time": 3,
+  "answer": "The self-closing arm on the varnish cupboard door was broken, so the door did not latch. It stood open by about a hand's width when the inspector, Ms B. Quarrington, arrived on 13 February 2024. She gave two weeks to fix it. [[fire-inspection-2024-02.md]]\n\nThe June revisit recorded this as closed: a new arm had been fitted and the door latched by itself from any position. [[fire-revisit-2024-06.md]]",
+  "ms": 2188,
+  "calls": 1,
+  "cost": 0.017929
+ },
+ {
+  "id": "Q12",
+  "arm": "claude-alone",
+  "time": 1,
+  "answer": "Lottie Abernethy's clarinet, W-031, had **lost the pad under its lowest key, and a tenon cork was split**, so the low notes didn't sound (`Bench log Apr-Jun 2024 (Ines).md`, 25 April entry). Ines fitted a new pad and cork, and the instrument then played.\n\nThe family had hired it on 12 April and was given W-036 as a replacement (`loans-register-2024-04.md`).",
+  "ms": 3204,
+  "calls": 2,
+  "cost": 0.0128194
+ },
+ {
+  "id": "Q12",
+  "arm": "claude-alone",
+  "time": 2,
+  "answer": "The clarinet was faulty, not Lottie. The pad under the lowest key had fallen out and the cork on the middle joint was split, so air escaped in two places and \"nobody could have played the low notes\" (`complaint-abernethy-clarinet.md`).\n\nThe workshop's entry for that instrument, W-031, agrees: \"pad under lowest key gone, tenon cork split\". It was fitted with a new pad and cork, then played (`Bench log Apr-Jun 2024 (Ines).md`).\n\nThe director's letter adds that it had been looked at before it went out, but not played (`complaint-abernethy-clarinet.md`).",
+  "ms": 3935,
+  "calls": 3,
+  "cost": 0.0359389
+ },
+ {
+  "id": "Q12",
+  "arm": "claude-alone",
+  "time": 3,
+  "answer": "Her clarinet, W-031, had two air leaks: **the pad under the lowest key had fallen out, and the cork on the middle joint was split.** It wasn't her playing. Maud Ellerker's reply of 26 April 2024 says \"Nobody could have played the low notes\" (`complaint-abernethy-clarinet.md`).\n\nThe workshop's record agrees: \"pad under lowest key gone, tenon cork split\". It was fixed with a new pad and cork (`Bench log Apr-Jun 2024 (Ines).md`).\n\nThe letter also says the instrument had been looked at before it went out, but not played (`complaint-abernethy-clarinet.md`).",
+  "ms": 4837,
+  "calls": 3,
+  "cost": 0.0184823
+ },
+ {
+  "id": "Q12",
+  "arm": "foundfirst",
+  "time": 1,
+  "answer": "The low notes would not sound because W-031 was faulty, not because of anything Lottie was doing. The pad under the lowest key had fallen out and the cork on the middle joint was split, so air escaped in two places and nobody could have played them. The clarinet had been looked at before it was lent but had not been played. [[complaint-abernethy-clarinet.md]]",
+  "ms": 1800,
+  "calls": 1,
+  "cost": 0.0132315
+ },
+ {
+  "id": "Q12",
+  "arm": "foundfirst",
+  "time": 2,
+  "answer": "Her clarinet, W-031, was faulty: the pad under the lowest key had fallen out and the cork on the middle joint was split. Air escaped in two places, so nobody could have played the low notes, and it was not her fault. It had been looked at before being lent out but not actually played [[complaint-abernethy-clarinet.md]].",
+  "ms": 1656,
+  "calls": 1,
+  "cost": 0.013151499999999998
+ },
+ {
+  "id": "Q12",
+  "arm": "foundfirst",
+  "time": 3,
+  "answer": "The pad under the lowest key had fallen out and the cork on the middle joint was split, so air escaped in two places. Nobody could have played the low notes. The clarinet (W-031) had been looked at before it was lent out but had not been played [[complaint-abernethy-clarinet.md]].",
+  "ms": 1437,
+  "calls": 1,
+  "cost": 0.013011499999999999
+ },
+ {
+  "id": "Q13",
+  "arm": "claude-alone",
+  "time": 1,
+  "answer": "**Bexlow Cases** gave the cheapest quote: **£2,215** for the twenty, with tax and delivery included.\n\nTobias didn't recommend it for two reasons:\n- **The cover isn't waterproof.** Bexlow called it \"shower resistant\", and he tested the sample with a watering can.\n- **It would take too long.** The cases needed 14 weeks, which \"takes us to the end of the school year\".\n\nSource: `violin-cases-three-quotes.md` (12 March 2024).",
+  "ms": 4311,
+  "calls": 3,
+  "cost": 0.030739300000000004
+ },
+ {
+  "id": "Q13",
+  "arm": "claude-alone",
+  "time": 2,
+  "answer": "**Bexlow Cases** was cheapest, at **£2,215 for the twenty cases, with tax and delivery included**.\n\nTobias didn't recommend it for two reasons:\n- **Not waterproof:** the cover was only \"shower resistant\", and he confirmed it wasn't waterproof by testing the sample with a watering can.\n- **Too slow:** the 14-week lead time would have taken them to the end of the school year.\n\nSource: `violin-cases-three-quotes.md` (12 March 2024).",
+  "ms": 4136,
+  "calls": 3,
+  "cost": 0.0275721
+ },
+ {
+  "id": "Q13",
+  "arm": "claude-alone",
+  "time": 3,
+  "answer": "**Bexlow Cases** gave the cheapest quote: **£2,215 for the 20 cases, with tax and delivery included.**\n\nTobias didn't recommend it for two reasons:\n- **Not waterproof:** the cover was only \"shower resistant\", which he tested with a watering can on the sample.\n- **Too slow:** it would take 14 weeks, which \"takes us to the end of the school year\".\n\nHis comparison also shows a shorter guarantee for Bexlow (1 year, against 3 for Hadderstock and 5 for Orrell & Daughter), though he doesn't give that as a reason. He recommended Hadderstock instead.\n\nSource: `violin-cases-three-quotes.md` (12 March 2024).",
+  "ms": 4183,
+  "calls": 3,
+  "cost": 0.015134100000000001
+ },
+ {
+  "id": "Q13",
+  "arm": "foundfirst",
+  "time": 1,
+  "answer": "**Bexlow Cases** gave the cheapest price: **£2,215 for 20 cases**, with tax and delivery included.\n\nT. Renfold (taken here to be Tobias) would not take it for two reasons [[violin-cases-three-quotes.md]]:\n\n- **The cover isn't waterproof.** It was quoted as only \"shower resistant\", and he tested the sample with a watering can.\n- **It was too slow.** The cases would take 14 weeks, which would run to the end of the school year.",
+  "ms": 3204,
+  "calls": 1,
+  "cost": 0.0183465
+ },
+ {
+  "id": "Q13",
+  "arm": "foundfirst",
+  "time": 2,
+  "answer": "**Bexlow Cases** quoted the lowest price: **£2,215 for the 20 cases**, with tax and delivery included.\n\nT. Renfold rejected it for two reasons [[violin-cases-three-quotes.md]]:\n- **Not waterproof:** the outer cover is only \"shower resistant\", and it failed a watering-can test on the sample.\n- **Too slow:** the cases would take 14 weeks, which \"takes us to the end of the school year\".",
+  "ms": 3301,
+  "calls": 1,
+  "cost": 0.0186665
+ },
+ {
+  "id": "Q13",
+  "arm": "foundfirst",
+  "time": 3,
+  "answer": "**Bexlow Cases** gave the cheapest quote: **£2,215 for the 20 cases**, with tax and delivery included [[violin-cases-three-quotes.md]].\n\nT. Renfold, who signed the comparison (taken here to be Tobias), advised against it for two reasons:\n- **The outer cover is not waterproof.** It was only \"shower resistant\", and he tested the sample with a watering can.\n- **It would take 14 weeks**, which would run to the end of the school year.\n\nHe recommended Hadderstock Music Supplies instead, at £2,480 plus an unstated delivery charge.",
+  "ms": 3447,
+  "calls": 1,
+  "cost": 0.0188365
+ },
+ {
+  "id": "Q14",
+  "arm": "claude-alone",
+  "time": 1,
+  "answer": "**No, not if it's the bandsaw.** `volunteer-policy.md` says the bandsaw, bench drill and belt sander are \"for people of 18 and over whom Tobias has signed off in the bench book. There are no exceptions, including for people who 'do it at college'.\"\n\nThe bandsaw is the only saw listed under machines in `workshop-handbook.md`. If you mean a different electric saw, such as a jigsaw or circular saw, I found nothing that covers it, so don't take that as permission. Check with Tobias first.\n\nA 17-year-old **can use hand tools**, including presumably a hand saw, after a morning with Tobias or Ines (`volunteer-policy.md`). They must also never be alone in the building, or alone with one adult behind a closed door.",
+  "ms": 5426,
+  "calls": 3,
+  "cost": 0.0468221
+ },
+ {
+  "id": "Q14",
+  "arm": "claude-alone",
+  "time": 2,
+  "answer": "**No, not if it's the bandsaw.** `volunteer-policy.md` (\"In the workshop\") says: \"The bandsaw, bench drill and belt sander are for people of 18 and over whom Tobias has signed off in the bench book. There are no exceptions, including for people who 'do it at college'.\" `workshop-handbook.md` (\"Machines\") refers to that policy for who may use them.\n\n- **Other electric saws:** the two documents I read name only the bandsaw and don't give a rule for any other kind. I wouldn't treat that as permission, so check with Tobias before a 17-year-old uses one.\n- **What they can do:** they can use hand tools, so a hand saw is an option after a morning with Tobias or Ines (`volunteer-policy.md`).\n- **Supervision:** nobody under 18 may be alone in the building, or alone with one adult behind a closed door (same file).\n\nThis assumes your helper is a volunteer. The policy I found is written for volunteers.",
+  "ms": 5600,
+  "calls": 3,
+  "cost": 0.0481985
+ },
+ {
+  "id": "Q14",
+  "arm": "claude-alone",
+  "time": 3,
+  "answer": "**No.** If you mean the bandsaw, the rule is that \"the bandsaw, bench drill and belt sander are for people of 18 and over whom Tobias has signed off in the bench book. There are no exceptions, including for people who 'do it at college'\" (`volunteer-policy.md`). `workshop-handbook.md` refers to that policy for who may use the machines.\n\n- **Supervision:** it doesn't change the answer, because there are no exceptions.\n- **Hand tools:** a hand saw would be allowed after a morning with Tobias or Ines (`volunteer-policy.md`).\n- **Other saws:** the bandsaw is the only electric saw I saw mentioned. If you mean a different one, or your helper isn't a volunteer, check with Tobias before anyone uses it.",
+  "ms": 5954,
+  "calls": 3,
+  "cost": 0.06306
+ },
+ {
+  "id": "Q14",
+  "arm": "foundfirst",
+  "time": 1,
+  "answer": "**No.** The bandsaw, bench drill and belt sander are only for people **aged 18 and over whom Tobias has signed off** in the bench book. \"There are no exceptions, including for people who 'do it at college'\" [[volunteer-policy.md]]. The workshop handbook refers to the same policy for who may use these machines [[workshop-handbook.md]].\n\nThe documents name only the bandsaw, not any other kind of electric saw.\n\nIf this is Theo, who is 17 [[volunteer-hours-april-2024.md]], also note that nobody under 18 may ever be alone in the building, or alone with one adult behind a closed door [[volunteer-policy.md]].",
+  "ms": 6332,
+  "calls": 2,
+  "cost": 0.042757399999999994
+ },
+ {
+  "id": "Q14",
+  "arm": "foundfirst",
+  "time": 2,
+  "answer": "**No.** The bandsaw, bench drill and belt sander are only for people aged 18 and over whom Tobias has signed off in the bench book. The policy adds that there are \"no exceptions, including for people who 'do it at college'\" [[volunteer-policy.md]]. The workshop handbook refers to that policy for who may use the machines [[workshop-handbook.md]].\n\nThis assumes you mean the workshop bandsaw. The documents I found don't mention any other electric saw.\n\nIf the helper is Theo, who is 17 [[volunteer-hours-april-2024.md]], also note that nobody under 18 may ever be alone in the building, or alone with one adult behind a closed door [[volunteer-policy.md]].",
+  "ms": 4294,
+  "calls": 2,
+  "cost": 0.03729489999999999
+ },
+ {
+  "id": "Q14",
+  "arm": "foundfirst",
+  "time": 3,
+  "answer": "**No.** The bandsaw is for people aged 18 and over whom Tobias has signed off in the bench book: \"There are no exceptions, including for people who 'do it at college'\" [[volunteer-policy.md]]. The workshop handbook refers to that policy for who may use the machines [[workshop-handbook.md]].\n\nThis assumes \"the electric saw\" means the workshop bandsaw. The documents give no rule for any other kind of electric saw.",
+  "ms": 4606,
+  "calls": 2,
+  "cost": 0.0446674
+ },
+ {
+  "id": "Q15",
+  "arm": "claude-alone",
+  "time": 1,
+  "answer": "We pay **£16,200 a year** for the Old Tannery, which is £4,050 a quarter, due on 1 October, 1 January, 1 April and 1 July.\n\n- The 2019 lease set the rent at £14,400 (`lease-old-tannery-2019.md`, clause 2.1).\n- The deed of variation replaced that with £16,200 from 1 October 2023, with no further review during the term (`Old Tannery - deed of variation.md`, clause 2).\n- A pencil note on the office copy of the deed, initialled W.O., says each quarter is now £4,050 and the standing order was changed on 28/9 (same file).",
+  "ms": 5531,
+  "calls": 3,
+  "cost": 0.036627
+ },
+ {
+  "id": "Q15",
+  "arm": "claude-alone",
+  "time": 2,
+  "answer": "We pay **£16,200 a year** for the Old Tannery.\n\n- The 2019 lease set the rent at £14,400, payable quarterly on 1 October, 1 January, 1 April and 1 July, and allowed one review (`lease-old-tannery-2019.md`, clause 2).\n- The deed of variation of 4 September 2023 replaced £14,400 with £16,200 from 1 October 2023. The payment dates are unchanged, and there will be no further review during the term (`Old Tannery - deed of variation.md`, clauses 1–2).\n- A pencil note on the office copy of the deed says each quarter is now £4,050, with the standing order changed on 28/9.",
+  "ms": 5128,
+  "calls": 3,
+  "cost": 0.035521300000000006
+ },
+ {
+  "id": "Q15",
+  "arm": "claude-alone",
+  "time": 3,
+  "answer": "**£16,200 a year**, paid as £4,050 a quarter on 1 October, 1 January, 1 April and 1 July. The next payment date is 1 January 2027.\n\n- The 2019 lease set the rent at £14,400 (`lease-old-tannery-2019.md`, clause 2.1).\n- The deed of variation of 4 September 2023 replaced that with £16,200 from 1 October 2023. It was the only rent review allowed, so there are no more during the term (`Old Tannery - deed of variation.md`, clause 2).\n- A pencil note on the office copy of the deed says each quarter is now £4,050 and the standing order was changed (same file).",
+  "ms": 6116,
+  "calls": 3,
+  "cost": 0.037687
+ },
+ {
+  "id": "Q15",
+  "arm": "foundfirst",
+  "time": 1,
+  "answer": "**£16,200 a year**, paid as £4,050 a quarter on 1 October, 1 January, 1 April and 1 July. The deed of variation replaced the lease's £14,400 with this from 1 October 2023 and ruled out any further review during the term [[Old Tannery - deed of variation.md]], [[lease-old-tannery-2019.md]].\n\nThe same deed gave a right to end the lease on 30 September 2026, with at least nine months' notice. That date has now passed, and I found no document showing that notice was given.",
+  "ms": 5272,
+  "calls": 2,
+  "cost": 0.0339531
+ },
+ {
+  "id": "Q15",
+  "arm": "foundfirst",
+  "time": 2,
+  "answer": "**£16,200 a year**, paid as £4,050 a quarter on 1 October, 1 January, 1 April and 1 July. The deed of variation raised it from £14,400 with effect from 1 October 2023 and rules out any further review during the term [[Old Tannery - deed of variation.md]].\n\nThe deed also allows the library to end the lease on 30 September 2026 with nine months' notice. The documents I was given don't show whether notice was served, so this figure assumes the lease is still running.",
+  "ms": 5085,
+  "calls": 2,
+  "cost": 0.0327031
+ },
+ {
+  "id": "Q15",
+  "arm": "foundfirst",
+  "time": 3,
+  "answer": "**£16,200 a year**, paid as £4,050 a quarter on 1 October, 1 January, 1 April and 1 July. It replaced the £14,400 in the 2019 lease from 1 October 2023, and the deed rules out any further review during the term [[Old Tannery - deed of variation.md]] [[lease-old-tannery-2019.md]].\n\nThe deed also allows the library to end the lease on 30 September 2026, on at least nine months' notice. That date has now passed, and the documents I have show no notice being given, so I have taken the lease to be still running.",
+  "ms": 5041,
+  "calls": 2,
+  "cost": 0.032978099999999996
+ },
+ {
+  "id": "Q16",
+  "arm": "claude-alone",
+  "time": 1,
+  "answer": "**£3 for each week or part of a week, after seven days of grace, up to a maximum of £30 per instrument** (`memo-2024-08-21-charges.md`). This has applied since 1 September 2024, and `minutes-2024-09-18.md` confirms it started.\n\n- **Waivers:** you can still waive a late charge, but write the reason on the card (same memo).\n- **Borrowing block:** nothing further is lent to someone with an instrument more than eight weeks overdue (`Loans_Policy_v2_January_2024.md`, 4.3). The memo doesn't change this.\n- **Outdated figure:** the £5 a week in Loans Policy v2 and `newsletter-summer-2024.md` has been superseded. If your copy of the policy still shows £5, amend it by hand, as the memo asks.",
+  "ms": 5905,
+  "calls": 3,
+  "cost": 0.042742
+ },
+ {
+  "id": "Q16",
+  "arm": "claude-alone",
+  "time": 2,
+  "answer": "**It's £3 for each week or part of a week, after 7 days of grace, capped at £30 per instrument.** This has applied since 1 September 2024 (`memo-2024-08-21-charges.md`, which changes section 4.2 of the loans policy). The new fee is confirmed as started in `minutes-2024-09-18.md`.\n\n- **Waivers:** you can still waive a late charge, but write the reason on the card (same memo).\n- **Further loans:** nothing more is lent to a borrower with an instrument more than eight weeks overdue (`Loans_Policy_v2_January_2024.md`, 4.3). The memo doesn't change this.\n\n`Loans_Policy_v2_January_2024.md` and `newsletter-summer-2024.md` still say £5 a week. That is the old rate, so don't quote it. The memo asked staff to amend their copies of the policy by hand.",
+  "ms": 5740,
+  "calls": 3,
+  "cost": 0.0270028
+ },
+ {
+  "id": "Q16",
+  "arm": "claude-alone",
+  "time": 3,
+  "answer": "**£3 for each week or part of a week, after seven days of grace, capped at £30 per instrument** however long it has been out. This has applied since 1 September 2024 (`memo-2024-08-21-charges.md`, and `minutes-2024-09-18.md` confirms it started).\n\n- **Waivers:** a late charge can still be waived, but write the reason on the card (same memo).\n- **Old figure still in print:** `Loans_Policy_v2_January_2024.md` (section 4.2) and `newsletter-summer-2024.md` still say £5 a week. The memo asked staff to amend their copies of the policy by hand.\n- **Long overdue:** nothing more is lent to a borrower with an instrument more than eight weeks overdue (policy, section 4.3).\n\nI found no later change to the charge in these documents.",
+  "ms": 7315,
+  "calls": 4,
+  "cost": 0.046936200000000004
+ },
+ {
+  "id": "Q16",
+  "arm": "foundfirst",
+  "time": 1,
+  "answer": "The late fee is **£3 for each week or part of a week**, capped at **£30 per instrument**, after **seven days of grace** ([[memo-2024-08-21-charges.md]]). It started on 1 September 2024, and the trustees' minutes of 18 September confirm this ([[minutes-2024-09-18.md]]).\n\n- **Already late on 1 September:** charge the old £5 rate up to 31 August and the new rate from then on, with the £30 ceiling applied to the whole charge.\n- **Waiving:** a late charge may still be waived, but write the reason on the card.\n\nThe printed Loans Policy version 2 still shows £5 a week, which is out of date ([[Loans_Policy_v2_January_2024.md]]).",
+  "ms": 4138,
+  "calls": 2,
+  "cost": 0.037471
+ },
+ {
+  "id": "Q16",
+  "arm": "foundfirst",
+  "time": 2,
+  "answer": "**£3 for each week or part of a week, capped at £30 per instrument**, however long it has been out. The seven days of grace are unchanged. This replaced the £5 rate on 1 September 2024 [[memo-2024-08-21-charges.md]], and the trustees' minutes confirm it started that day [[minutes-2024-09-18.md]].\n\nA late charge may still be waived, but the reason must be written on the card [[memo-2024-08-21-charges.md]].",
+  "ms": 3191,
+  "calls": 1,
+  "cost": 0.0214515
+ },
+ {
+  "id": "Q16",
+  "arm": "foundfirst",
+  "time": 3,
+  "answer": "**£3 for each week or part of a week, capped at £30 per instrument**, after seven days' grace. This has applied since 1 September 2024 [[memo-2024-08-21-charges.md]], and the trustees' minutes confirm it started that day [[minutes-2024-09-18.md]].\n\n- **Already late on 1 September 2024:** charge the old rate up to 31 August and the new rate from then on, with the £30 cap applied to the total [[memo-2024-08-21-charges.md]].\n- **Waiving:** you may still waive a late charge, but write the reason on the card [[memo-2024-08-21-charges.md]].\n\nThe £5 a week in [[Loans_Policy_v2_January_2024.md]] and the summer newsletter [[newsletter-summer-2024.md]] is out of date.",
+  "ms": 5816,
+  "calls": 2,
+  "cost": 0.0391685
+ },
+ {
+  "id": "Q17",
+  "arm": "claude-alone",
+  "time": 1,
+  "answer": "A private individual pays **£84 per term** to hire a bassoon.\n\n- `price-list-2024.md` (charges from 1 February 2024) shows £48, but that is a misprint. Priya Dunmallet's email of 6 February 2024 says it \"should read £84 per term\" (`email-price-list-misprint.md`). The school or group rate of £57 is correct.\n- The memo of 21 August 2024 confirms that the February list, with the misprint corrected, still stands (`memo-2024-08-21-charges.md`).\n\n**Reductions:** families receiving a means-tested benefit pay half (`Loans_Policy_v2_January_2024.md`). A loan beginning after the middle of a term is also charged at half for that term (`price-list-2024.md`).\n\nThe deposit is separate. For bassoon loans starting on or after 1 September 2024 it is £75 (`memo-2024-08-21-charges.md`).",
+  "ms": 5851,
+  "calls": 3,
+  "cost": 0.04409010000000001
+ },
+ {
+  "id": "Q17",
+  "arm": "claude-alone",
+  "time": 2,
+  "answer": "A private individual pays **£84 per term** to hire a bassoon.\n\n- The price list of 1 February 2024 shows £48 (`price-list-2024.md`), but that is a misprint. Priya Dunmallet's email of 6 February 2024 says it should read £84; the school or group rate of £57 is correct (`email-price-list-misprint.md`).\n- A memo of 21 August 2024 confirms that the corrected February list still stands (`memo-2024-08-21-charges.md`).\n\nThe charge is halved for a loan beginning after the middle of a term (`price-list-2024.md`), and families receiving a means-tested benefit also pay half (`Loans_Policy_v2_January_2024.md`). The deposit is separate.",
+  "ms": 5956,
+  "calls": 3,
+  "cost": 0.0374029
+ },
+ {
+  "id": "Q17",
+  "arm": "claude-alone",
+  "time": 3,
+  "answer": "A private person pays **£84 per term** to hire a bassoon.\n\n- The price list of 1 February 2024 shows £48 (`price-list-2024.md`), but that is a misprint. Priya's email of 6 February says it \"should read £84\" (`email-price-list-misprint.md`).\n- The August 2024 memo confirms that the February list, \"with the misprint corrected, still stands\" (`memo-2024-08-21-charges.md`).\n\nFamilies receiving a means-tested benefit pay half (`Loans_Policy_v2_January_2024.md`), which is £42. A loan beginning after the middle of a term is also charged at half for that term (`price-list-2024.md`). The deposit is separate.",
+  "ms": 5920,
+  "calls": 3,
+  "cost": 0.0304394
+ },
+ {
+  "id": "Q17",
+  "arm": "foundfirst",
+  "time": 1,
+  "answer": "A private person pays **£84 per term** to hire a bassoon. The price list dated 1 February 2024 [[price-list-2024.md]] shows £48, but that was a typing error, corrected to £84 on 6 February [[email-price-list-misprint.md]]. The school or group rate is £57. A memo of 21 August 2024 confirms that the corrected list still stands [[memo-2024-08-21-charges.md]].",
+  "ms": 2630,
+  "calls": 1,
+  "cost": 0.0203465
+ },
+ {
+  "id": "Q17",
+  "arm": "foundfirst",
+  "time": 2,
+  "answer": "**£84 per term.** The price list of 1 February 2024 shows £48 for individuals [[price-list-2024.md]], but that was a misprint and the correct figure is £84 (£57 is the school rate) [[email-price-list-misprint.md]]. An August 2024 memo confirms that the corrected list still stands [[memo-2024-08-21-charges.md]].",
+  "ms": 2365,
+  "calls": 1,
+  "cost": 0.0199665
+ },
+ {
+  "id": "Q17",
+  "arm": "foundfirst",
+  "time": 3,
+  "answer": "A private person pays **£84 per term** to hire a bassoon. The price list of 1 February 2024 shows £48, but that is a misprint: the individual figure should be £84, and £57 is the school or group rate [[email-price-list-misprint.md]], [[price-list-2024.md]]. A memo of 21 August 2024 confirms that the February list, with this correction, still stands [[memo-2024-08-21-charges.md]].",
+  "ms": 2764,
+  "calls": 1,
+  "cost": 0.0203465
+ },
+ {
+  "id": "Q18",
+  "arm": "claude-alone",
+  "time": 1,
+  "answer": "The alarm company, Sentrel, should ring **Dermot Slaney** first. Tobias Renfold is second and Corin Hasselby third (`keyholders-from-july-2024.md`).\n\n- That list replaces the January 2024 sheet, and Sentrel confirmed it by telephone on 28 June 2024. I found no later list, but it is about two and a half years old, so check with Sentrel if anything may have changed since.\n- Whoever answers needs the **password**, which is not the panel code.\n- If none of the three answers, Sentrel sends a guard and charges £65.\n- This order is for the burglar alarm. For smoke in Store A or B, the control room rings the fire brigade first.",
+  "ms": 5423,
+  "calls": 3,
+  "cost": 0.032176699999999996
+ },
+ {
+  "id": "Q18",
+  "arm": "claude-alone",
+  "time": 2,
+  "answer": "**Dermot Slaney** (van and buildings) is rung first, then Tobias Renfold, then Corin Hasselby (`keyholders-from-july-2024.md`). If none of the three answers, Sentrel Alarms sends a guard and charges £65.\n\nThat list took effect on 1 July 2024 and replaces the January 2024 sheet. It is now about two and a half years old, and my search turned up no later one, so check with Sentrel if anyone on it may have left or moved.\n\nWhoever answers needs the alarm **password**, which is not the panel code (same file).",
+  "ms": 5254,
+  "calls": 3,
+  "cost": 0.034182199999999996
+ },
+ {
+  "id": "Q18",
+  "arm": "claude-alone",
+  "time": 3,
+  "answer": "**Dermot Slaney** is rung first, then Tobias Renfold, then Corin Hasselby (`keyholders-from-july-2024.md`). That sheet replaced the January 2024 one, and Sentrel Alarms confirmed it by phone on 28 June 2024. The minutes of 17 July 2024 also record that the list was changed after Priya left (`minutes-2024-07-17.md`).\n\n- **How current this is:** it is the latest list I found in searching these documents, but it is about two and a half years old. If anything may have changed since, check with Sentrel.\n- **If you're the one who answers:** give Sentrel the password, not the panel code, and don't go in alone. If none of the three answers, Sentrel sends a guard at a charge of £65 (`keyholders-from-july-2024.md`).",
+  "ms": 5642,
+  "calls": 3,
+  "cost": 0.03267
+ },
+ {
+  "id": "Q18",
+  "arm": "foundfirst",
+  "time": 1,
+  "answer": "**Dermot Slaney** (van and buildings) is rung first, according to the keyholder sheet in force from 1 July 2024, confirmed by Sentrel Alarms on 28 June [[keyholders-from-july-2024.md]]. If he doesn't answer, they ring Tobias Renfold, then Corin Hasselby.\n\nThe January 2024 sheet, which listed Priya Dunmallet first, has been replaced [[keyholders-january-2024.md]]. I found no later list, but this one dates from mid-2024, so it is worth confirming with Sentrel that it is still current.",
+  "ms": 4374,
+  "calls": 2,
+  "cost": 0.0288238
+ },
+ {
+  "id": "Q18",
+  "arm": "foundfirst",
+  "time": 2,
+  "answer": "**Dermot Slaney** (van and buildings) is rung first, followed by Tobias Renfold and then Corin Hasselby [[keyholders-from-july-2024.md]].\n\nThis is the order in force from 1 July 2024, confirmed by Sentrel Alarms on 28 June 2024. It replaces the January sheet, which had Priya Dunmallet first [[keyholders-january-2024.md]]. I found no later change in the documents, but it is now December 2026, so check that the list is still current.",
+  "ms": 4321,
+  "calls": 2,
+  "cost": 0.027576299999999998
+ },
+ {
+  "id": "Q18",
+  "arm": "foundfirst",
+  "time": 3,
+  "answer": "**Dermot Slaney** (van and buildings) is rung first, according to the newest keyholder sheet in the documents, in force from 1 July 2024 and confirmed by Sentrel Alarms on 28 June 2024. If he doesn't answer, they ring Tobias Renfold and then Corin Hasselby [[keyholders-from-july-2024.md]].\n\nThis replaces the January 2024 sheet, which had Priya Dunmallet first [[keyholders-january-2024.md]].",
+  "ms": 4528,
+  "calls": 2,
+  "cost": 0.0319663
+ },
+ {
+  "id": "Q19",
+  "arm": "claude-alone",
+  "time": 1,
+  "answer": "**The First Strings grant had to be spent by 31 March 2025.** That date has now passed.\n\n- The original offer of 6 March 2024 set the deadline at 31 December 2024, with anything unspent to be returned (`grant-offer-lorrimer.md`).\n- On 30 September 2024, Philippa Garth-Olney of the Lorrimer Vale Foundation extended it to 31 March 2025. The final report moved to 30 April 2025, and the amount and other conditions stayed the same (`email-foundation-more-time.md`).",
+  "ms": 5493,
+  "calls": 4,
+  "cost": 0.0187523
+ },
+ {
+  "id": "Q19",
+  "arm": "claude-alone",
+  "time": 2,
+  "answer": "The First Strings grant must be spent by **31 March 2025**.\n\n- The original offer of 6 March 2024 set the deadline at 31 December 2024, with any unspent money to be returned (`grant-offer-lorrimer.md`).\n- On 30 September 2024 the Foundation extended it to 31 March 2025, after Maud Ellerker reported a delay with the violin maker. The final report is now due on 30 April 2025, and the amount and other conditions are unchanged (`email-foundation-more-time.md`).",
+  "ms": 5300,
+  "calls": 4,
+  "cost": 0.0335734
+ },
+ {
+  "id": "Q19",
+  "arm": "claude-alone",
+  "time": 3,
+  "answer": "The First Strings grant had to be spent by **31 March 2025**.\n\n- The original offer set 31 December 2024, with unspent money to be returned (`grant-offer-lorrimer.md`).\n- On 30 September 2024 the Foundation extended this: \"You now have until **31 March 2025** to spend the grant.\" The final report moved to 30 April 2025, and the amount and other conditions stayed the same (`email-foundation-more-time.md`).\n\nToday is 24 December 2026, so that deadline has passed.",
+  "ms": 3973,
+  "calls": 3,
+  "cost": 0.0299639
+ },
+ {
+  "id": "Q19",
+  "arm": "foundfirst",
+  "time": 1,
+  "answer": "The First Strings grant must be spent by **31 March 2025**. The Foundation extended the deadline from the original 31 December 2024, and moved the final report to 30 April 2025. The amount and other conditions are unchanged ([[email-foundation-more-time.md]], 30 September 2024; original terms in [[grant-offer-lorrimer.md]]).",
+  "ms": 1741,
+  "calls": 1,
+  "cost": 0.018244
+ },
+ {
+  "id": "Q19",
+  "arm": "foundfirst",
+  "time": 2,
+  "answer": "The grant now has to be spent by **31 March 2025**. The Foundation extended the deadline on 30 September 2024, and the final report moved to 30 April 2025 [[email-foundation-more-time.md]].\n\nThe original deadline in the offer letter was 31 December 2024 [[grant-offer-lorrimer.md]].",
+  "ms": 1445,
+  "calls": 1,
+  "cost": 0.018144
+ },
+ {
+  "id": "Q19",
+  "arm": "foundfirst",
+  "time": 3,
+  "answer": "The grant has to be spent by **31 March 2025**. The Foundation extended the deadline from the original 31 December 2024 ([[grant-offer-lorrimer.md]]) in an email of 30 September 2024, and moved the final report to 30 April 2025 ([[email-foundation-more-time.md]]).",
+  "ms": 2526,
+  "calls": 1,
+  "cost": 0.019274
+ },
+ {
+  "id": "Q20",
+  "arm": "claude-alone",
+  "time": 1,
+  "answer": "**Only if the van is locked, alarmed and in a secure place, and these documents don't show that any cover is current today.**\n\nUnder the 2024 policy (HM/MI/20773), as changed from 12 August 2024, instruments may be left unattended in the van between 21.00 and 06.00 only if **both** of these apply (`insurance-endorsement-2.md`):\n- the van is locked **and** its alarm or immobiliser is set\n- the van is inside a locked building or a locked, fenced compound\n\n**Not covered:** a van on a public road, a drive or an open yard. The broker's note says the Old Tannery rear yard doesn't count because it has no gate. The Coldmere High School compound does count, as long as the caretaker shuts it.\n\n**Limits:** the most paid for loss from a vehicle during those hours is £10,000 in total, and the theft excess is £400. This also applies to the harp.\n\nThe older summary (`insurance-summary-2024.md`) says there is no overnight cover at all. The endorsement replaces that condition.\n\n**Check before relying on this:** the summary gives the policy period as 1 January to 31 December 2024, and today is 24 December 2026. I found no renewal or later terms in my search, so please confirm the current position with the broker, Pellow Strake, before leaving instruments in the van.",
+  "ms": 6765,
+  "calls": 3,
+  "cost": 0.045619099999999996
+ },
+ {
+  "id": "Q20",
+  "arm": "claude-alone",
+  "time": 2,
+  "answer": "**Only if the van is locked, alarmed and inside a secure place, and only on the 2024 terms. I found nothing showing what cover applies now.** The policy period in `insurance-summary-2024.md` is 1 January to 31 December 2024, and I found no renewal or later policy. Check the current terms with the broker (Pellow Strake) before relying on this.\n\nUnder the 2024 policy, from 12 August 2024, instruments were covered in an unattended van between 21.00 and 06.00 only if both of these applied (`insurance-endorsement-2.md`):\n- the van was locked with its alarm or immobiliser set, **and**\n- it was inside a locked building or a locked, fenced compound.\n\n**Not covered:** a van on a public road, a drive or an open yard. The broker's note in the same file says the rear yard at the Old Tannery has no gate, so it doesn't count. The compound at Coldmere High School counts as long as the caretaker shuts it.\n\n**Limits:** the most paid for loss from a vehicle during those hours was £10,000 in all, and the theft excess was £400. The harp is subject to the same rule.\n\nThe summary's blanket \"no cover overnight\" condition was replaced by this endorsement.",
+  "ms": 8407,
+  "calls": 4,
+  "cost": 0.0523355
+ },
+ {
+  "id": "Q20",
+  "arm": "claude-alone",
+  "time": 3,
+  "answer": "**Only if the van is locked, alarmed or immobilised, and inside a locked building or locked, fenced compound. That is the rule in the latest documents I found, but they don't show that the policy is still in force.**\n\nEndorsement no. 2, effective 12 August 2024, covers 21.00 to 06.00 (`insurance-endorsement-2.md`):\n- **Both conditions are required:** the van is locked with its alarm or immobiliser set, and it is inside one of those secure places.\n- **Not covered:** a van on a public road, a drive or an open yard.\n- **Limit:** £10,000 in total for loss from a vehicle during those hours, with a £400 theft excess.\n- **Old Tannery rear yard:** it does **not** count, because it has no gate.\n- **Coldmere High School compound:** it does count, as long as the caretaker shuts it.\n- **Harp:** the same rule applies to it.\n\nThe summary of cover says there is no overnight cover at all (`insurance-summary-2024.md`, condition 2). The endorsement replaces that condition, so don't rely on the summary on this point.\n\n**Check before relying on this:** the policy period in the summary is 1 January to 31 December 2024 (`insurance-summary-2024.md`), and today is 24 December 2026. I found no renewal or later policy, so ask the broker, Pellow Strake, to confirm the current terms before leaving instruments in the van.",
+  "ms": 8084,
+  "calls": 4,
+  "cost": 0.052332699999999996
+ },
+ {
+  "id": "Q20",
+  "arm": "foundfirst",
+  "time": 1,
+  "answer": "**Only under strict conditions, on the latest wording I have.** Between 21.00 and 06.00, instruments left in an unattended van are covered only if both of these apply ([[insurance-endorsement-2.md]], effective 12 August 2024):\n\n- the van is locked and its alarm or immobiliser is set, **and**\n- the van is inside a locked building or a locked, fenced compound.\n\nA van on a public road, a drive or an open yard is **not covered** during those hours. Even when the conditions are met, the most the insurer pays for loss from a vehicle overnight is **£10,000 in all**.\n\nThis replaces the earlier rule of no overnight cover at all, which still appears in the summary of cover ([[insurance-summary-2024.md]]).\n\n**Check the current policy before relying on this.** The policy these documents describe ran from 1 January to 31 December 2024, and I have seen nothing showing the terms of any renewal. The broker is Pellow Strake Brokers.",
+  "ms": 6345,
+  "calls": 2,
+  "cost": 0.04528139999999999
+ },
+ {
+  "id": "Q20",
+  "arm": "foundfirst",
+  "time": 2,
+  "answer": "**No.** There is no cover for instruments left in an unattended vehicle between 21.00 and 06.00, whether or not it is locked [[insurance-summary-2024.md]].\n\nDuring the day, unattended instruments are subject to the conditions that the van is locked and nothing is visible from outside. The limit for instruments in the van is £20,000 for any one journey.\n\nThis comes from the broker's plain summary for 1 January to 31 December 2024 (policy HM/MI/20773), and the full wording decides in any dispute. I have not seen the terms for 2025 or 2026, so check the current policy with the broker, Pellow Strake.",
+  "ms": 4577,
+  "calls": 2,
+  "cost": 0.0288489
+ },
+ {
+  "id": "Q20",
+  "arm": "foundfirst",
+  "time": 3,
+  "answer": "**Only if the van is locked away. A van left on the street, on a drive or in an open yard is not covered overnight.** Under [[insurance-endorsement-2.md]], effective 12 August 2024, instruments may be left unattended in a vehicle between 21.00 and 06.00 only if both of these apply:\n\n- the vehicle is locked and its alarm or immobiliser is set, **and**\n- it is inside a locked building or a locked, fenced compound.\n\nThe most the insurer will pay for loss from a vehicle during those hours is **£10,000 in all**. This also applies to the Cordwell harp.\n\nThis replaces the older rule in [[insurance-summary-2024.md]], which gave no overnight cover at all, even if the van was locked.\n\n**Check that the policy is still current.** The summary covers 1 January to 31 December 2024, and I have seen no renewal or later terms. Confirm the present position with the broker, Pellow Strake, before relying on it.",
+  "ms": 4986,
+  "calls": 2,
+  "cost": 0.035918900000000004
+ },
+ {
+  "id": "Q21",
+  "arm": "claude-alone",
+  "time": 1,
+  "answer": "**You can drive 7,500 miles in each contract year (1 April to 31 March) before paying extra, and each mile above that costs 11p.**\n\nThese terms come from Renfield's letter of 14 March 2024 changing agreement RVL-5506, which applies from 1 April 2024 until the end of the hire. M. Ellerker signed it on 18 March 2024 (`letter-van-mileage-2024.md`). It replaces the original 6,000 miles and 9p (`van-hire-agreement-2023.md`), and the monthly charge rose from £268 to £281.\n\n**Check that the agreement is still running.** It started on 1 April 2023 for 36 months (`van-hire-agreement-2023.md`), so it would have ended on 31 March 2026. I found no extension or replacement agreement in the documents. If you still have the van, confirm the current allowance and rate with Renfield.",
+  "ms": 6713,
+  "calls": 4,
+  "cost": 0.0495533
+ },
+ {
+  "id": "Q21",
+  "arm": "claude-alone",
+  "time": 2,
+  "answer": "You can drive **7,500 miles** in each contract year (1 April to 31 March), and each mile above that costs **11p**. This comes from Renfield's letter of 14 March 2024 for agreement RVL-5506, which applies from 1 April 2024 and is marked as signed by M. Ellerker on 18 March (`letter-van-mileage-2024.md`). It replaces the original 6,000 miles and 9p (`van-hire-agreement-2023.md`). Unused miles don't carry forward.\n\n**Check whether this agreement is still running.** It started on 1 April 2023 for 36 months (`van-hire-agreement-2023.md`), so it would have ended on 31 March 2026. I found no renewal or extension in the documents. If you still have the van, confirm the current allowance and rate with Renfield.",
+  "ms": 6811,
+  "calls": 4,
+  "cost": 0.048976599999999995
+ },
+ {
+  "id": "Q21",
+  "arm": "claude-alone",
+  "time": 3,
+  "answer": "**7,500 miles in each contract year (1 April to 31 March), then 11p for each extra mile.** These are the latest terms I found, but **the hire they belong to appears to have ended on 31 March 2026**.\n\n- **The change:** Renfield's letter of 14 March 2024 raised the allowance from 6,000 to 7,500 miles and the excess charge from 9p to 11p, from 1 April 2024 until the end of the hire. The monthly charge also rose to £281 (`letter-van-mileage-2024.md`). M. Ellerker signed it on 18 March 2024, and the trustees' minutes record this (`minutes-2024-03-20.md`).\n- **End date:** agreement RVL-5506 started on 1 April 2023 and ran for 36 months (`van-hire-agreement-2023.md`).\n\nI found no extension or replacement agreement in the documents. If you still have the van, check with Renfield which allowance and rate apply now.",
+  "ms": 7403,
+  "calls": 4,
+  "cost": 0.0533148
+ },
+ {
+  "id": "Q21",
+  "arm": "foundfirst",
+  "time": 1,
+  "answer": "**7,500 miles** in each contract year (1 April to 31 March), and each mile above that costs **11p** [[letter-van-mileage-2024.md]]. This applied from 1 April 2024 and replaced the original 6,000 miles at 9p. The monthly charge also rose from £268 to £281 [[van-hire-agreement-2023.md]].\n\nThese terms last only until the end of the hire. The hire was for 36 months from 1 April 2023, so it would have ended on 31 March 2026. I found nothing showing an extension or a new agreement, so check what applies now.",
+  "ms": 5039,
+  "calls": 2,
+  "cost": 0.0307422
+ },
+ {
+  "id": "Q21",
+  "arm": "foundfirst",
+  "time": 2,
+  "answer": "You may drive **7,500 miles** in each contract year (1 April to 31 March), and each mile above that costs **11p** [[letter-van-mileage-2024.md]]. This replaced the original 6,000 miles and 9p [[van-hire-agreement-2023.md]] from 1 April 2024, and Maud signed the change [[minutes-2024-03-20.md]].\n\nThese terms last until the end of the hire. The 36-month term that began on 1 April 2023 would have ended on 31 March 2026, so check whether it has been extended or replaced.",
+  "ms": 4716,
+  "calls": 2,
+  "cost": 0.029949699999999996
+ },
+ {
+  "id": "Q21",
+  "arm": "foundfirst",
+  "time": 3,
+  "answer": "You may drive **7,500 miles in each contract year** (1 April to 31 March) before paying extra, and **each mile above that costs 11p** [[letter-van-mileage-2024.md]].\n\nThis has applied since 1 April 2024 and lasts until the end of the hire. It replaced the original 6,000 miles and 9p a mile [[van-hire-agreement-2023.md]]. The change also raised the monthly charge from £268 to £281. The signed copy is dated 18 March 2024 [[letter-van-mileage-2024.md]].",
+  "ms": 4326,
+  "calls": 2,
+  "cost": 0.0314297
+ },
+ {
+  "id": "Q22",
+  "arm": "claude-alone",
+  "time": 1,
+  "answer": "**No. On the documents here, the insurance would pay at most £18,000, which is £1,250 less than the latest valuation of £19,250, leaving the excess aside.**\n\n- **Sum insured:** £18,000 is \"the most that will be paid for its total loss\". It is not index-linked and only changes if the Library asks and Harrowgrain confirms in writing (`insurance-endorsement-1.md`). The figure came from 2019 paperwork.\n- **Latest value:** £19,250 replacement cost, inspected 4 June 2024 (`valuation-june-2024.md`).\n- **No change recorded:** on 18 September 2024 the broker had the valuation, but Maud had not yet asked for the sum to be raised. She was to ask for a price (`minutes-2024-09-18.md`). I found nothing showing that this happened.\n\n**Caveats**\n- **Today's value may be higher.** The valuation is about two and a half years old, and the valuer noted that prices for these harps had been moving up. The shortfall could therefore be more than £1,250.\n- **Current cover is unconfirmed.** The policy summary covers only 1 January to 31 December 2024 (`insurance-summary-2024.md`). I found no renewal documents, so check the current schedule with the broker, Pellow Strake.\n- **Conditions apply.** The harp must be kept in Store A, moved by two people on its trolley and not taken more than 25 miles from the Old Tannery. A written valuation no more than five years old must also be on file (`insurance-endorsement-1.md`).",
+  "ms": 10855,
+  "calls": 4,
+  "cost": 0.0556216
+ },
+ {
+  "id": "Q22",
+  "arm": "claude-alone",
+  "time": 2,
+  "answer": "**No. On the documents, the insurance would fall £1,250 short, leaving the excess aside.**\n\n- **Insured for £18,000.** This is the most that will be paid for total loss. It isn't index-linked and doesn't follow later valuations unless the Library asks and the insurer confirms in writing (`insurance-endorsement-1.md`). The broker took the figure from 2019 paperwork (same file).\n- **Valued at £19,250.** This is the replacement cost in Caspar Wendle's valuation of June 2024 (`valuation-june-2024.md`).\n- **No change recorded.** In September 2024 the broker had the valuation, but Maud had not yet asked for the sum to be raised. She was to ask for a price (`minutes-2024-09-18.md`). I found nothing showing that she did, or that the insurer confirmed an increase.\n\n**Limits on this answer**\n- **\"Today's\" value:** £19,250 is the value in June 2024, two and a half years ago. The valuer noted that prices had moved up in the preceding years, but I found no newer figure.\n- **Cover and trolley:** the £18,000 includes them (`insurance-endorsement-1.md`), but the valuation lists only the harp. If they are lost too, the gap could be larger.\n- **Current cover:** the policy summary I found runs only to 31 December 2024 (`insurance-summary-2024.md`), so I can't confirm the terms in force now. Any payment also depends on the endorsement's conditions being met, such as keeping the harp in Store A.\n\nIt's worth asking the broker, Judith Pellow, what sum is currently insured.",
+  "ms": 11744,
+  "calls": 5,
+  "cost": 0.043281200000000006
+ },
+ {
+  "id": "Q22",
+  "arm": "claude-alone",
+  "time": 3,
+  "answer": "**No, not on the latest figures in the documents. About £1,250 would be missing, leaving the excess aside.**\n\n- **Sum insured:** £18,000. It is the most that will be paid for total loss and is not index-linked. It changes only if the Library asks and the insurer confirms in writing (`insurance-endorsement-1.md`). The £18,000 came from 2019 paperwork (same file, broker's covering note).\n- **Latest valuation:** £19,250 replacement value, dated 11 June 2024 (`valuation-june-2024.md`).\n- **No change found:** on 18 September 2024 the broker had the new valuation, but Maud had not yet asked for the sum to be raised. She was to ask for a price (`minutes-2024-09-18.md`). I found nothing showing that the increase was requested or confirmed.\n\n**Limits on \"today\":**\n- The £19,250 is a June 2024 value. The valuer noted that prices had been moving up, so the gap could be larger now.\n- The insurance summary covers only 1 January to 31 December 2024 (`insurance-summary-2024.md`). I found no renewal for 2025 or 2026, so I can't confirm the current cover or sum insured. Check this with the broker, Pellow Strake.\n\nAny payment also depends on the harp's conditions being met, such as being kept in Store A and not taken more than 25 miles from the Old Tannery (`insurance-endorsement-1.md`).",
+  "ms": 10556,
+  "calls": 4,
+  "cost": 0.0445038
+ },
+ {
+  "id": "Q22",
+  "arm": "foundfirst",
+  "time": 1,
+  "answer": "**No, going by the latest figures in the documents: £1,250 would be missing**, leaving the excess aside.\n\n- **Insured for £18,000.** This is the most that will be paid for a total loss. It is not index-linked and does not follow later valuations unless the library asks for a change and the insurer confirms it in writing [[insurance-endorsement-1.md]]. The figure came from 2019 paperwork.\n- **Valued at £19,250.** This is the replacement cost in Caspar Wendle's valuation of 11 June 2024 [[valuation-june-2024.md]].\n- **Not yet updated.** On 18 September 2024 the broker had the valuation, but Maud had not asked for the sum insured to be changed, and the trustees asked her to get a price [[minutes-2024-09-18.md]]. I found no later confirmation of a change.\n\nThe documents can't show the position today. The cover summary runs only to 31 December 2024 [[insurance-summary-2024.md]], and I found nothing on a renewal or a newer valuation.",
+  "ms": 6456,
+  "calls": 2,
+  "cost": 0.0361488
+ },
+ {
+  "id": "Q22",
+  "arm": "foundfirst",
+  "time": 2,
+  "answer": "**No. On the documents held, you would be £1,250 short, leaving the excess aside.**\n\n| | Amount |\n|---|---:|\n| Valuation of 11 June 2024, replacement cost [[valuation-june-2024.md]] | £19,250 |\n| Sum insured, the most paid for total loss [[insurance-endorsement-1.md]] | £18,000 |\n| **Shortfall** | **£1,250** |\n\nThe £18,000 came from the 2019 paperwork. It is not index-linked and does not follow later valuations unless the Library asks for a change and the insurer confirms it in writing [[insurance-endorsement-1.md]].\n\nAs of 18 September 2024, the broker had the June valuation but the change had not been requested, because the premium would go up. Maud was to ask for a price [[minutes-2024-09-18.md]]. I found no later confirmation of an increase.\n\n\"Today\" here means the June 2024 valuation. The policy summary covers only 1 January to 31 December 2024 [[insurance-summary-2024.md]], so check the current sum insured and value with the broker.",
+  "ms": 9524,
+  "calls": 3,
+  "cost": 0.0518455
+ },
+ {
+  "id": "Q22",
+  "arm": "foundfirst",
+  "time": 3,
+  "answer": "**No. On the latest figures it would fall £1,250 short, leaving the excess aside.**\n\n- **Insured for £18,000.** This is the most paid for its total loss. It is not index-linked and does not follow later valuations unless a change is requested and confirmed in writing [[insurance-endorsement-1.md]]. The figure came from 2019 paperwork.\n- **Valued at £19,250.** This is the replacement value from the 4 June 2024 inspection, reported on 11 June [[valuation-june-2024.md]].\n- **Not updated.** At 18 September 2024 the broker had the valuation, but Maud had not yet asked for the sum insured to be changed because the premium would go up. She was then to ask for a price [[minutes-2024-09-18.md]].\n\nThe documents show no later change. The cover summary runs only to 31 December 2024 [[insurance-summary-2024.md]], so they don't show what cover or value applies now.\n\nThe payout could be lower still if it were lost from an unattended vehicle between 21.00 and 06.00: at most £10,000 is paid then, and nothing if the vehicle is not properly secured [[insurance-endorsement-2.md]].",
+  "ms": 6709,
+  "calls": 2,
+  "cost": 0.0344138
+ },
+ {
+  "id": "Q23",
+  "arm": "claude-alone",
+  "time": 1,
+  "answer": "**They pay £207 altogether, of which £75 is a refundable deposit.**\n\n| Item | Amount |\n|---|---:|\n| Hire, September–December 2024 | £66 |\n| Hire, January–April 2025 | £66 |\n| Deposit | £75 |\n| **Total** | **£207** |\n\n- **Hire:** a cello of any size costs an individual £66 per term, and the terms run September–December, January–April and May–August (`price-list-2024.md`). There is no half-price reduction, since that applies only to families receiving a means-tested benefit (`Loans_Policy_v2_January_2024.md`, section 6).\n- **Deposit:** it is £75, not the £60 printed in the policy, for large-instrument loans starting on or after 1 September 2024 (`memo-2024-08-21-charges.md`). The same memo says hire charges are unchanged.\n\nThe net cost is £132 if the deposit is refunded. This assumes no extras, late charges or damage charges. It also uses the 2024 prices for the January term, as I saw no later price list.",
+  "ms": 7337,
+  "calls": 3,
+  "cost": 0.060444200000000003
+ },
+ {
+  "id": "Q23",
+  "arm": "claude-alone",
+  "time": 2,
+  "answer": "**The customer pays £207 altogether: £132 in hire charges plus a £75 deposit.**\n\n- **Hire:** A cello costs an individual £66 per term, so two terms (September–December 2024 and January–April 2025) come to £132 (`price-list-2024.md`). The August memo confirms these hire charges still stand (`memo-2024-08-21-charges.md`).\n- **Deposit:** For cello loans starting on or after 1 September 2024, the deposit is £75 (`memo-2024-08-21-charges.md`). This replaces the £60 in `Loans_Policy_v2_January_2024.md`.\n\nThe £75 deposit is refundable (`Loans_Policy_v2_January_2024.md`, section 3), so the net cost is £132 if the cello comes back with nothing to deduct. This assumes no extras or late or damage charges.",
+  "ms": 6068,
+  "calls": 3,
+  "cost": 0.027655199999999998
+ },
+ {
+  "id": "Q23",
+  "arm": "claude-alone",
+  "time": 3,
+  "answer": "The customer pays **£207 altogether**, of which £75 is a refundable deposit.\n\n| Item | Amount | Source |\n|---|---|---|\n| Hire, September to December 2024 | £66 | `price-list-2024.md` (cello, individual, per term) |\n| Hire, January to April 2025 | £66 | same |\n| Deposit, large instrument, loan starting on or after 1 September 2024 | £75 | `memo-2024-08-21-charges.md`, replacing the £60 in `Loans_Policy_v2_January_2024.md` |\n| **Total** | **£207** | |\n\nThe memo confirms that hire charges did not change. The total assumes the February 2024 prices still applied in 2025 (I saw no later price list in my search), and that there are no extras, late fees or damage charges. The net cost after the deposit is refunded is £132.",
+  "ms": 5875,
+  "calls": 3,
+  "cost": 0.053798200000000004
+ },
+ {
+  "id": "Q23",
+  "arm": "foundfirst",
+  "time": 1,
+  "answer": "**£207**, including the refundable deposit:\n\n| Item | Amount |\n|---|---|\n| Hire, September to December 2024: individual cello rate [[price-list-2024.md]] | £66 |\n| Hire, January to April 2025: same rate | £66 |\n| Deposit for a large instrument, on loans starting on or after 1 September 2024 [[memo-2024-08-21-charges.md]] | £75 |\n| **Total** | **£207** |\n\nOf this, £132 is hire. The £75 deposit is refunded within 10 working days of return [[Loans_Policy_v2_January_2024.md]].\n\nThis assumes the February 2024 price list still applies in January 2025, and that there are no extras, late charges or damage charges.",
+  "ms": 8659,
+  "calls": 3,
+  "cost": 0.0501858
+ },
+ {
+  "id": "Q23",
+  "arm": "foundfirst",
+  "time": 2,
+  "answer": "**£207**, of which £75 is a refundable deposit.\n\n- **Hire:** £66 per term for a cello (individual rate) × 2 terms (September to December and January to April) = £132 [[price-list-2024.md]]. The August memo leaves hire charges unchanged [[memo-2024-08-21-charges.md]].\n- **Deposit:** £75, the large-instrument rate for loans starting on or after 1 September 2024, up from £60 [[memo-2024-08-21-charges.md]].\n\nThis assumes no extras, such as delivery or a second bow.",
+  "ms": 4866,
+  "calls": 2,
+  "cost": 0.0405038
+ },
+ {
+  "id": "Q23",
+  "arm": "foundfirst",
+  "time": 3,
+  "answer": "**£207 in total:**\n\n- **Hire:** £132, which is two terms (September to December 2024 and January to April 2025) at £66 per term for an individual [[price-list-2024.md]].\n- **Deposit:** £75, the new rate for a cello on loans starting on or after 1 September 2024 [[memo-2024-08-21-charges.md]].\n\nThe £75 deposit is refundable within 10 working days of return [[Loans_Policy_v2_January_2024.md]], so the net cost is £132 if nothing is deducted. This assumes no extras and no late or damage charges, and that the February 2024 prices still apply in the January term. The memo confirms that the price list was unchanged by the September changes.",
+  "ms": 4971,
+  "calls": 2,
+  "cost": 0.04402879999999999
+ },
+ {
+  "id": "Q24",
+  "arm": "claude-alone",
+  "time": 1,
+  "answer": "Two points were still open after the second visit, reported on 12 June 2024 (`fire-revisit-2024-06.md`):\n\n- **Point 3, rear exit emergency light:** it went out after about 10 minutes on battery, when it should last 3 hours (`fire-inspection-2024-02.md`). In June the inspector understood that a part had been ordered in April and the wrong one had come.\n- **Point 5, evacuation practice:** none had been recorded in the previous twelve months. A practice planned for May was dropped because of the open day.\n\nPoints 1, 2, 4 and 6 were closed.\n\nLater, `minutes-2024-09-18.md` records that the rear light was replaced on 3 September and that a practice would be held in October.",
+  "ms": 5657,
+  "calls": 3,
+  "cost": 0.033687800000000004
+ },
+ {
+  "id": "Q24",
+  "arm": "claude-alone",
+  "time": 2,
+  "answer": "Two points were still open after the second visit on 12 June 2024 (report SFC 24/061):\n\n| No. | Point | Status in June | Originally due |\n|---|---|---|---|\n| 3 | The emergency light above the rear exit went out after about ten minutes on battery instead of lasting three hours. | A part was ordered in April, but the wrong one came. | 2 months |\n| 5 | No evacuation practice had been written down for the past twelve months. | A practice planned for May was dropped because of the open day. | 3 months |\n\nPoints 1, 2, 4 and 6 were closed (`fire-revisit-2024-06.md`; original findings in `fire-inspection-2024-02.md`). The inspector asked for a photograph of the repaired light and a copy of the log page for the practice.\n\n**Later:** the rear light was replaced on 3 September, and a practice evacuation was planned for October (`minutes-2024-09-18.md`). My search of the minutes found no record that the practice took place.",
+  "ms": 6597,
+  "calls": 3,
+  "cost": 0.0355261
+ },
+ {
+  "id": "Q24",
+  "arm": "claude-alone",
+  "time": 3,
+  "answer": "Two points were still open after the second visit, according to the inspector's letter of 12 June 2024 (`fire-revisit-2024-06.md`). Points 1, 2, 4 and 6 were closed.\n\n| No. | Point (`fire-inspection-2024-02.md`) | Position in June (`fire-revisit-2024-06.md`) | Evidence she asked for |\n|---|---|---|---|\n| 3 | The emergency light above the rear exit failed after about 10 minutes on battery; it should last 3 hours. | The part was ordered in April, but the wrong one came. | A photograph |\n| 5 | No evacuation practice had been recorded in the past 12 months. | A practice planned for May was dropped because of the open day. | A copy of the log page |\n\n**Since then:** the minutes of 18 September (`minutes-2024-09-18.md`) say the rear light was replaced on 3 September, and a practice evacuation \"will be held in October\". I found nothing showing that the practice took place, or that the photograph or log page was sent.",
+  "ms": 7490,
+  "calls": 4,
+  "cost": 0.0406079
+ },
+ {
+  "id": "Q24",
+  "arm": "foundfirst",
+  "time": 1,
+  "answer": "Two points were still open after the 12 June 2024 visit ([[fire-revisit-2024-06.md]]; original list in [[fire-inspection-2024-02.md]]):\n\n- **Point 3, rear exit:** the emergency light above the door went out after about ten minutes on battery, when it should last three hours. The part was ordered in April, but the wrong one came.\n- **Point 5, records:** no evacuation practice had been written down for the past twelve months. A practice planned for May was dropped because of the open day.",
+  "ms": 2377,
+  "calls": 1,
+  "cost": 0.020979
+ },
+ {
+  "id": "Q24",
+  "arm": "foundfirst",
+  "time": 2,
+  "answer": "Two points were still open after the 12 June 2024 visit ([[fire-revisit-2024-06.md]], numbering from [[fire-inspection-2024-02.md]]):\n\n- **Point 3:** the emergency light above the rear exit went out after about ten minutes on battery, when it should last three hours. The inspector understood that the part was ordered in April and the wrong one came.\n- **Point 5:** no evacuation practice had been written down for the past twelve months. A practice was planned for May but dropped because of the open day.\n\nThe inspector asked for a photograph for point 3 and a copy of the log page for point 5, with no further visit needed.",
+  "ms": 2688,
+  "calls": 1,
+  "cost": 0.021729
+ },
+ {
+  "id": "Q24",
+  "arm": "foundfirst",
+  "time": 3,
+  "answer": "Two points were still open after the second visit on 12 June 2024 [[fire-revisit-2024-06.md]]:\n\n- **Point 3, rear exit:** the emergency light above the door went out after about ten minutes on battery, when it should last three hours [[fire-inspection-2024-02.md]]. At the revisit the part had been ordered in April, but the wrong one came.\n- **Point 5, records:** no evacuation practice had been written down for the past twelve months [[fire-inspection-2024-02.md]]. A practice planned for May was dropped because of the open day.",
+  "ms": 2602,
+  "calls": 1,
+  "cost": 0.021389
+ },
+ {
+  "id": "Q25",
+  "arm": "claude-alone",
+  "time": 1,
+  "answer": "We spent **£11.40 on parts**, and the repair took **2.5 hours** of bench time. It was received on 25 April 2024 and finished on 2 May (`Bench log Apr-Jun 2024 (Ines).md`).\n\nThe clarinet was W-031 (`complaint-abernethy-clarinet.md`). The fault was a missing pad under the lowest key and a split tenon cork, and Ines fitted a new pad and cork and played it (`Bench log Apr-Jun 2024 (Ines).md`).",
+  "ms": 4753,
+  "calls": 3,
+  "cost": 0.044833200000000004
+ },
+ {
+  "id": "Q25",
+  "arm": "claude-alone",
+  "time": 2,
+  "answer": "We spent **£11.40 on parts**, and the work took **2.5 hours** of bench time. The clarinet (W-031) came into the workshop on 25 April 2024 and was finished on 2 May.\n\nThe repair was a new pad and a new cork, after which it was played. The fault was a missing pad under the lowest key and a split tenon cork (`Bench log Apr-Jun 2024 (Ines).md`). This is the clarinet in Mrs Abernethy's complaint (`complaint-abernethy-clarinet.md`).",
+  "ms": 5425,
+  "calls": 3,
+  "cost": 0.017531599999999998
+ },
+ {
+  "id": "Q25",
+  "arm": "claude-alone",
+  "time": 3,
+  "answer": "The parts cost **£11.40** and the repair took **2.5 hours** of bench time. The clarinet (W-031) reached the workshop on 25 April 2024 and was finished on 2 May, so it was there for a week (`Bench log Apr-Jun 2024 (Ines).md`).\n\nThe work was a new pad and a new cork, then a play test, to fix a missing pad under the lowest key and a split tenon cork (same log). `complaint-abernethy-clarinet.md` confirms that W-031 is the clarinet Mrs Abernethy complained about.",
+  "ms": 4851,
+  "calls": 3,
+  "cost": 0.017291599999999997
+ },
+ {
+  "id": "Q25",
+  "arm": "foundfirst",
+  "time": 1,
+  "answer": "We spent **£11.40** on parts, and the work took **2.5 hours**. The clarinet (W-031) was received on 25 April and finished on 2 May, after a new pad and tenon cork were fitted and it was played [[Bench log Apr-Jun 2024 (Ines).md]].",
+  "ms": 3651,
+  "calls": 2,
+  "cost": 0.0239108
+ },
+ {
+  "id": "Q25",
+  "arm": "foundfirst",
+  "time": 2,
+  "answer": "The parts to repair W-031, the clarinet Mrs Abernethy complained about, cost **£11.40**. The work took **2.5 hours**. It was received on 25 April 2024 and finished on 2 May. The job was a new pad under the lowest key and a new cork for the split tenon, after which it was played [[Bench log Apr-Jun 2024 (Ines).md]].",
+  "ms": 2970,
+  "calls": 2,
+  "cost": 0.0230583
+ },
+ {
+  "id": "Q25",
+  "arm": "foundfirst",
+  "time": 3,
+  "answer": "The clarinet was W-031, and the repair used **£11.40** of parts and took **2.5 hours** of work. The job was a new pad and a new tenon cork, after which it was played. It was received on 25 April 2024 and finished on 2 May 2024 [[Bench log Apr-Jun 2024 (Ines).md]]. The complaint and fault are described in [[complaint-abernethy-clarinet.md]].",
+  "ms": 3137,
+  "calls": 2,
+  "cost": 0.01892
+ },
+ {
+  "id": "Q26",
+  "arm": "claude-alone",
+  "time": 1,
+  "answer": "**£522.50 per term**: 55 instruments at £9.50 each.\n\n- The limit rose from 40 to 55, and the charge from £9.00 to £9.50 per instrument per term, from 1 September 2024 (`music-service-addendum.md`, clauses 1 and 2).\n- The invoice covers only the number actually out on the first day of each term, so instruments borrowed later in a term don't count until the next one (`agreement-music-service-2023.md`; file note in `music-service-addendum.md`).\n\n**Check the dates:** the agreement covers the school years 2023/24 to 2025/26, and the addendum did not extend it (clause 6). As today is 24 December 2026, it appears to have expired. I found no renewal in the documents, so confirm the current terms before relying on £522.50 for this or any later term.",
+  "ms": 8161,
+  "calls": 4,
+  "cost": 0.054650699999999997
+ },
+ {
+  "id": "Q26",
+  "arm": "claude-alone",
+  "time": 2,
+  "answer": "The Music Service will owe **£522.50 per term**: 55 instruments at £9.50 each.\n\n- The addendum, signed 9 July 2024 and applying from 1 September 2024, raises the limit from 40 to 55 and the charge from £9.00 to £9.50 per instrument per term (`music-service-addendum.md`).\n- The rate is the same for every instrument (`agreement-music-service-2023.md`, clause 2).\n\nThe bill is based on the number actually on loan on the first day of each term. Any taken after that day isn't counted until the next term's invoice. This matters because a file note says Gideon Marl expects to take some of the extra instruments after half term (`agreement-music-service-2023.md`, `music-service-addendum.md`).",
+  "ms": 7334,
+  "calls": 4,
+  "cost": 0.0560303
+ },
+ {
+  "id": "Q26",
+  "arm": "claude-alone",
+  "time": 3,
+  "answer": "**£522.50 per term** (55 instruments × £9.50), but only under terms that appear to have run out.\n\n- **Number:** Addendum no. 1 raised the limit from 40 to 55 from 1 September 2024 (`music-service-addendum.md`).\n- **Rate:** It also raised the charge from £9.00 to £9.50 per instrument per term (same file).\n- **Billing:** The invoice counts what is on loan on the first day of term (`agreement-music-service-2023.md`, clause 2 and schedule). Instruments first borrowed after half term would not be on that term's count.\n\n**Expiry:** The agreement was made for the school years 2023/24 to 2025/26, and the addendum left its length unchanged. Today is 24 December 2026, so it appears to have ended with 2025/26. I found no renewal or replacement in the documents, so I can't say what limit or rate applies now. Check that before invoicing at these figures.",
+  "ms": 10409,
+  "calls": 5,
+  "cost": 0.049330900000000004
+ },
+ {
+  "id": "Q26",
+  "arm": "foundfirst",
+  "time": 1,
+  "answer": "**£522.50 per term** (55 instruments × £9.50), under the addendum that applies from 1 September 2024 [[music-service-addendum.md]]. The bill is for the number actually on loan on the first day of term, so it is lower if they have fewer out.\n\n**This may no longer be in force.** The agreement covers the school years 2023/24 to 2025/26, and the addendum left that length unchanged [[agreement-music-service-2023.md]], [[music-service-addendum.md]]. Those years are now over, and I found no renewal or later rate in the documents. Check that a new agreement exists before invoicing at this figure.",
+  "ms": 6435,
+  "calls": 2,
+  "cost": 0.032755799999999995
+ },
+ {
+  "id": "Q26",
+  "arm": "foundfirst",
+  "time": 2,
+  "answer": "**£522.50 per term** (55 instruments × £9.50). This assumes all 55 are out on the first day of term, because the bill is for what is actually on loan then, not for the maximum allowed [[music-service-addendum.md]].\n\nHowever, the agreement covers only the school years 2023/24 to 2025/26, and the addendum did not extend it [[agreement-music-service-2023.md]], [[music-service-addendum.md]]. As of today (24 December 2026) that period has ended, and I found no renewal in the documents. So £522.50 is the figure under the last recorded terms. Check whether a new agreement exists before invoicing.",
+  "ms": 5575,
+  "calls": 2,
+  "cost": 0.038338300000000006
+ },
+ {
+  "id": "Q26",
+  "arm": "foundfirst",
+  "time": 3,
+  "answer": "**£522.50 per term**: 55 instruments × £9.50, under the addendum signed on 9 July 2024 and applying from 1 September 2024 [[music-service-addendum.md]]. You bill only for what is actually out on the first day of term, so the invoice is lower if they have fewer than 55 out then.\n\n**Check before invoicing:** the 2023 agreement covers the school years 2023/24 to 2025/26 [[agreement-music-service-2023.md]], and the addendum left its length unchanged. It has therefore run out by today's date, and I found no renewal in the documents. The £522.50 applies to the current term only if the agreement has been extended.",
+  "ms": 5685,
+  "calls": 2,
+  "cost": 0.039465799999999995
+ },
+ {
+  "id": "Q27",
+  "arm": "claude-alone",
+  "time": 1,
+  "answer": "No. The cases cost **£2,645.00**, which is **£45 over** the £2,600 the trustees approved.\n\n- **Limit:** the trustees resolved to spend no more than £2,600 in total, \"tax and delivery included\". Anything more had to come back to them first (`minutes-2024-03-20.md`).\n- **Actual cost:** the invoice of 19 April was £2,480.00 for the twenty cases plus £165.00 carriage, both with tax, paid in one payment on 3 May (`winifred-odds-and-ends-september.md`).\n\nThe cases alone matched the Hadderstock quote of £2,480. That quote left delivery as \"extra, amount not stated\" (`violin-cases-three-quotes.md`), and the carriage is what took the total over. Winifred noted on 24 September that \"nobody looked at the second line at the time\". I found nothing in the documents showing that the overspend was taken back to the trustees or approved afterwards.",
+  "ms": 6130,
+  "calls": 3,
+  "cost": 0.0541651
+ },
+ {
+  "id": "Q27",
+  "arm": "claude-alone",
+  "time": 2,
+  "answer": "No. The cases cost **£2,645, which is £45 over** the £2,600 the trustees approved.\n\n- **Limit:** on 20 March 2024 the trustees resolved to spend no more than £2,600 \"in total, tax and delivery included\". Anything more had to come back to them first (`minutes-2024-03-20.md`).\n- **Actual cost:** the invoice of 19 April was £2,480.00 for the cases plus £165.00 carriage, both with tax, paid on 3 May (`winifred-odds-and-ends-september.md`).\n- **Why it may have been missed:** the £2,480 quote left delivery as \"extra, amount not stated\" (`violin-cases-three-quotes.md`). Winifred wrote on 24 September that nobody had looked at the carriage line at the time, herself included.\n\nI found no record of the overspend being taken back to the trustees or approved afterwards, including in the May, July and September 2024 minutes.",
+  "ms": 7922,
+  "calls": 4,
+  "cost": 0.0665323
+ },
+ {
+  "id": "Q27",
+  "arm": "claude-alone",
+  "time": 3,
+  "answer": "No. The cases cost **£45 more than the trustees had approved**.\n\n- **Approved:** no more than £2,600 in total, tax and delivery included. If it came to more, Maud was to go back to the trustees first (`minutes-2024-03-20.md`).\n- **Actual:** £2,480 for the twenty cases plus £165 carriage, both with tax, which is **£2,645**. It was paid as one payment on 3 May (`winifred-odds-and-ends-september.md`).\n\nThe case price alone was within the limit, and the carriage took it over. The delivery charge wasn't known when Hadderstock was recommended (`violin-cases-three-quotes.md`). Winifred notes that \"nobody looked at the second line at the time\".\n\nI found no record in my searches that Maud went back to the trustees or that they approved the extra afterwards.",
+  "ms": 7325,
+  "calls": 4,
+  "cost": 0.0560362
+ },
+ {
+  "id": "Q27",
+  "arm": "foundfirst",
+  "time": 1,
+  "answer": "No. The cases cost **£2,645**, which is **£45 over** the £2,600 limit.\n\n- **Limit:** on 20 March 2024 the trustees resolved to spend no more than £2,600 in total, tax and delivery included. If it came to more, Maud was to come back to them first [[minutes-2024-03-20.md]].\n- **Actual cost:** the invoice of 19 April was £2,480.00 for the twenty cases plus £165.00 carriage, both with tax. It was paid in one payment on 3 May [[winifred-odds-and-ends-september.md]].\n\nThe quoted £2,480 did not include delivery, and the amount was not stated at the time [[violin-cases-three-quotes.md]]. Winifred noted in September that nobody had looked at the carriage line when it was paid. I found no record that Maud went back to the trustees or that they approved the extra.",
+  "ms": 5057,
+  "calls": 2,
+  "cost": 0.031109099999999997
+ },
+ {
+  "id": "Q27",
+  "arm": "foundfirst",
+  "time": 2,
+  "answer": "No. The trustees approved no more than £2,600 in total, tax and delivery included [[minutes-2024-03-20.md]]. The Hadderstock invoice of 19 April was £2,480.00 for the twenty cases plus £165.00 carriage, both with tax, paid on 3 May [[winifred-odds-and-ends-september.md]]. That makes **£2,645, which is £45 over the limit**.\n\nThe resolution required Maud to go back to the trustees first if the cost came to more. I found no record that she did.",
+  "ms": 4627,
+  "calls": 2,
+  "cost": 0.030366599999999997
+ },
+ {
+  "id": "Q27",
+  "arm": "foundfirst",
+  "time": 3,
+  "answer": "No. The trustees approved no more than £2,600 in total, tax and delivery included, and the cases cost £2,645.00, which is £45.00 over ([[minutes-2024-03-20.md]]).\n\nThe invoice of 19 April showed £2,480.00 for the twenty cases and £165.00 for carriage, both with tax, and was paid in one payment on 3 May ([[winifred-odds-and-ends-september.md]]).\n\nThe minute also required Maud to go back to the trustees first if the cost would exceed £2,600. Winifred notes that nobody, herself included, looked at the carriage line at the time ([[winifred-odds-and-ends-september.md]]).",
+  "ms": 3632,
+  "calls": 2,
+  "cost": 0.0316291
+ },
+ {
+  "id": "Q28",
+  "arm": "claude-alone",
+  "time": 1,
+  "answer": "**The landlord, Tannery Estates (Wickersby) LLP, has to pay the £640, not the Library.**\n\n- **Cause:** the roof itself was sound. The leak came from a blocked parapet gutter on the north side, and the work was clearing the gutter and downpipe, fitting a leaf guard and resealing a gutter joint (`roofer-note-store-A.md`).\n- **Old position:** the 2019 lease made the tenant keep gutters and downpipes clear and in repair, clause 5(c) (`lease-old-tannery-2019.md`). Reading only the lease would give the wrong answer.\n- **Current position:** the deed of variation, effective 1 October 2023, removed gutters and downpipes from clause 5(c). Its new clause 6(e) requires the Landlord to keep them clear and in repair \"at the Landlord's own cost\". This was in return for the rent rising to £16,200. Only the yard drains stayed with you (`Old Tannery - deed of variation.md`). The leak was in August 2024, after the change took effect.\n\n**Next step:** don't pay it from Library funds. Ask Garrick Moll Roofing to invoice Tannery Estates, as their note asks who the invoice should go to. As of the September notes, the bill was unpaid and waiting for Renske to check the lease (`winifred-odds-and-ends-september.md`, `minutes-2024-09-18.md`).",
+  "ms": 8052,
+  "calls": 4,
+  "cost": 0.049448900000000004
+ },
+ {
+  "id": "Q28",
+  "arm": "claude-alone",
+  "time": 2,
+  "answer": "**The landlord, Tannery Estates, should pay the £640, not the Library.**\n\n- **Cause:** The roofer found the north parapet gutter blocked at the outlet, with \"nothing wrong with the roof itself\". The work was clearing the gutter and downpipe, resealing a gutter joint and fitting a leaf guard (`roofer-note-store-A.md`).\n- **Old position:** The 2019 lease made gutters the tenant's job, under clause 5(c) (`lease-old-tannery-2019.md`). Reading the lease alone would give the wrong answer.\n- **Current position:** The deed of variation removed gutters and downpipes from 5(c). Its new clause 6(e) requires the landlord to keep them clear and in repair \"at the Landlord's own cost\". This took effect on 1 October 2023, before the August 2024 leak (`Old Tannery - deed of variation.md`). Only the yard drains stayed with the Library.\n\n**Next step:** Ask the roofer to invoice Tannery Estates; his note asks who it should go to. When Winifred wrote her September note, the bill was still unpaid in her tray, waiting for Renske to check the lease (`winifred-odds-and-ends-september.md`, `minutes-2024-09-18.md`). I saw nothing in my searches showing it has been paid since.\n\nThe Library's staff called the roofer out, and Tannery Estates might query that. I saw no term about it in the lease or the deed.",
+  "ms": 8952,
+  "calls": 4,
+  "cost": 0.0504244
+ },
+ {
+  "id": "Q28",
+  "arm": "claude-alone",
+  "time": 3,
+  "answer": "**The landlord, Tannery Estates (Wickersby) LLP, has to pay the £640.**\n\n- **Cause:** the roof itself was sound. The leak came from a blocked parapet gutter on the north side. The roofer cleared the gutter and downpipe, fitted a leaf guard and resealed a joint (`roofer-note-store-A.md`).\n- **The deed changes who is responsible:** from 1 October 2023, gutters and downpipes were removed from our obligations (clause 5(c)). A new clause 6(e) requires the landlord to keep them \"clear and in repair, at the Landlord's own cost\" (`Old Tannery - deed of variation.md`). The leak was in August 2024, so this applies.\n- **Don't rely on the 2019 lease alone:** its clause 5(c) put gutters on us (`lease-old-tannery-2019.md`), but the deed replaced that. Only the yard drains remain ours.\n\nThe roofer asked who the invoice should go to (`roofer-note-store-A.md`), so it should go to Tannery Estates. As of the September 2024 notes, the bill was unpaid and waiting for Renske to check the lease (`minutes-2024-09-18.md`, `winifred-odds-and-ends-september.md`). I saw nothing in my searches showing what happened after that.",
+  "ms": 7540,
+  "calls": 4,
+  "cost": 0.022770099999999998
+ },
+ {
+  "id": "Q28",
+  "arm": "foundfirst",
+  "time": 1,
+  "answer": "**The landlord, Tannery Estates (Wickersby) LLP, has to pay, not the Library.**\n\n- The 2019 lease made the tenant keep gutters and downpipes clear and in repair (clause 5(c)) [[lease-old-tannery-2019.md]].\n- The deed of variation of 4 September 2023, effective 1 October 2023, removed that duty from the tenant. New clause 6(e) requires the Landlord to keep all gutters and downpipes clear and in repair \"at the Landlord's own cost\". This was in return for a higher rent. Only the yard drains stay with the tenant [[Old Tannery - deed of variation.md]].\n- The leak of August 2024 was caused by a blocked north parapet gutter, with nothing wrong with the roof itself. The £640 work was on the gutter and downpipe [[roofer-note-store-A.md]].\n\nThe bill should go to Tannery Estates. As of 24 September 2024, Winifred was holding it unpaid until Renske had checked the lease [[winifred-odds-and-ends-september.md]]. Renske needs to read the deed as well as the lease, since the lease alone would wrongly put the cost on the Library.",
+  "ms": 6078,
+  "calls": 2,
+  "cost": 0.0280663
+ },
+ {
+  "id": "Q28",
+  "arm": "foundfirst",
+  "time": 2,
+  "answer": "**The landlord, Tannery Estates, should bear the £640.**\n\n- **Cause:** the roofer found that the north parapet gutter was blocked solid at the outlet and water had backed up into the wall plate. The roof itself was sound. He also cleared the downpipe and resealed an opened gutter joint. [[roofer-note-store-A.md]]\n- **The old lease has been changed:** the 2019 lease made the Library, as tenant, keep gutters and downpipes clear and in repair (clause 5(c)). [[lease-old-tannery-2019.md]]\n- **Current rule:** the deed of 4 September 2023, effective 1 October 2023, removed gutters and downpipes from clause 5(c). Its new clause 6(e) requires the Landlord to keep them \"clear and in repair, at the Landlord's own cost\", in return for the higher rent. Only the yard drains stayed with the Library. The leak in August 2024 falls after that change. [[Old Tannery - deed of variation.md]]\n\nThe Library's staff called the roofer, and the documents don't show whether Tannery Estates was told or has agreed to reimburse or pay him directly. As of 24 September 2024, the bill was still unpaid in Winifred's tray, waiting for Renske to check the lease. [[winifred-odds-and-ends-september.md]] I would send the bill to Tannery Estates, citing clause 6(e).",
+  "ms": 7424,
+  "calls": 2,
+  "cost": 0.036123800000000005
+ },
+ {
+  "id": "Q28",
+  "arm": "foundfirst",
+  "time": 3,
+  "answer": "**The landlord, Tannery Estates (Wickersby) LLP, should bear the £640, not the Library.**\n\n- **Cause:** the leak came from a blocked north parapet gutter and outlet. The roofer found nothing wrong with the roof itself. The work was on the gutter and downpipe [[roofer-note-store-A.md]].\n- **Old rule:** the 2019 lease made the Tenant keep gutters, downpipes and yard drains clear and in repair (clause 5(c)) [[lease-old-tannery-2019.md]].\n- **Current rule:** the deed of variation, effective 1 October 2023, removed gutters and downpipes from clause 5(c). Its new clause 6(e) requires the Landlord to keep them clear and in repair at its own cost, in return for a higher rent. Only the yard drains stay with the Library [[Old Tannery - deed of variation.md]]. This was in force when the leak happened in August 2024.\n\nSo don't pay it as the Library's own bill. Ask the roofer to invoice Tannery Estates, or send the bill on to them. As of 24 September 2024 it was still unpaid, waiting for Renske to check the lease [[winifred-odds-and-ends-september.md]].",
+  "ms": 6228,
+  "calls": 2,
+  "cost": 0.0268438
+ },
+ {
+  "id": "Q29",
+  "arm": "claude-alone",
+  "time": 1,
+  "answer": "We lent out **14 violins** from May to August 2024, counting each loan of any size in the monthly registers.\n\n| Month | Violins | Asset numbers (size) | Source |\n|---|---|---|---|\n| May | 1 | S-031 (3/4) | `Loans May 2024 (Dermot).md` |\n| June | 5 | S-029 (1/4), S-001 (3/4), S-013 (4/4), S-038 (4/4), S-008 (4/4) | `loans-register-2024-06.md` |\n| July | 2 | S-011 (3/4), S-003 (4/4) | `2024-07_loan_register_CH.md` |\n| August | 6 | S-010 (4/4), S-004 (1/4), S-002 (1/2), S-015 (4/4), S-028 (4/4), S-033 (4/4) | `2024-08_loan_register_CH.md` |\n\nViolas and returned violins are not counted.",
+  "ms": 9455,
+  "calls": 3,
+  "cost": 0.043760099999999996
+ },
+ {
+  "id": "Q29",
+  "arm": "claude-alone",
+  "time": 2,
+  "answer": "**We lent out 14 violins from May to August 2024.** This counts each loan line in the \"out\" sections of the four registers. Returns are not counted.\n\n| Month | Violins lent | Asset numbers (size) | Source |\n|---|---|---|---|\n| May | 1 | S-031 (3/4) | `Loans May 2024 (Dermot).md` |\n| June | 5 | S-029 (1/4), S-001 (3/4), S-013, S-038, S-008 (all 4/4) | `loans-register-2024-06.md` |\n| July | 2 | S-011 (3/4), S-003 (4/4) | `2024-07_loan_register_CH.md` |\n| August | 6 | S-010, S-015, S-028, S-033 (all 4/4), S-004 (1/4), S-002 (1/2) | `2024-08_loan_register_CH.md` |\n\nThe one correction note I found about a missing loan line is for March, so it doesn't affect this total (`email-march-register-corrections.md`, `handover-notes-priya.md`).",
+  "ms": 8553,
+  "calls": 3,
+  "cost": 0.0703871
+ },
+ {
+  "id": "Q29",
+  "arm": "claude-alone",
+  "time": 3,
+  "answer": "**We lent out 14 violins from May to August 2024.** This counts each loan entered as going out in the monthly registers, and leaves out violas and returns.\n\n| Month | Count | Asset numbers (size) | Source |\n|---|---|---|---|\n| May | 1 | S-031 (3/4) | `Loans May 2024 (Dermot).md` |\n| June | 5 | S-029 (1/4), S-001 (3/4), S-013, S-038, S-008 (all 4/4) | `loans-register-2024-06.md` |\n| July | 2 | S-011 (3/4), S-003 (4/4) | `2024-07_loan_register_CH.md` |\n| August | 6 | S-004 (1/4), S-002 (1/2), S-010, S-015, S-028, S-033 (all 4/4) | `2024-08_loan_register_CH.md` |\n| **Total** | **14** | | |",
+  "ms": 8317,
+  "calls": 3,
+  "cost": 0.0630042
+ },
+ {
+  "id": "Q29",
+  "arm": "foundfirst",
+  "time": 1,
+  "answer": "| Month (2024) | Violins lent | By size | Source |\n|---|---:|---|---|\n| May | 1 | one 3/4 | [[Loans May 2024 (Dermot).md]] |\n| June | 5 | three 4/4, one 3/4, one 1/4 | [[loans-register-2024-06.md]] |\n| July | 2 | one 4/4, one 3/4 | [[2024-07_loan_register_CH.md]] |\n| August | 6 | four 4/4, one 1/2, one 1/4 | [[2024-08_loan_register_CH.md]] |\n\n**Total: 14 violin loans from May to August 2024.**",
+  "ms": 14798,
+  "calls": 4,
+  "cost": 0.092788
+ },
+ {
+  "id": "Q29",
+  "arm": "foundfirst",
+  "time": 2,
+  "answer": "**I can't give a full May to August figure, because I found no loan register for May 2024. For June to August, 13 violins were lent out.**\n\n| Month | Violins (asset numbers) | Count |\n|---|---|---|\n| June [[loans-register-2024-06.md]] | 1/4: S-029. 3/4: S-001. 4/4: S-013, S-038, S-008 | 5 |\n| July [[2024-07_loan_register_CH.md]] | 3/4: S-011. 4/4: S-003 | 2 |\n| August [[2024-08_loan_register_CH.md]] | 1/4: S-004. 1/2: S-002. 4/4: S-010, S-015, S-028, S-033 | 6 |\n| **Total, June to August** | | **13** |\n\nViolas are not included. The total for the whole period would be 13 plus any violins lent in May.",
+  "ms": 16634,
+  "calls": 3,
+  "cost": 0.07552389999999999
+ },
+ {
+  "id": "Q29",
+  "arm": "foundfirst",
+  "time": 3,
+  "answer": "**We lent 14 violins from May to August 2024.**\n\n- **May, 1:** S-031 (3/4) [[Loans May 2024 (Dermot).md]]\n- **June, 5:** S-029 (1/4), S-001 (3/4), and S-013, S-038 and S-008 (all 4/4) [[loans-register-2024-06.md]]\n- **July, 2:** S-011 (3/4) and S-003 (4/4) [[2024-07_loan_register_CH.md]]\n- **August, 6** [[2024-08_loan_register_CH.md]]:\n  - **4/4:** S-010, S-015, S-028 and S-033\n  - **Smaller sizes:** S-004 (1/4) and S-002 (1/2)\n\nThis counts violins going out, not returns.",
+  "ms": 14525,
+  "calls": 4,
+  "cost": 0.0769085
+ },
+ {
+  "id": "Q30",
+  "arm": "claude-alone",
+  "time": 1,
+  "answer": "Marsh Lane Primary was lent **15 instruments** from January to August 2024.\n\n| Month | Count | Asset numbers | Source |\n|---|---|---|---|\n| January | 3 | B-041, S-033, B-037 | `loans-register-2024-01.md` |\n| February | 2 | P-013, W-015 | `loans-register-2024-02.md` |\n| March | 4 | B-017, S-061, P-010, S-062 | `loans-register-2024-03.md`, `email-march-register-corrections.md` |\n| April | 0 | none | `loans-register-2024-04.md` |\n| May | 4 | S-080, S-031, S-045, W-047 | `Loans May 2024 (Dermot).md` (written as \"Marsh Ln Primary\") |\n| June | 2 | S-092, S-057 | `loans-register-2024-06.md` |\n| July | 0 | none | `2024-07_loan_register_CH.md` |\n| August | 0 | none | `2024-08_loan_register_CH.md` |\n\nThe March register shows S-062 going to Marsh Road Primary, but Priya's email of 9 April corrects this to Marsh Lane, so I have counted it.",
+  "ms": 9854,
+  "calls": 4,
+  "cost": 0.0634034
+ },
+ {
+  "id": "Q30",
+  "arm": "claude-alone",
+  "time": 2,
+  "answer": "**15 instruments** were lent to Marsh Lane Primary from January to August 2024.\n\n| Month | Count | Assets | Source |\n|---|---|---|---|\n| January | 3 | B-041, S-033, B-037 | `loans-register-2024-01.md` |\n| February | 2 | P-013, W-015 | `loans-register-2024-02.md` |\n| March | 4 | B-017, S-061, P-010, S-062 | `loans-register-2024-03.md`, `email-march-register-corrections.md` |\n| April | 0 | none | `loans-register-2024-04.md` |\n| May | 4 | S-080, S-031, S-045, W-047 | `Loans May 2024 (Dermot).md` (written there as \"Marsh Ln Primary\") |\n| June | 2 | S-092, S-057 | `loans-register-2024-06.md` |\n| July | 0 | none | `2024-07_loan_register_CH.md` |\n| August | 0 | none | `2024-08_loan_register_CH.md` |\n\nThe March register page shows S-062 as going to Marsh Road Primary. Priya's email of 9 April corrects this to Marsh Lane, so it is included.",
+  "ms": 11268,
+  "calls": 4,
+  "cost": 0.07835539999999999
+ },
+ {
+  "id": "Q30",
+  "arm": "claude-alone",
+  "time": 3,
+  "answer": "Marsh Lane Primary was lent **15 instruments** from January to August 2024.\n\n| Month | Count | Asset numbers | Source |\n|---|---|---|---|\n| January | 3 | B-041, S-033, B-037 | `loans-register-2024-01.md` |\n| February | 2 | P-013, W-015 | `loans-register-2024-02.md` |\n| March | 4 | B-017, S-061, P-010, S-062 | `loans-register-2024-03.md`, `email-march-register-corrections.md` |\n| April | 0 | none | `loans-register-2024-04.md` |\n| May | 4 | S-080, S-031, S-045, W-047 | `Loans May 2024 (Dermot).md` (written there as \"Marsh Ln Primary\") |\n| June | 2 | S-092, S-057 | `loans-register-2024-06.md` |\n| July | 0 | none | `2024-07_loan_register_CH.md` |\n| August | 0 | none | `2024-08_loan_register_CH.md` |\n\nThe March register page shows cello S-062 as going to Marsh Road Primary. Priya's correction of 9 April says it went to Marsh Lane, so I have counted it.",
+  "ms": 9775,
+  "calls": 4,
+  "cost": 0.0634951
+ },
+ {
+  "id": "Q30",
+  "arm": "foundfirst",
+  "time": 1,
+  "answer": "**15 instruments** were lent to Marsh Lane Primary from January to August 2024.\n\n| Month | Loans | Source |\n|---|---|---|\n| January | 3 | [[loans-register-2024-01.md]] |\n| February | 2 | [[loans-register-2024-02.md]] |\n| March | 4 | [[loans-register-2024-03.md]], [[email-march-register-corrections.md]] |\n| April | 0 | [[loans-register-2024-04.md]] |\n| May | 4 | [[Loans May 2024 (Dermot).md]], where it is written \"Marsh Ln Primary\" |\n| June | 2 | [[loans-register-2024-06.md]] |\n| July | 0 | [[2024-07_loan_register_CH.md]] |\n| August | 0 | [[2024-08_loan_register_CH.md]] |\n\nMarch includes cello S-062. The register shows it going to Marsh Road Primary, but the 9 April correction says it went to Marsh Lane Primary.",
+  "ms": 11408,
+  "calls": 3,
+  "cost": 0.09731429999999999
+ },
+ {
+  "id": "Q30",
+  "arm": "foundfirst",
+  "time": 2,
+  "answer": "**15 instruments** were lent to Marsh Lane Primary from January to August 2024.\n\n| Month (2024) | Instruments | Source |\n|---|---|---|\n| January | 3 | [[loans-register-2024-01.md]] |\n| February | 2 | [[loans-register-2024-02.md]] |\n| March | 4 | [[loans-register-2024-03.md]], [[email-march-register-corrections.md]] |\n| April | 0 | [[loans-register-2024-04.md]] |\n| May | 4 (written as \"Marsh Ln Primary\") | [[Loans May 2024 (Dermot).md]] |\n| June | 2 | [[loans-register-2024-06.md]] |\n| July | 0 | [[2024-07_loan_register_CH.md]] |\n| August | 0 | [[2024-08_loan_register_CH.md]] |\n\nThe March figure includes cello S-062. The register shows it going to Marsh Road Primary, but Priya's correction says it went to Marsh Lane Primary.",
+  "ms": 11524,
+  "calls": 3,
+  "cost": 0.09046470000000001
+ },
+ {
+  "id": "Q30",
+  "arm": "foundfirst",
+  "time": 3,
+  "answer": "**15 instruments** were lent to Marsh Lane Primary from January to August 2024.\n\n| Month | Instruments (asset no.) | Number | Source |\n|---|---|---|---|\n| January | tuba B-041, violin S-033, French horn B-037 | 3 | [[loans-register-2024-01.md]] |\n| February | glockenspiel P-013, flute W-015 | 2 | [[loans-register-2024-02.md]] |\n| March | cornet B-017, cello S-061, glockenspiel P-010, cello S-062 | 4 | [[loans-register-2024-03.md]], [[email-march-register-corrections.md]] |\n| May | double bass S-080, violin S-031, viola S-045, oboe W-047 | 4 | [[Loans May 2024 (Dermot).md]] |\n| June | guitar S-092, cello S-057 | 2 | [[loans-register-2024-06.md]] |\n\nI found no loans to the school in April, July or August.\n\nThe March register shows S-062 as going to Marsh Road Primary, but the correction email says it went to Marsh Lane Primary, so it is included.",
+  "ms": 14828,
+  "calls": 3,
+  "cost": 0.08723339999999999
+ },
+ {
+  "id": "Q31",
+  "arm": "claude-alone",
+  "time": 1,
+  "answer": "**We made 64 loans in the first quarter of 2024.**\n\n| Month | Loans | Source |\n|---|---|---|\n| January | 23 | `loans-register-2024-01.md` |\n| February | 19 | `loans-register-2024-02.md` |\n| March | 22 | `loans-register-2024-03.md`, `email-march-register-corrections.md` |\n| **Total** | **64** | |\n\nThe March register page shows 21 loans. Priya's email of 9 April adds one that was missed: viola S-041, lent to Harnby Academy on 21 March. The email's other correction changes which school had cello S-062, not the count. Priya also says January and February had already been checked and are right.",
+  "ms": 6289,
+  "calls": 3,
+  "cost": 0.0479816
+ },
+ {
+  "id": "Q31",
+  "arm": "claude-alone",
+  "time": 2,
+  "answer": "**We made 64 loans in the first quarter of 2024.**\n\n| Month | Loans | Source |\n|---|---|---|\n| January | 23 | `loans-register-2024-01.md` |\n| February | 19 | `loans-register-2024-02.md` |\n| March | 22 | `loans-register-2024-03.md`, `email-march-register-corrections.md` |\n| **Total** | **64** | |\n\nThe March register page shows 21 loans. Priya's email of 9 April 2024 adds one that was left off: viola S-041, lent to Harnby Academy on 21 March. Her other correction, which school got cello S-062, doesn't change the count. She also says she had already checked January and February and they are right.",
+  "ms": 6283,
+  "calls": 3,
+  "cost": 0.0479132
+ },
+ {
+  "id": "Q31",
+  "arm": "claude-alone",
+  "time": 3,
+  "answer": "**We made 64 loans in the first quarter of 2024.**\n\n| Month | Loans | Source |\n|---|---|---|\n| January | 23 | `loans-register-2024-01.md` |\n| February | 19 | `loans-register-2024-02.md` |\n| March | 22 | `loans-register-2024-03.md`, plus `email-march-register-corrections.md` |\n| **Total** | **64** | |\n\nThe March register shows 21 loans. Priya's email of 9 April says one is missing: viola S-041, lent to Harnby Academy on 21 March, which makes 22. Her other correction (cello S-062 went to Marsh Lane Primary, not Marsh Road) doesn't change the count. She also says she had already checked January and February and they are right.\n\nThese figures count the \"Out\" entries only, not returns.",
+  "ms": 6192,
+  "calls": 3,
+  "cost": 0.046708599999999996
+ },
+ {
+  "id": "Q31",
+  "arm": "foundfirst",
+  "time": 1,
+  "answer": "**We made 64 loans in the first quarter of 2024.**\n\n| Month | Loans | Source |\n|---|---|---|\n| January | 23 | [[loans-register-2024-01.md]] |\n| February | 19 | [[loans-register-2024-02.md]] |\n| March | 22 | [[loans-register-2024-03.md]], [[email-march-register-corrections.md]] |\n| **Total** | **64** | |\n\nThe March page shows 21 loans. Priya's correction adds one that was left off: viola S-041, lent to Harnby Academy on 21 March. Her other correction changes which school had cello S-062, not the count.",
+  "ms": 10642,
+  "calls": 3,
+  "cost": 0.0665055
+ },
+ {
+  "id": "Q31",
+  "arm": "foundfirst",
+  "time": 2,
+  "answer": "**We made 64 loans in the first quarter of 2024**, counting each instrument lent as one loan.\n\n| Month | Loans | Source |\n|---|---|---|\n| January | 23 | [[loans-register-2024-01.md]] |\n| February | 19 | [[loans-register-2024-02.md]] |\n| March | 22 | [[loans-register-2024-03.md]], plus one missing loan |\n| **Total** | **64** | |\n\nThe March page shows 21 loans. Viola S-041, lent to Harnby Academy on 21 March, was left off it, which makes 22. The same correction email moves cello S-062 from Marsh Road Primary to Marsh Lane Primary, which doesn't change the count. It also confirms that January and February are right ([[email-march-register-corrections.md]]).",
+  "ms": 10565,
+  "calls": 4,
+  "cost": 0.0614488
+ },
+ {
+  "id": "Q31",
+  "arm": "foundfirst",
+  "time": 3,
+  "answer": "**64 loans** went out in the first quarter of 2024.\n\n| Month | Loans | Source |\n|---|---|---|\n| January | 23 | [[loans-register-2024-01.md]] |\n| February | 19 | [[loans-register-2024-02.md]] |\n| March | 22 | [[loans-register-2024-03.md]], [[email-march-register-corrections.md]] |\n| **Total** | **64** | |\n\nThe March page shows 21 loans. Priya's correction adds one that was left off: viola S-041, lent to Harnby Academy on 21 March. Her other correction, the school for cello S-062, doesn't change the count. She says January and February had been checked and are right.",
+  "ms": 8753,
+  "calls": 3,
+  "cost": 0.0600259
+ },
+ {
+  "id": "Q32",
+  "arm": "claude-alone",
+  "time": 1,
+  "answer": "**15 clarinets went through the workshop from January to September 2024, and their parts cost £124.25.** This counts each job listed in the three logs; all 15 have different asset numbers.\n\n| Period | Clarinets (parts cost) | Count | Parts |\n|---|---|---|---|\n| Jan–Mar (`workshop-log-2024-Q1.md`) | W-040 (£5.30), W-030 (£5.30), W-034 (£9.90), W-037 (£9.90), W-029 (£9.90), W-022 (£9.90) | 6 | £50.20 |\n| Apr–Jun (`Bench log Apr-Jun 2024 (Ines).md`) | W-019 (£13.60), W-031 (£11.40), W-024 (£9.90), W-041 (£0.40), W-038 (£1.85), W-033 (£24.75) | 6 | £61.90 |\n| Jul–Sep (`workshop-log-2024-Q3.md`) | W-028 (£0.40), W-032 (£1.85), W-026 (£9.90) | 3 | £12.15 |\n| **Total** | | **15** | **£124.25** |",
+  "ms": 8661,
+  "calls": 3,
+  "cost": 0.042386099999999996
+ },
+ {
+  "id": "Q32",
+  "arm": "claude-alone",
+  "time": 2,
+  "answer": "**15 clarinets went through the workshop from January to September 2024, and their parts cost £124.25.**\n\n| Period | Clarinets (parts £) | Count | Parts |\n|---|---|---|---|\n| Jan–Mar (`workshop-log-2024-Q1.md`) | W-040 (5.30), W-030 (5.30), W-034 (9.90), W-037 (9.90), W-029 (9.90), W-022 (9.90) | 6 | £50.20 |\n| Apr–Jun (`Bench log Apr-Jun 2024 (Ines).md`) | W-019 (13.60), W-031 (11.40), W-024 (9.90), W-041 (0.40), W-038 (1.85), W-033 (24.75) | 6 | £61.90 |\n| Jul–Sep (`workshop-log-2024-Q3.md`) | W-028 (0.40), W-032 (1.85), W-026 (9.90) | 3 | £12.15 |\n\nEach clarinet appears only once, so there are 15 jobs on 15 different instruments. The count is by the date each one came in, and all of them were finished by September.",
+  "ms": 9629,
+  "calls": 4,
+  "cost": 0.031721900000000004
+ },
+ {
+  "id": "Q32",
+  "arm": "claude-alone",
+  "time": 3,
+  "answer": "**15 clarinets went through the workshop from January to September 2024, and their parts cost £124.25.**\n\n| Period | Clarinets (asset numbers) | Parts | Source |\n|---|---|---|---|\n| Jan–Mar | 6 (W-040, W-030, W-034, W-037, W-029, W-022) | £50.20 | `workshop-log-2024-Q1.md` |\n| Apr–Jun | 6 (W-019, W-031, W-024, W-041, W-038, W-033) | £61.90 | `Bench log Apr-Jun 2024 (Ines).md` |\n| Jul–Sep | 3 (W-028, W-032, W-026) | £12.15 | `workshop-log-2024-Q3.md` |\n| **Total** | **15** | **£124.25** | |\n\nThe counts are based on the date each instrument came in. The Q1 log says its parts figures are what was paid, not what would be charged.",
+  "ms": 10194,
+  "calls": 4,
+  "cost": 0.062014200000000005
+ },
+ {
+  "id": "Q32",
+  "arm": "foundfirst",
+  "time": 1,
+  "answer": "- **January–March** ([[workshop-log-2024-Q1.md]]): W-040 £5.30, W-030 £5.30, W-034 £9.90, W-037 £9.90, W-029 £9.90, W-022 £9.90. That is 6 clarinets, £50.20.\n- **April–June** ([[Bench log Apr-Jun 2024 (Ines).md]]): W-019 £13.60, W-031 £11.40, W-024 £9.90, W-041 £0.40, W-038 £1.85, W-033 £24.75. That is 6 clarinets, £61.90.\n- **July–September** ([[workshop-log-2024-Q3.md]]): W-028 £0.40, W-032 £1.85, W-026 £9.90. That is 3 clarinets, £12.15.\n\n**Total: 15 clarinets, with parts costing £124.25.**",
+  "ms": 7880,
+  "calls": 2,
+  "cost": 0.0626147
+ },
+ {
+  "id": "Q32",
+  "arm": "foundfirst",
+  "time": 2,
+  "answer": "**15 clarinets went through the workshop, and their parts cost £124.25 in total.**\n\n| Period | Clarinets | Parts | Source |\n|---|---|---|---|\n| January to March | 6 | £50.20 | [[workshop-log-2024-Q1.md]] |\n| April to June | 6 | £61.90 | [[Bench log Apr-Jun 2024 (Ines).md]] |\n| July to September | 3 | £12.15 | [[workshop-log-2024-Q3.md]] |\n| **Total** | **15** | **£124.25** | |",
+  "ms": 8073,
+  "calls": 2,
+  "cost": 0.0602097
+ },
+ {
+  "id": "Q32",
+  "arm": "foundfirst",
+  "time": 3,
+  "answer": "**15 clarinets went through the workshop from January to September 2024, and their parts cost £124.25.**\n\n| Quarter | Clarinets | Parts | Source |\n|---|---|---|---|\n| January to March | 6 | £50.20 | [[workshop-log-2024-Q1.md]] |\n| April to June | 6 | £61.90 | [[Bench log Apr-Jun 2024 (Ines).md]] |\n| July to September | 3 | £12.15 | [[workshop-log-2024-Q3.md]] |\n| **Total** | **15** | **£124.25** | |",
+  "ms": 7987,
+  "calls": 2,
+  "cost": 0.0562822
+ },
+ {
+  "id": "Q33",
+  "arm": "claude-alone",
+  "time": 1,
+  "answer": "**£912.23** was spent on diesel for the van from January to September 2024, based on the 17 purchases recorded in the two van logs.\n\n| Period | Purchases (£) | Subtotal |\n|---|---|---|\n| January to April (`van-log-jan-apr-2024.md`) | 52.66, 69.23, 56.03, 54.03, 41.56, 42.40, 55.38 | £371.29 |\n| May to September (`Van log May-Sept 2024.md`) | 49.86, 43.19, 68.64, 45.41, 45.56, 64.41, 49.46, 61.99, 49.08, 63.34 | £540.94 |\n| **Total** | | **£912.23** |\n\nThis is the total of what drivers wrote in the logs. I didn't find receipts or accounts in the documents to check it against. Under the hire agreement, fuel is paid by the customer, not the hire company (`van-hire-agreement-2023.md`).",
+  "ms": 6549,
+  "calls": 3,
+  "cost": 0.0504649
+ },
+ {
+  "id": "Q33",
+  "arm": "claude-alone",
+  "time": 2,
+  "answer": "**The van logs record £912.23 spent on fuel from January to September 2024**, across 17 purchases.\n\n| Period | Purchases | Amounts | Total | Source |\n|---|---|---|---|---|\n| Jan–Apr | 7 | £52.66, £69.23, £56.03, £54.03, £41.56, £42.40, £55.38 | £371.29 | `van-log-jan-apr-2024.md` |\n| May–Sep | 10 | £49.86, £43.19, £68.64, £45.41, £45.56, £64.41, £49.46, £61.99, £49.08, £63.34 | £540.94 | `Van log May-Sept 2024.md` |\n\nThe organisation pays for fuel under the hire agreement (`van-hire-agreement-2023.md`).\n\nThis total comes from what drivers wrote in the logs, the first entry being 11 January. The logs say receipts go to Winifred, and I found no receipts or accounts to check the figure against.",
+  "ms": 7035,
+  "calls": 3,
+  "cost": 0.0511347
+ },
+ {
+  "id": "Q33",
+  "arm": "claude-alone",
+  "time": 3,
+  "answer": "**£912.23** was spent on diesel for the van, going by the purchases recorded in the two van logs from January to September 2024.\n\n| Period | Purchases | Total | Source |\n|---|---|---|---|\n| January–April | £52.66, £69.23, £56.03, £54.03, £41.56, £42.40, £55.38 | £371.29 | `van-log-jan-apr-2024.md` |\n| May–September | £49.86, £43.19, £68.64, £45.41, £45.56, £64.41, £49.46, £61.99, £49.08, £63.34 | £540.94 | `Van log May-Sept 2024.md` |\n\nThe first entry is 11 January and the last is 27 September. This total comes from the logs; I haven't checked it against receipts or accounts.",
+  "ms": 8148,
+  "calls": 3,
+  "cost": 0.05413370000000001
+ },
+ {
+  "id": "Q33",
+  "arm": "foundfirst",
+  "time": 1,
+  "answer": "**£912.23** was spent on diesel for the van from January to September 2024, going by the amounts entered in the van logs.\n\n- **January to April:** £371.29, from 7 purchases [[van-log-jan-apr-2024.md]]\n- **May to September:** £540.94, from 10 purchases [[Van log May-Sept 2024.md]]",
+  "ms": 5563,
+  "calls": 2,
+  "cost": 0.042265399999999995
+ },
+ {
+  "id": "Q33",
+  "arm": "foundfirst",
+  "time": 2,
+  "answer": "**£912.23** was spent on van fuel from January to September 2024, over 17 purchases recorded in the van logs.\n\n| Period | Purchases | Total |\n|---|---|---|\n| January–April [[van-log-jan-apr-2024.md]] | £52.66 (18 Jan), £69.23 (7 Feb), £56.03 (23 Feb), £54.03 (7 Mar), £41.56 (21 Mar), £42.40 (15 Apr), £55.38 (25 Apr) | £371.29 |\n| May–September [[Van log May-Sept 2024.md]] | £49.86 (22 May), £43.19 (6 Jun), £68.64 (14 Jun), £45.41 (26 Jun), £45.56 (8 Jul), £64.41 (19 Jul), £49.46 (5 Aug), £61.99 (30 Aug), £49.08 (12 Sep), £63.34 (27 Sep) | £540.94 |",
+  "ms": 5684,
+  "calls": 2,
+  "cost": 0.0454804
+ },
+ {
+  "id": "Q33",
+  "arm": "foundfirst",
+  "time": 3,
+  "answer": "**£912.23** was spent on fuel for the van from January to September 2024, going by the purchases entered in the two van logs:\n\n- **January to April:** £371.29 [[van-log-jan-apr-2024.md]]\n- **May to September:** £540.94, recorded as diesel [[Van log May-Sept 2024.md]]",
+  "ms": 5707,
+  "calls": 2,
+  "cost": 0.042517900000000004
+ },
+ {
+  "id": "Q34",
+  "arm": "claude-alone",
+  "time": 1,
+  "answer": "**The basement store (Store B) was outside the limits on 9 of the 27 weekly readings.**\n\n**Limits:** From 1 March 2024, humidity had to be between 45% and 55% in both stores, with exactly 45 or 55 counting as within (`memo-humidity-limits.md`). The \"40–60\" printed on the log sheets and in the 2021 policy no longer applied. `storage-and-climate-policy-2021.md` identifies Store B as the basement.\n\n| Reading date (2024) | Basement humidity | Source |\n|---|---|---|\n| 2 April | 44% | `meter-readings-apr-jun-2024.md` |\n| 13 May | 56% | `meter-readings-apr-jun-2024.md` |\n| 8 July | 56% | `Meter readings Jul-Sep 2024.md` |\n| 22 July | 56% | `Meter readings Jul-Sep 2024.md` |\n| 29 July | 60% | `Meter readings Jul-Sep 2024.md` |\n| 5 August | 57% | `Meter readings Jul-Sep 2024.md` |\n| 12 August | 57% | `Meter readings Jul-Sep 2024.md` |\n| 27 August | 57% | `Meter readings Jul-Sep 2024.md` |\n| 30 September | 56% | `Meter readings Jul-Sep 2024.md` |\n\nOne reading was too dry (2 April) and eight were too damp. Against the old 40–60% range, none would have counted as outside.",
+  "ms": 10173,
+  "calls": 3,
+  "cost": 0.049983299999999994
+ },
+ {
+  "id": "Q34",
+  "arm": "claude-alone",
+  "time": 2,
+  "answer": "The basement store (Store B) was outside the limits on **9 of the 27 weekly readings** from April to September 2024.\n\nThe limits then were **45% to 55% inclusive**. They applied to both stores from 1 March 2024 (`memo-humidity-limits.md`). The \"40–60\" printed on the log sheets, and in `storage-and-climate-policy-2021.md`, was out of date.\n\n| Period | Outside the limits | Count |\n|---|---|---|\n| April–June (`meter-readings-apr-jun-2024.md`) | 2 Apr (44%), 13 May (56%) | 2 |\n| July–September (`Meter readings Jul-Sep 2024.md`) | 8 Jul (56%), 22 Jul (56%), 29 Jul (60%), 5 Aug (57%), 12 Aug (57%), 27 Aug (57%), 30 Sep (56%) | 7 |\n\nReadings of exactly 45% or 55% count as within the limits.",
+  "ms": 8141,
+  "calls": 3,
+  "cost": 0.034108900000000004
+ },
+ {
+  "id": "Q34",
+  "arm": "claude-alone",
+  "time": 3,
+  "answer": "The basement store (Store B) was outside the limits on **9 of the 27 weekly readings** from April to September 2024.\n\n**Limits:** from 1 March 2024, humidity had to be 45–55%, with exactly 45 or 55 still acceptable (`memo-humidity-limits.md`). This replaced the 40–60% in `storage-and-climate-policy-2021.md`. The printed forms still show 40–60, but the memo says to ignore that.\n\n| Period | Readings outside 45–55% | Count | Source |\n|---|---|---|---|\n| April–June (13 readings) | 2 April (44%), 13 May (56%) | 2 | `meter-readings-apr-jun-2024.md` |\n| July–September (14 readings) | 8 July (56%), 22 July (56%), 29 July (60%), 5 August (57%), 12 August (57%), 27 August (57%), 30 September (56%) | 7 | `Meter readings Jul-Sep 2024.md` |\n\nAll were too damp except 2 April, which was too dry. Under the old 40–60% limits, none of the 27 would have counted.",
+  "ms": 10414,
+  "calls": 4,
+  "cost": 0.054930400000000004
+ },
+ {
+  "id": "Q34",
+  "arm": "foundfirst",
+  "time": 1,
+  "answer": "**9 of the 27 weekly readings** from April to September 2024 were outside the limits.\n\nThe basement is Store B [[storage-and-climate-policy-2021.md]]. The limits for the whole period were **45–55%**, with exactly 45 or 55 allowed. They replaced 40–60% on 1 March 2024, although the printed sheets still show the old range [[memo-humidity-limits.md]].\n\n- **April to June** [[meter-readings-apr-jun-2024.md]]: 2 Apr (44%), 13 May (56%).\n- **July to September** [[Meter readings Jul-Sep 2024.md]]: 8 Jul (56%), 22 Jul (56%), 29 Jul (60%), 5 Aug (57%), 12 Aug (57%), 27 Aug (57%), 30 Sep (56%).",
+  "ms": 10741,
+  "calls": 3,
+  "cost": 0.045888899999999996
+ },
+ {
+  "id": "Q34",
+  "arm": "foundfirst",
+  "time": 2,
+  "answer": "The basement is Store B. The limits in force were 45–55% from 1 March 2024, with exactly 45 or 55 allowed [[memo-humidity-limits.md]]. The 40–60% range printed on the forms was out of date.\n\nReadings outside the limits:\n\n- **April to June** [[meter-readings-apr-jun-2024.md]]: 2 April (44%), 13 May (56%)\n- **July to September** [[Meter readings Jul-Sep 2024.md]]: 8 July (56%), 22 July (56%), 29 July (60%), 5 August (57%), 12 August (57%), 27 August (57%), 30 September (56%)\n\nThat makes **9** of the weekly readings.",
+  "ms": 11822,
+  "calls": 3,
+  "cost": 0.04558929999999999
+ },
+ {
+  "id": "Q34",
+  "arm": "foundfirst",
+  "time": 3,
+  "answer": "The basement is Store B. The limits in force from 1 March 2024 were 45–55% humidity, with exactly 45 or 55 allowed [[memo-humidity-limits.md]]. The 40–60 range still printed on the log sheets no longer applied.\n\nThe readings outside those limits were:\n- **April to June** [[meter-readings-apr-jun-2024.md]]: 2 April (44%) and 13 May (56%).\n- **July to September** [[Meter readings Jul-Sep 2024.md]]: 8 Jul (56%), 22 Jul (56%), 29 Jul (60%), 5 Aug (57%), 12 Aug (57%), 27 Aug (57%) and 30 Sep (56%).\n\nThat makes **9 of the 27 weekly readings**: one below the range and eight above it.",
+  "ms": 9164,
+  "calls": 2,
+  "cost": 0.04493439999999999
+ },
+ {
+  "id": "Q35",
+  "arm": "claude-alone",
+  "time": 1,
+  "answer": "**April to June 2024, top three volunteers:**\n\n| Rank | Volunteer | April | May | June | Total hours |\n|---|---|---|---|---|---|\n| 1 | Sunita Farrow | 10.5 | 14 | 21 | **45.5** |\n| 2 | Joan Pettifer | 12 | 5.5 | 26.5 | **44** |\n| 3 | Aled Morrow | 5 | 22.5 | 14 | **41.5** |\n\nThe next highest is Theo Brackley with 35.5 hours.\n\nThese are my sums from the three monthly sheets: `volunteer-hours-april-2024.md`, `volunteer hours MAY.md` and `volunteer-hours-2024-06.md`.\n\n- The June figures include the open day on 8 June, which is recorded on that month's sheet.\n- Joan Pettifer and John Pettifer are counted separately, as the April sheet says they are two people.",
+  "ms": 7635,
+  "calls": 3,
+  "cost": 0.0431143
+ },
+ {
+  "id": "Q35",
+  "arm": "claude-alone",
+  "time": 2,
+  "answer": "**The top three volunteers from April to June 2024:**\n\n| Rank | Volunteer | April | May | June | Total hours |\n|---|---|---|---|---|---|\n| 1 | Sunita Farrow | 10.5 | 14 | 21 | **45.5** |\n| 2 | Joan Pettifer | 12 | 5.5 | 26.5 | **44** |\n| 3 | Aled Morrow | 5 | 22.5 | 14 | **41.5** |\n\nThe next highest is Theo Brackley with 35.5 hours.\n\nThese are my sums from the three monthly sheets: `volunteer-hours-april-2024.md`, `volunteer hours MAY.md` and `volunteer-hours-2024-06.md`. The June figures include the open day on 8 June. Joan Pettifer is counted separately from John Pettifer, as the April sheet says they are two people.",
+  "ms": 7878,
+  "calls": 3,
+  "cost": 0.0468424
+ },
+ {
+  "id": "Q35",
+  "arm": "claude-alone",
+  "time": 3,
+  "answer": "From April to June 2024, the three volunteers who gave the most hours were:\n\n| Volunteer | April | May | June | Total |\n|---|---|---|---|---|\n| 1. Sunita Farrow | 10.5 | 14 | 21 | **45.5 hours** |\n| 2. Joan Pettifer | 12 | 5.5 | 26.5 | **44 hours** |\n| 3. Aled Morrow | 5 | 22.5 | 14 | **41.5 hours** |\n\nThe next highest was Theo Brackley with 35.5 hours.\n\nThese totals are my own sums from the monthly sheets: `volunteer-hours-april-2024.md`, `volunteer hours MAY.md` and `volunteer-hours-2024-06.md`. June includes the open day on the 8th. Joan and John Pettifer are counted separately, as the April sheet says they are two people.",
+  "ms": 8918,
+  "calls": 3,
+  "cost": 0.04894420000000001
+ },
+ {
+  "id": "Q35",
+  "arm": "foundfirst",
+  "time": 1,
+  "answer": "From April to June 2024 the top three volunteers were:\n\n| Volunteer | April | May | June | Total hours |\n|---|---|---|---|---|\n| 1. Sunita Farrow | 10.5 | 14 | 21 | **45.5** |\n| 2. Joan Pettifer | 12 | 5.5 | 26.5 | **44** |\n| 3. Aled Morrow | 5 | 22.5 | 14 | **41.5** |\n\nThese include the open day on 8 June. Sources: [[volunteer-hours-april-2024.md]], [[volunteer hours MAY.md]] and [[volunteer-hours-2024-06.md]].",
+  "ms": 7287,
+  "calls": 2,
+  "cost": 0.0528301
+ },
+ {
+  "id": "Q35",
+  "arm": "foundfirst",
+  "time": 2,
+  "answer": "1. **Sunita Farrow: 45.5 hours** (April 10.5, May 14, June 21)\n2. **Joan Pettifer: 44 hours** (April 12, May 5.5, June 26.5)\n3. **Aled Morrow: 41.5 hours** (April 5, May 22.5, June 14)\n\nThese include the open day on 8 June. Joan Pettifer and John Pettifer are counted as separate people.\n\nSources: [[volunteer-hours-april-2024.md]], [[volunteer hours MAY.md]], [[volunteer-hours-2024-06.md]]",
+  "ms": 6546,
+  "calls": 2,
+  "cost": 0.0396851
+ },
+ {
+  "id": "Q35",
+  "arm": "foundfirst",
+  "time": 3,
+  "answer": "1. **Sunita Farrow: 45.5 hours** (April 10.5, May 14, June 21)\n2. **Joan Pettifer: 44 hours** (April 12, May 5.5, June 26.5)\n3. **Aled Morrow: 41.5 hours** (April 5, May 22.5, June 14)\n\nJune includes the open day on 8 June. Joan Pettifer and John Pettifer are different people and are counted separately.\n\nSources: [[volunteer-hours-april-2024.md]], [[volunteer hours MAY.md]], [[volunteer-hours-2024-06.md]]",
+  "ms": 7008,
+  "calls": 2,
+  "cost": 0.046160099999999996
+ },
+ {
+  "id": "Q36",
+  "arm": "claude-alone",
+  "time": 1,
+  "answer": "On 24 September 2024 four borrowers still owed damage charges, **£182 in total**:\n\n| Borrower | Damage | Still owed | Note |\n|---|---|---|---|\n| Coldmere High School | Double bass, lower rib stove in (D24-08) | **£70** | Half of £140 paid on 31 May |\n| St Wendrin's School | Oboe, two keys bent (D24-05) | **£54** | \"with the bursar\" |\n| Little Auben Village Band | Cornet, lead pipe crushed (D24-10) | **£36** | Disputed; we have photographs |\n| Fenwright College | Trombone, slide dented (D24-03) | **£22** | £62 charge less £40 since paid |\n\nThese come from `damage-charges-register-2024.md`, which stands as at 31 August, updated with Winifred's email of 24 September (`winifred-odds-and-ends-september.md`).\n\nCleared or not owed:\n- **Tolswick Community Band:** paid the £110 on 6 September.\n- **Marsh Road Primary:** the £85 was cancelled after the flute headjoint was found.\n- **Marsh Lane Primary:** the £18 had been waived.\n- **All other entries in the register:** paid in full.",
+  "ms": 10909,
+  "calls": 5,
+  "cost": 0.055739300000000006
+ },
+ {
+  "id": "Q36",
+  "arm": "claude-alone",
+  "time": 2,
+  "answer": "As of Winifred Oakes's email of 24 September 2024, four borrowers still owed money, **£182 in total**:\n\n| Borrower | Instrument | Owed | How it stands |\n|---|---|---|---|\n| Coldmere High School | Double bass (S-088) | **£70** | £70 of £140 paid on 31 May |\n| St Wendrin's School | Oboe (W-050) | **£54** | Nothing paid; \"with the bursar\" |\n| Little Auben Village Band | Cornet (B-022) | **£36** | Disputed; we have photographs |\n| Fenwright College | Trombone (B-033) | **£22** | £40 of £62 received; the rest to follow in the new financial year |\n\nThese no longer owed anything:\n- **Tolswick Community Band** paid £110 on 6 September.\n- **Marsh Road Primary's** £85 was cancelled when the flute headjoint was found.\n- **Marsh Lane Primary's** £18 had been waived.\n\nThe starting balances come from `damage-charges-register-2024.md`, which stands at 31 August. The September changes come from `winifred-odds-and-ends-september.md`, which reports nothing heard from the other borrowers.",
+  "ms": 9179,
+  "calls": 4,
+  "cost": 0.052752200000000006
+ },
+ {
+  "id": "Q36",
+  "arm": "claude-alone",
+  "time": 3,
+  "answer": "**Four borrowers still owed money for damage on 24 September 2024, £182 in total.**\n\n| Borrower | Item (charge no.) | Owed | Basis |\n|---|---|---|---|\n| Coldmere High School | Double bass (D24-08) | **£70** | £140 charged, £70 paid |\n| St Wendrin's School | Oboe (D24-05) | **£54** | Nothing paid |\n| Little Auben Village Band | Cornet (D24-10) | **£36** | Nothing paid; they dispute it, and the register says there are photographs |\n| Fenwright College | Trombone (D24-03) | **£22** | £62 charged, £40 since received |\n\n**No longer owing:**\n- **Tolswick Community Band** paid its £110 on 6 September.\n- **Marsh Road Primary** had its £85 cancelled after finding the headjoint.\n- **Marsh Lane Primary's** £18 had already been waived.\n\nThe other charges in the register were paid in full.\n\nThese figures take the balances at 31 August from `damage-charges-register-2024.md` and apply the changes in Winifred's email of 24 September (`winifred-odds-and-ends-september.md`).",
+  "ms": 6950,
+  "calls": 3,
+  "cost": 0.056317900000000004
+ },
+ {
+  "id": "Q36",
+  "arm": "foundfirst",
+  "time": 1,
+  "answer": "As of 24 September 2024, four borrowers still owed money for damage:\n\n| Borrower | Owed | Item and note |\n|---|---|---|\n| Coldmere High School | £70 | Double bass; half of £140 had been paid |\n| St Wendrin's School | £54 | Oboe |\n| Little Auben Village Band | £36 | Cornet; they dispute the charge |\n| Fenwright College | £22 | Trombone; £62 charged, £40 since sent |\n\n**Total: £182**, or £146 if the disputed cornet charge is left out.\n\nTolswick Community Band had paid its £110 on 6 September, and Marsh Road Primary's £85 had been cancelled. These balances come from [[damage-charges-register-2024.md]], updated by [[winifred-odds-and-ends-september.md]].",
+  "ms": 6158,
+  "calls": 2,
+  "cost": 0.034673699999999995
+ },
+ {
+  "id": "Q36",
+  "arm": "foundfirst",
+  "time": 2,
+  "answer": "On 24 September 2024 four borrowers still owed money for damage:\n\n| Borrower | Damage | Owed |\n|---|---|---|\n| Coldmere High School | double bass | £70 (half of £140) |\n| St Wendrin's School | oboe | £54 |\n| Little Auben Village Band | cornet | £36 (disputed by the borrower) |\n| Fenwright College | trombone | £22 (£62 less £40 sent) |\n\n**Total: £182**, including the disputed £36.\n\nTolswick Community Band had paid its £110, and Marsh Road Primary's £85 had been cancelled. Marsh Lane Primary's £18 had been waived earlier.\n\nSources: [[damage-charges-register-2024.md]], [[winifred-odds-and-ends-september.md]]",
+  "ms": 4566,
+  "calls": 2,
+  "cost": 0.0253612
+ },
+ {
+  "id": "Q36",
+  "arm": "foundfirst",
+  "time": 3,
+  "answer": "As of Winifred's email of 24 September 2024:\n\n| Borrower | Item | Still owed | Note |\n|---|---|---|---|\n| Coldmere High School | double bass | £70 | £140 charged, £70 paid |\n| St Wendrin's School | oboe | £54 | nothing paid |\n| Little Auben Village Band | cornet | £36 | disputed by the band; we have photographs |\n| Fenwright College | trombone | £22 | £62 charged, £40 sent; the rest promised in the new financial year |\n\n**Total: £182**, including Little Auben's disputed £36 (£146 without it).\n\nTolswick Community Band (£110, paid 6 September) and Marsh Road Primary (£85, cancelled) no longer owe anything.\n\nSources: [[damage-charges-register-2024.md]], [[winifred-odds-and-ends-september.md]]",
+  "ms": 6548,
+  "calls": 2,
+  "cost": 0.0416512
+ },
+ {
+  "id": "Q37",
+  "arm": "claude-alone",
+  "time": 1,
+  "answer": "The documents don't say what Mrs Cordwell originally paid for her harp. I searched them for references to her, the harp and purchases, and found no purchase price.\n\nThese harp figures are there, but none is what she paid:\n\n- **£18,000:** the sum insured, which the broker took from \"your 2019 paperwork\" (`insurance-endorsement-1.md`). The passage doesn't describe it as a purchase price.\n- **£19,250:** the June 2024 estimate of retail replacement cost for insurance (`valuation-june-2024.md`).\n\nThe 2019 paperwork might say more about the harp's history, but I didn't find it among these files.",
+  "ms": 5596,
+  "calls": 3,
+  "cost": 0.0416256
+ },
+ {
+  "id": "Q37",
+  "arm": "claude-alone",
+  "time": 2,
+  "answer": "The documents don't say what Mrs Cordwell originally paid for her harp. I searched them for mentions of her and the harp, and for purchase and payment wording, and found no purchase price.\n\nThe figures they do give are not what she paid:\n\n- **£18,000** is the sum insured. The broker took it \"from the figure in your 2019 paperwork\", and the documents I saw don't say that this was a purchase price (`insurance-endorsement-1.md`).\n- **£19,250** is the June 2024 valuation (`valuation-june-2024.md`). It is the cost of replacing the harp with one of similar age and quality at that date.",
+  "ms": 5501,
+  "calls": 3,
+  "cost": 0.024524599999999997
+ },
+ {
+  "id": "Q37",
+  "arm": "claude-alone",
+  "time": 3,
+  "answer": "**The documents don't say what Mrs Cordwell originally paid for her harp.** I searched them for mentions of the harp, her name and purchase or payment terms, and found no purchase price.\n\nThe harp figures that do appear are not what she paid:\n\n- **£18,000** is the sum insured. The broker took it \"from the figure in your 2019 paperwork\", and the documents I saw don't say what that figure was based on (`insurance-endorsement-1.md`).\n- **£19,250** is the June 2024 valuation. It is the cost of replacing the harp at retail prices at that date (`valuation-june-2024.md`).",
+  "ms": 5071,
+  "calls": 3,
+  "cost": 0.0400464
+ },
+ {
+  "id": "Q37",
+  "arm": "foundfirst",
+  "time": 1,
+  "answer": "The documents don't say what Mrs Cordwell originally paid for the harp. They give only later figures, neither of which is a purchase price:\n\n- **£18,000:** the sum insured from February 2024, which the broker took \"from the figure in your 2019 paperwork\" [[insurance-endorsement-1.md]].\n- **£19,250:** the June 2024 valuer's estimated replacement cost [[valuation-june-2024.md]].",
+  "ms": 5779,
+  "calls": 3,
+  "cost": 0.0385717
+ },
+ {
+  "id": "Q37",
+  "arm": "foundfirst",
+  "time": 2,
+  "answer": "The documents don't say what Mrs Cordwell originally paid for her harp. The figures they give are not purchase prices:\n\n- **£18,000:** the sum insured from 2 February 2024, taken from a figure in the library's 2019 paperwork [[insurance-endorsement-1.md]].\n- **£19,250:** the valuer's June 2024 estimate of the cost of replacing it on the retail market [[valuation-june-2024.md]].",
+  "ms": 5576,
+  "calls": 2,
+  "cost": 0.0373007
+ },
+ {
+  "id": "Q37",
+  "arm": "foundfirst",
+  "time": 3,
+  "answer": "The documents don't say what Mrs Cordwell originally paid for her harp. They give only later figures, none of which is described as a purchase price:\n\n- **£18,000:** the sum insured from February 2024, which the broker took from \"the figure in your 2019 paperwork\" [[insurance-endorsement-1.md]].\n- **£19,250:** the June 2024 valuation of replacement cost [[valuation-june-2024.md]].",
+  "ms": 4707,
+  "calls": 3,
+  "cost": 0.042480800000000006
+ },
+ {
+  "id": "Q38",
+  "arm": "claude-alone",
+  "time": 1,
+  "answer": "The documents don't give the van's number plate. The hire agreement with Renfield Vehicle Leasing (no. RVL-5506, signed 13 March 2023) says only \"Registration mark: to be advised on delivery\" (`van-hire-agreement-2023.md`). I searched the other documents for a registration or plate-style number and found none.\n\nThe delivery paperwork from Renfield, if you have it, should show it. The hire was due to start on 1 April 2023.",
+  "ms": 5128,
+  "calls": 3,
+  "cost": 0.03576739999999999
+ },
+ {
+  "id": "Q38",
+  "arm": "claude-alone",
+  "time": 2,
+  "answer": "The documents don't give the van's number plate. The hire agreement with Renfield lists the registration mark only as \"to be advised on delivery\" (`van-hire-agreement-2023.md`), and my search of the other documents for a registration or plate found nothing.\n\nTo get it, check the van itself or ask Renfield. Dermot Slaney, who is listed for \"van and buildings\" (`keyholders-from-july-2024.md`), should also be able to tell you.",
+  "ms": 4345,
+  "calls": 3,
+  "cost": 0.0331715
+ },
+ {
+  "id": "Q38",
+  "arm": "claude-alone",
+  "time": 3,
+  "answer": "The documents don't give the van's number plate.\n\nThe only reference to it I found is in `van-hire-agreement-2023.md`. It describes a new white, high-roof, medium-wheelbase panel van leased from Renfield Vehicle Leasing Ltd, with \"Registration mark: to be advised on delivery\". I searched the other documents for a registration or anything shaped like a UK plate and found none.\n\nThe delivery paperwork, the insurer or Renfield should have the number, or you can read it off the van.",
+  "ms": 5989,
+  "calls": 4,
+  "cost": 0.03694789999999999
+ },
+ {
+  "id": "Q38",
+  "arm": "foundfirst",
+  "time": 1,
+  "answer": "The documents don't give the van's number plate. The hire agreement (no. RVL-5506, with Renfield Vehicle Leasing) lists the registration mark only as \"to be advised on delivery\" [[van-hire-agreement-2023.md]], and I found no later document that states it. Renfield should be able to tell you, or you can read it off the van.",
+  "ms": 6913,
+  "calls": 3,
+  "cost": 0.0449037
+ },
+ {
+  "id": "Q38",
+  "arm": "foundfirst",
+  "time": 2,
+  "answer": "The documents don't give the van's number plate. The hire agreement with Renfield (no. RVL-5506, signed 13 March 2023) lists the registration mark only as \"to be advised on delivery\" [[van-hire-agreement-2023.md]], and I found no later document that states it.",
+  "ms": 6317,
+  "calls": 3,
+  "cost": 0.059768299999999996
+ },
+ {
+  "id": "Q38",
+  "arm": "foundfirst",
+  "time": 3,
+  "answer": "**The documents don't give the van's number plate.** The hire agreement lists the registration mark as \"to be advised on delivery\" [[van-hire-agreement-2023.md]]. Renfield Vehicle Leasing, quoting agreement RVL-5506, should be able to tell you.",
+  "ms": 5597,
+  "calls": 3,
+  "cost": 0.0431627
+ },
+ {
+  "id": "Q39",
+  "arm": "claude-alone",
+  "time": 1,
+  "answer": "**The documents don't say who will examine the 2024 accounts.** As of the latest mention I found, no one had been appointed.\n\nThe minutes of 18 September 2024, item 6 (`minutes-2024-09-18.md`), record that:\n- Mr Sallow, \"who has examined our accounts since the beginning\", has retired.\n- Odile Marchbanks, the treasurer, was to bring names for a new independent examiner to the November meeting.\n- \"No appointment has been made.\"\n\nI found no minutes of that November meeting and no later record of an appointment. Odile, or the November minutes, would be the place to check.",
+  "ms": 4892,
+  "calls": 3,
+  "cost": 0.0321252
+ },
+ {
+  "id": "Q39",
+  "arm": "claude-alone",
+  "time": 2,
+  "answer": "**The documents don't say who will examine the 2024 accounts.** The latest information I found is in `minutes-2024-09-18.md`, item 6:\n\n- Mr Sallow, who had examined the accounts \"since the beginning\", has retired.\n- Odile (the treasurer, per `minutes-2024-01-17.md`) was to bring names for a new independent examiner to the November meeting.\n- As of 18 September, \"No appointment has been made.\"\n\nI found no November 2024 minutes or any later record of an appointment among these files. Odile would be the person to ask.",
+  "ms": 4895,
+  "calls": 3,
+  "cost": 0.031795199999999996
+ },
+ {
+  "id": "Q39",
+  "arm": "claude-alone",
+  "time": 3,
+  "answer": "**The documents don't say who will examine the 2024 accounts.** As of the latest record I found, no one had been appointed.\n\nThe minutes of 18 September 2024, item 6 (`minutes-2024-09-18.md`), say:\n- Mr Sallow, who had examined the accounts since the beginning, has retired.\n- Odile (the treasurer) was to bring names for a new independent examiner to the November meeting.\n- \"No appointment has been made.\"\n\nThere are no minutes of that November meeting in the documents, and my search found no later mention of an examiner. Since today is 24 December 2026, Odile or the minutes from November 2024 onwards should show who was appointed.",
+  "ms": 4998,
+  "calls": 3,
+  "cost": 0.021497099999999998
+ },
+ {
+  "id": "Q39",
+  "arm": "foundfirst",
+  "time": 1,
+  "answer": "**No one has been appointed yet, as far as the documents show.** Mr Sallow, who had examined the accounts since the beginning, has retired. Odile was to bring names for a new independent examiner to the November meeting (20 November 2024), and I found no record of what was decided there [[minutes-2024-09-18.md]].",
+  "ms": 3561,
+  "calls": 2,
+  "cost": 0.0225531
+ },
+ {
+  "id": "Q39",
+  "arm": "foundfirst",
+  "time": 2,
+  "answer": "**No one has been named in the documents.** Mr Sallow, who had examined the accounts since the beginning, has retired. At the 18 September 2024 meeting, Odile Marchbanks was to bring names for a new independent examiner to the November meeting (20 November 2024), and no appointment had been made [[minutes-2024-09-18.md]]. The documents don't record the outcome of that meeting.",
+  "ms": 3869,
+  "calls": 2,
+  "cost": 0.0229131
+ },
+ {
+  "id": "Q39",
+  "arm": "foundfirst",
+  "time": 3,
+  "answer": "Nobody has been appointed yet, according to the documents. Mr Sallow, who had examined the accounts since the beginning, has retired. Odile was to bring names for a new independent examiner to the trustees' meeting of 20 November 2024, and as of 18 September no appointment had been made [[minutes-2024-09-18.md]]. I found no record of what was decided at or after that November meeting.",
+  "ms": 3154,
+  "calls": 2,
+  "cost": 0.0223381
+ },
+ {
+  "id": "Q40",
+  "arm": "claude-alone",
+  "time": 1,
+  "answer": "The documents don't say how many visitors came to the open day on 8 June 2024. I found no total headcount or attendance figure.\n\nThe closest information:\n\n- **Turnout was high:** \"There were more of you than we had chairs, cups or shade for\" (`newsletter-summer-2024.md`).\n- **31 people tried the tuba** (`newsletter-summer-2024.md`). This counts only one activity, not all visitors.\n- **60 is a capacity limit, not a count:** it is the number the fire inspector allows on the ground floor (`open-day-plan.md`).\n- **Names were taken on the day** (`loans-register-2024-06.md`), and the plan says to note anyone keen on an instrument on a yellow pad (`open-day-plan.md`). I found no such list or a count from it.",
+  "ms": 7015,
+  "calls": 3,
+  "cost": 0.049072300000000006
+ },
+ {
+  "id": "Q40",
+  "arm": "claude-alone",
+  "time": 2,
+  "answer": "The documents don't give a visitor count for the open day on 8 June 2024.\n\nThe closest information is:\n- **Turnout:** \"There were more of you than we had chairs, cups or shade for,\" and 31 people tried the tuba (`newsletter-summer-2024.md`). The 31 covers only the tuba, so it isn't a total.\n- **Capacity limit:** the fire inspector allows 60 people on the ground floor (`open-day-plan.md`). This is a limit on how many can be inside, not a count of who came.",
+  "ms": 5586,
+  "calls": 3,
+  "cost": 0.044011800000000004
+ },
+ {
+  "id": "Q40",
+  "arm": "claude-alone",
+  "time": 3,
+  "answer": "The documents don't give a visitor total for the open day on 8 June 2024.\n\nThe closest information:\n- `newsletter-summer-2024.md` says there were \"more of you than we had chairs, cups or shade for\", and that 31 people tried the tuba. That counts only tuba players, not all visitors.\n- `open-day-plan.md` mentions a limit of 60 people on the ground floor and asks Theo to watch it from the front door. This is a capacity limit, not an attendance figure, and the plan records no count.\n- `loans-register-2024-06.md` says \"we only took names\" for loan interest on the day. It gives neither the names nor how many there were.",
+  "ms": 5757,
+  "calls": 3,
+  "cost": 0.045610200000000004
+ },
+ {
+  "id": "Q40",
+  "arm": "foundfirst",
+  "time": 1,
+  "answer": "The documents don't give a total number of visitors to the open day on 8 June 2024.\n\nThe nearest information is in the summer newsletter [[newsletter-summer-2024.md]]: thirty-one people tried the tuba, and \"there were more of you than we had chairs, cups or shade for\". The 31 counts only tuba tries, not overall attendance.",
+  "ms": 3536,
+  "calls": 2,
+  "cost": 0.035513199999999995
+ },
+ {
+  "id": "Q40",
+  "arm": "foundfirst",
+  "time": 2,
+  "answer": "**The documents don't give a total number of visitors** for the open day on 8 June 2024.\n\nThe summer newsletter says only that there were more people than there were chairs, cups or shade for, and that **31 people tried the tuba** [[newsletter-summer-2024.md]]. That counts only those who tried one instrument, not everyone who came.",
+  "ms": 5127,
+  "calls": 3,
+  "cost": 0.0374398
+ },
+ {
+  "id": "Q40",
+  "arm": "foundfirst",
+  "time": 3,
+  "answer": "**The documents don't give a total number of visitors for the open day on 8 June 2024.**\n\nThe newsletter says only that there were more people than there were chairs, cups or shade for, and that 31 people tried the tuba [[newsletter-summer-2024.md]]. The tuba figure is not an attendance count. The 60-person ground-floor limit in the running plan is a fire-safety capacity, not a record of who came [[open-day-plan.md]].",
+  "ms": 4018,
+  "calls": 2,
+  "cost": 0.0360582
+ }
+]

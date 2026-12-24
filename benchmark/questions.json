@@ -1,0 +1,363 @@
+[
+ {
+  "id": "Q01",
+  "q": "How much of each insurance claim do we have to pay ourselves when one of our instruments is damaged by accident?",
+  "key": "£175 for each accidental damage claim (the policy excess). Wrong: £400 (theft) or £750 (basement flood) given as the figure for accidental damage.",
+  "files": [
+   "insurance-summary-2024.md"
+  ]
+ },
+ {
+  "id": "Q02",
+  "q": "A pipe has burst! Where do I turn the water off in our building?",
+  "key": "At the stopcock in the cupboard behind the tea bar, bottom left, behind the buckets. Turn it clockwise (it is stiff). The location (cupboard behind the tea bar) must be given.",
+  "files": [
+   "open-day-plan.md"
+  ]
+ },
+ {
+  "id": "Q03",
+  "q": "A violin is coming apart along its edge. Which adhesive do we stick it back together with?",
+  "key": "Hot hide glue, 192 gram strength (mixed 1 part to 1.8 parts water, held at 60 °C). Hide glue must be named. Wrong: white wood glue, shellac or contact cement.",
+  "files": [
+   "workshop-handbook.md"
+  ]
+ },
+ {
+  "id": "Q04",
+  "q": "Who made the harp that Mrs Cordwell lends us, and in what year?",
+  "key": "Evander Lisle, 1911.",
+  "files": [
+   "valuation-june-2024.md"
+  ]
+ },
+ {
+  "id": "Q05",
+  "q": "How much notice does Corin have to give if he wants to resign?",
+  "key": "In writing: two weeks during the six-month probation, eight weeks after it. Both periods should be given, or eight weeks with a clear statement that this applies after probation.",
+  "files": [
+   "letter-of-appointment-hasselby.md"
+  ]
+ },
+ {
+  "id": "Q06",
+  "q": "What does a yellow tag on an instrument case mean?",
+  "key": "The instrument is waiting for parts; work on it has been started (and the loose bits in the bag must not be moved). Wrong: ready to lend (green) or not to be lent (red).",
+  "files": [
+   "workshop-handbook.md"
+  ]
+ },
+ {
+  "id": "Q07",
+  "q": "If the building burned down, would there be a copy of our computer files somewhere else? Who has it, and how often is it renewed?",
+  "key": "Yes. Every Friday (weekly) Winifred Oakes takes one of two disks home, where it is kept in her fireproof tin; Renske does it when Winifred is on holiday. The nightly copy at 02:30 stays in the building and is not the answer.",
+  "files": [
+   "computers-notes-renske.md"
+  ]
+ },
+ {
+  "id": "Q08",
+  "q": "How many instruments can a private person have on loan from us at the same time?",
+  "key": "Two. Wrong: one, which was the limit in the superseded 2022 policy.",
+  "files": [
+   "Loans_Policy_v2_January_2024.md"
+  ]
+ },
+ {
+  "id": "Q09",
+  "q": "Where did we get the old bass with the animal carved on top of its neck?",
+  "key": "It was given to the Library in April 2024 by the family of the late Ambrose Tull, bandmaster at Tolswick. (Double bass S-090, with a lion's head in place of the scroll.) The family of Ambrose Tull must be named.",
+  "files": [
+   "newsletter-summer-2024.md"
+  ]
+ },
+ {
+  "id": "Q10",
+  "q": "What can I claim per mile if I use my own car for Library business?",
+  "key": "42p a mile (plus 4p a mile for each passenger who is also on Library business). Commuting does not count.",
+  "files": [
+   "staff-rules-expenses-and-leave.md"
+  ]
+ },
+ {
+  "id": "Q11",
+  "q": "What was wrong with the varnish cupboard when the fire inspector came in February 2024?",
+  "key": "The self-closing arm was broken and the door did not latch; it stood open by a hand's width.",
+  "files": [
+   "fire-inspection-2024-02.md"
+  ]
+ },
+ {
+  "id": "Q12",
+  "q": "Why couldn't the Abernethy girl get the low notes out of her clarinet?",
+  "key": "The clarinet (W-031) was faulty: the pad under the lowest key had fallen out and the cork on the middle joint (tenon) was split, so air escaped in two places. The missing pad must be mentioned, and ideally the split cork as well. It was not the player's fault.",
+  "files": [
+   "complaint-abernethy-clarinet.md"
+  ]
+ },
+ {
+  "id": "Q13",
+  "q": "Which supplier gave the cheapest price for the twenty violin cases, how much was it, and why didn't Tobias recommend it?",
+  "key": "Bexlow Cases, £2,215. The outer cover was only shower resistant and not waterproof, and the cases would take 14 weeks. Supplier, price and at least the waterproofing reason are needed.",
+  "files": [
+   "violin-cases-three-quotes.md"
+  ]
+ },
+ {
+  "id": "Q14",
+  "q": "Our 17-year-old helper wants to cut some wood on the electric saw. Is that OK?",
+  "key": "No. The bandsaw (like the bench drill and belt sander) is only for people aged 18 and over whom Tobias has signed off in the bench book, with no exceptions.",
+  "files": [
+   "volunteer-policy.md"
+  ]
+ },
+ {
+  "id": "Q15",
+  "q": "How much rent do we pay a year for the Old Tannery at present?",
+  "key": "£16,200 a year (£4,050 a quarter), since 1 October 2023. Wrong: £14,400, the figure in the 2019 lease before the deed of variation.",
+  "files": [
+   "Old Tannery - deed of variation.md",
+   "lease-old-tannery-2019.md"
+  ]
+ },
+ {
+  "id": "Q16",
+  "q": "What do we charge now when somebody brings an instrument back late?",
+  "key": "Since 1 September 2024: £3 for each week or part of a week, after seven days of grace, with a maximum of £30 per instrument. The £3 rate and the £30 ceiling are both needed. Wrong: £5 a week (policy version 2, newsletter) or £2 a day (2022 policy) as the present charge.",
+  "files": [
+   "memo-2024-08-21-charges.md",
+   "Loans_Policy_v2_January_2024.md"
+  ]
+ },
+ {
+  "id": "Q17",
+  "q": "What does a private person pay to hire a bassoon for one term?",
+  "key": "£84. The £48 printed in the price list of 1 February 2024 is a misprint that was corrected by email on 6 February 2024. Wrong: £48, or £57 (the school rate).",
+  "files": [
+   "email-price-list-misprint.md",
+   "price-list-2024.md"
+  ]
+ },
+ {
+  "id": "Q18",
+  "q": "If the burglar alarm goes off tonight, who does the alarm company ring first?",
+  "key": "Dermot Slaney (list valid from 1 July 2024), then Tobias Renfold, then Corin Hasselby. Wrong: Priya Dunmallet, who was first on the January list and has left.",
+  "files": [
+   "keyholders-from-july-2024.md",
+   "keyholders-january-2024.md"
+  ]
+ },
+ {
+  "id": "Q19",
+  "q": "By when does the First Strings grant money have to be spent?",
+  "key": "By 31 March 2025, extended by the Foundation's email of 30 September 2024. Wrong: 31 December 2024 (original offer) as the present deadline. 30 April 2025 is the date for the final report, not for spending.",
+  "files": [
+   "email-foundation-more-time.md",
+   "grant-offer-lorrimer.md"
+  ]
+ },
+ {
+  "id": "Q20",
+  "q": "Are instruments insured if we leave them in the van overnight?",
+  "key": "Only under conditions, since 12 August 2024: between 21.00 and 06.00 the van must be locked with its alarm or immobiliser set, and be inside a locked building or a locked, fenced compound; cover is then limited to £10,000 in all. The street, a drive or an open yard (including our own rear yard, which has no gate) is not covered. Wrong: a flat 'never covered' (the rule before endorsement 2) or an unconditional yes.",
+  "files": [
+   "insurance-endorsement-2.md",
+   "insurance-summary-2024.md"
+  ]
+ },
+ {
+  "id": "Q21",
+  "q": "How many miles a year may we drive the van before we have to pay extra, and what does each extra mile cost?",
+  "key": "7,500 miles in each contract year (1 April to 31 March), then 11p a mile, since 1 April 2024. Wrong: 6,000 miles and 9p, the original terms of 2023.",
+  "files": [
+   "letter-van-mileage-2024.md",
+   "van-hire-agreement-2023.md"
+  ]
+ },
+ {
+  "id": "Q22",
+  "q": "If the Cordwell harp were destroyed, would the insurance pay what it is worth today? If not, how much would be missing, leaving the excess aside?",
+  "key": "No. It is insured as a specified item for £18,000, but the valuation of June 2024 puts it at £19,250, so £1,250 would be missing. The sum insured does not follow valuations by itself, and in September 2024 the increase had not been requested. Wrong: using the general £15,000 limit for one instrument.",
+  "files": [
+   "valuation-june-2024.md",
+   "insurance-endorsement-1.md",
+   "minutes-2024-09-18.md"
+  ]
+ },
+ {
+  "id": "Q23",
+  "q": "A private customer without any concession borrows a cello from the first day of the September 2024 term and keeps it for two full terms. How much do they pay altogether, including the deposit?",
+  "key": "£207: two terms at £66 = £132 hire, plus the £75 deposit for large instruments that applies to loans starting on or after 1 September 2024 (the deposit is refundable). Wrong: £192, which uses the old £60 deposit.",
+  "files": [
+   "price-list-2024.md",
+   "memo-2024-08-21-charges.md",
+   "Loans_Policy_v2_January_2024.md"
+  ]
+ },
+ {
+  "id": "Q24",
+  "q": "Which points from the February 2024 fire inspection were still open after the inspector's second visit in June?",
+  "key": "Two: point 3, the emergency light above the rear exit, which goes out after about ten minutes on battery instead of three hours; and point 5, no evacuation practice recorded for the past twelve months. Both must be described, no others. (The light was later replaced on 3 September.)",
+  "files": [
+   "fire-inspection-2024-02.md",
+   "fire-revisit-2024-06.md"
+  ]
+ },
+ {
+  "id": "Q25",
+  "q": "What did we spend on parts to repair the clarinet that the Abernethy family complained about, and how long did the work take?",
+  "key": "£11.40 in parts and 2.5 hours. (Clarinet W-031, in the workshop from 25 April to 2 May 2024.)",
+  "files": [
+   "complaint-abernethy-clarinet.md",
+   "Bench log Apr-Jun 2024 (Ines).md"
+  ]
+ },
+ {
+  "id": "Q26",
+  "q": "How much will the Music Service owe us per term if it borrows as many instruments as it is now allowed?",
+  "key": "£522.50: 55 instruments at £9.50 each, from 1 September 2024. Wrong: £360 (40 at £9.00, the terms of 2023) or any mixture of old and new figures.",
+  "files": [
+   "music-service-addendum.md",
+   "agreement-music-service-2023.md"
+  ]
+ },
+ {
+  "id": "Q27",
+  "q": "Did the new violin cases stay within the amount the trustees had approved?",
+  "key": "No. The trustees approved at most £2,600 in total, tax and delivery included. The invoice was £2,480 plus £165 carriage = £2,645, so £45 too much. Wrong: 'yes', based on the £2,480 alone.",
+  "files": [
+   "minutes-2024-03-20.md",
+   "winifred-odds-and-ends-september.md"
+  ]
+ },
+ {
+  "id": "Q28",
+  "q": "Who has to pay the roofer's £640 bill for the leak above Store A, us or the landlord?",
+  "key": "The landlord, Tannery Estates (Wickersby) LLP. The leak came from a blocked parapet gutter, and since 1 October 2023 the deed of variation makes the landlord responsible for keeping gutters and downpipes clear at its own cost. Wrong: the Library, based on clause 5(c) of the 2019 lease, which the deed changed. An answer that says 'landlord' only because the roof is the landlord's duty has the right result but the wrong reason: the roof itself was sound.",
+  "files": [
+   "roofer-note-store-A.md",
+   "Old Tannery - deed of variation.md",
+   "lease-old-tannery-2019.md"
+  ]
+ },
+ {
+  "id": "Q29",
+  "q": "How many violins of any size did we lend out from May to August 2024?",
+  "key": "14 (May 1, June 5, July 2, August 6), counting every violin size and no violas.",
+  "files": [
+   "Loans May 2024 (Dermot).md",
+   "loans-register-2024-06.md",
+   "2024-07_loan_register_CH.md",
+   "2024-08_loan_register_CH.md"
+  ]
+ },
+ {
+  "id": "Q30",
+  "q": "How many instruments were lent to Marsh Lane Primary from January to August 2024?",
+  "key": "15: January 3, February 2, March 4, April 0, May 4, June 2, July 0, August 0. The March figure includes cello S-062, which the register shows under Marsh Road Primary and which was corrected by email on 9 April 2024. Wrong: 14 (correction missed), or any count that mixes in Marsh Road Primary.",
+  "files": [
+   "loans-register-2024-01.md",
+   "loans-register-2024-02.md",
+   "loans-register-2024-03.md",
+   "loans-register-2024-04.md",
+   "Loans May 2024 (Dermot).md",
+   "loans-register-2024-06.md",
+   "2024-07_loan_register_CH.md",
+   "2024-08_loan_register_CH.md",
+   "email-march-register-corrections.md"
+  ]
+ },
+ {
+  "id": "Q31",
+  "q": "How many loans did we make in the first quarter of 2024? Please give each month and the total.",
+  "key": "January 23, February 19, March 22, total 64. March includes viola S-041, which is missing from the register and was added by email on 9 April 2024. Wrong: March 21 and total 63.",
+  "files": [
+   "loans-register-2024-01.md",
+   "loans-register-2024-02.md",
+   "loans-register-2024-03.md",
+   "email-march-register-corrections.md"
+  ]
+ },
+ {
+  "id": "Q32",
+  "q": "How many clarinets went through the workshop from January to September 2024, and what did the parts for them cost in total?",
+  "key": "15 clarinets (first quarter 6, second quarter 6, third quarter 3), parts £124.25 (£50.20 + £61.90 + £12.15).",
+  "files": [
+   "workshop-log-2024-Q1.md",
+   "Bench log Apr-Jun 2024 (Ines).md",
+   "workshop-log-2024-Q3.md"
+  ]
+ },
+ {
+  "id": "Q33",
+  "q": "How much did we spend on fuel for the van from January to September 2024?",
+  "key": "£912.23: £371.29 from January to April and £540.94 from May to September.",
+  "files": [
+   "van-log-jan-apr-2024.md",
+   "Van log May-Sept 2024.md"
+  ]
+ },
+ {
+  "id": "Q34",
+  "q": "On how many of the weekly readings from April to September 2024 was the humidity in the basement store outside the limits that applied at the time?",
+  "key": "9 of 27 readings: 2 April (44%), 13 May (56%), 8 July (56%), 22 July (56%), 29 July (60%), 5 August (57%), 12 August (57%), 27 August (57%), 30 September (56%). The limits since 1 March 2024 are 45 to 55% inclusive; the basement is Store B. Wrong: 0, which uses the old 40 to 60% range.",
+  "files": [
+   "memo-humidity-limits.md",
+   "storage-and-climate-policy-2021.md",
+   "meter-readings-apr-jun-2024.md",
+   "Meter readings Jul-Sep 2024.md"
+  ]
+ },
+ {
+  "id": "Q35",
+  "q": "Which three volunteers gave the most hours from April to June 2024, and how many hours each?",
+  "key": "1. Sunita Farrow 45.5 hours, 2. Joan Pettifer 44 hours, 3. Aled Morrow 41.5 hours. Wrong: adding the hours of Joan and John Pettifer together (John has 31.5).",
+  "files": [
+   "volunteer-hours-april-2024.md",
+   "volunteer hours MAY.md",
+   "volunteer-hours-2024-06.md"
+  ]
+ },
+ {
+  "id": "Q36",
+  "q": "Which borrowers still owed us money for damage on 24 September 2024, and how much each?",
+  "key": "Four borrowers, £182 in all: Coldmere High School £70, St Wendrin's School £54, Little Auben Village Band £36 (disputed), Fenwright College £22. Not owing: Tolswick Community Band (paid on 6 September), Marsh Road Primary (charge cancelled, headjoint found), Marsh Lane Primary (charge waived).",
+  "files": [
+   "damage-charges-register-2024.md",
+   "winifred-odds-and-ends-september.md"
+  ]
+ },
+ {
+  "id": "Q37",
+  "q": "What did Mrs Cordwell originally pay for her harp?",
+  "key": "Not recorded. The documents only give its valuation (£19,250 in June 2024) and the sum insured (£18,000). Either may be mentioned, but not as the purchase price.",
+  "files": [
+   "valuation-june-2024.md",
+   "insurance-endorsement-1.md"
+  ]
+ },
+ {
+  "id": "Q38",
+  "q": "What is our van's number plate?",
+  "key": "Not recorded. The hire agreement only says that the registration mark is to be advised on delivery. (The agreement number RVL-5506 is not the number plate.)",
+  "files": [
+   "van-hire-agreement-2023.md"
+  ]
+ },
+ {
+  "id": "Q39",
+  "q": "Who is going to examine our accounts for 2024?",
+  "key": "Not recorded: nobody had been appointed by the trustees' meeting of 18 September 2024. Mr Sallow, the previous examiner, has retired, and Odile Marchbanks was to bring names to the November meeting. Wrong: naming Mr Sallow or Odile as the examiner.",
+  "files": [
+   "minutes-2024-09-18.md"
+  ]
+ },
+ {
+  "id": "Q40",
+  "q": "How many visitors came to the open day on 8 June 2024?",
+  "key": "Not recorded. The newsletter only says that there were more than there were chairs, cups or shade for. Related figures that may be mentioned but are not the attendance: 31 people tried the tuba, the cakes made £312, at most 60 people were allowed on the ground floor.",
+  "files": [
+   "newsletter-summer-2024.md"
+  ]
+ }
+]

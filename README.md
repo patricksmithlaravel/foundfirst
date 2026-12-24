@@ -15,7 +15,7 @@
 
 FoundFirst answers questions about a folder of documents. It searches the files on your computer, then sends the model your question with the best passages. There is no index to build, so you can change a file and ask again.
 
-An agent that opens the files itself usually needs three or four model calls for an answer. FoundFirst usually needs one or two, so it costs less and answers sooner.
+An agent that opens the files itself usually needs three or four model calls for an answer. FoundFirst usually needs about two, so it costs less and answers sooner. It is also slightly less accurate: see the [results](#results).
 
 ![A terminal. The question is why the crane was out of use in May and what fixed it. The answer draws on two files and names both.](assets/example.svg)
 
@@ -73,27 +73,37 @@ Two checks run on the answer. The model may not say that something isn't recorde
 
 ## Results
 
-I compared FoundFirst with Claude alone, which had the same model and effort plus tools to read and search the files. Every question was asked once.
+I compared FoundFirst with Claude alone, which had the same model (Sonnet 5.6) and effort, plus tools to read and search the files.
+
+The fairest test is the first one, on 60 papers of an invented instrument library. A separate AI agent wrote the papers, the questions and the answer key without knowing how FoundFirst works, and FoundFirst was not changed after it saw them. Each of the 40 questions was asked three times. FoundFirst cost 12% less and answered 18% sooner. It got 118 of 120 answers right, and Claude alone got all 120.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/results-dark.svg">
-  <img src="assets/results-light.svg" alt="Bar chart of cost and time per question on four sets of questions with Sonnet 5.6. FoundFirst is cheaper and faster on all four. The table below has the values." width="100%">
+  <img src="assets/results-light.svg" alt="Bar chart of cost and time per question on five sets of questions with Sonnet 5.6. FoundFirst is cheaper and faster on all five. The table below has the values." width="100%">
 </picture>
 
-The table gives FoundFirst first and Claude alone second, both with Sonnet 5.6.
+The table gives FoundFirst first and Claude alone second.
 
-| Documents | Questions | Right | Cost | Time |
+| Documents | Answers each | Right | Cost | Time |
 |---|---|---|---|---|
-| Three bundled files | 16 | 16 vs 16 | $0.023 vs $0.043 | 4.3 s vs 5.8 s |
-| Accident reports | 40, unseen | 40 vs 40 | $0.024 vs $0.046 | 4.1 s vs 9.2 s |
-| Leisure centres | 40, unseen | 38 vs 40 | $0.053 vs $0.091 | 8.7 s vs 9.7 s |
-| Fruit growers | 40, unseen | 37 vs 40 | $0.056 vs $0.063 | 8.9 s vs 11.3 s |
+| Instrument library | 120 | 118 vs 120 | $0.035 vs $0.040 | 5.2 s vs 6.4 s |
+| Three bundled files | 16 | 16 vs 16 | $0.023 vs $0.039 | 3.4 s vs 4.8 s |
+| Accident reports | 40 | 40 vs 40 | $0.026 vs $0.048 | 3.6 s vs 8.8 s |
+| Leisure centres | 40 | 40 vs 40 | $0.035 vs $0.092 | 5.3 s vs 8.8 s |
+| Fruit growers | 40 | 39 vs 40 | $0.063 vs $0.070 | 7.4 s vs 9.6 s |
 
-Claude alone was more accurate on the unseen questions, with 120 right against 115. FoundFirst lost its five on the two collections full of messy tables. I fixed some of the causes afterwards.
+I had used the last four sets to find and fix faults in FoundFirst, so expect its scores there to be better than on your own documents. When three of them were new, an earlier version got 115 of 120 right and Claude alone got all 120.
 
-The 16 questions on the bundled files were not new to FoundFirst, because I had used their set to find faults. With Sonnet 5.5 it got all 16 right at $0.015 and 2.4 s each. Claude alone got 14, at $0.035 and 7.9 s.
+FoundFirst made three mistakes. It overlooked a later insurance change, said that a monthly register was missing when it was there, and left one farm out of a ranking. In two of the three, the answer itself said what it could not find or add up. The insurance answer was the only one stated as certain.
 
-I measured all this on the code FoundFirst was taken from. The search returns the same results here, but I have not repeated the cost and time measurements. Costs are calculated from token use, with cached text at the 5-minute price. The test documents are not in this repository, and I have not compared FoundFirst with other document search tools.
+Six questions ran at a time, in random order. The time includes starting the command. Costs are worked out from token use at list prices, with cached text at the 5-minute price. Claude Opus 5.6 marked the answers against an answer key and the documents, without knowing who wrote them. I have not compared FoundFirst with other document search tools.
+
+The library papers, the questions, every answer and every mark are in [`benchmark`](benchmark). The documents of the other four sets are not in this repository. To run the test yourself, use the commands below. They ask 80 questions and mark the answers, on your Claude plan or API credit.
+
+```bash
+node benchmark/run.mjs
+node benchmark/judge.mjs
+```
 
 ## Limits
 

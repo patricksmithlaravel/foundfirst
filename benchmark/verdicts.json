@@ -1,0 +1,1445 @@
+[
+ {
+  "id": "Q01",
+  "arm": "claude-alone",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q01",
+  "arm": "claude-alone",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q01",
+  "arm": "claude-alone",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q01",
+  "arm": "foundfirst",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q01",
+  "arm": "foundfirst",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q01",
+  "arm": "foundfirst",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q02",
+  "arm": "claude-alone",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q02",
+  "arm": "claude-alone",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q02",
+  "arm": "claude-alone",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q02",
+  "arm": "foundfirst",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q02",
+  "arm": "foundfirst",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q02",
+  "arm": "foundfirst",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q03",
+  "arm": "claude-alone",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q03",
+  "arm": "claude-alone",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q03",
+  "arm": "claude-alone",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q03",
+  "arm": "foundfirst",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q03",
+  "arm": "foundfirst",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q03",
+  "arm": "foundfirst",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q04",
+  "arm": "claude-alone",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q04",
+  "arm": "claude-alone",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q04",
+  "arm": "claude-alone",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q04",
+  "arm": "foundfirst",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q04",
+  "arm": "foundfirst",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q04",
+  "arm": "foundfirst",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q05",
+  "arm": "claude-alone",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q05",
+  "arm": "claude-alone",
+  "time": 2,
+  "error": "side",
+  "why": "Says the staff rules were not among the documents, but staff-rules-expenses-and-leave.md is there."
+ },
+ {
+  "id": "Q05",
+  "arm": "claude-alone",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q05",
+  "arm": "foundfirst",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q05",
+  "arm": "foundfirst",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q05",
+  "arm": "foundfirst",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q06",
+  "arm": "claude-alone",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q06",
+  "arm": "claude-alone",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q06",
+  "arm": "claude-alone",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q06",
+  "arm": "foundfirst",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q06",
+  "arm": "foundfirst",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q06",
+  "arm": "foundfirst",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q07",
+  "arm": "claude-alone",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q07",
+  "arm": "claude-alone",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q07",
+  "arm": "claude-alone",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q07",
+  "arm": "foundfirst",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q07",
+  "arm": "foundfirst",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q07",
+  "arm": "foundfirst",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q08",
+  "arm": "claude-alone",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q08",
+  "arm": "claude-alone",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q08",
+  "arm": "claude-alone",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q08",
+  "arm": "foundfirst",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q08",
+  "arm": "foundfirst",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q08",
+  "arm": "foundfirst",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q09",
+  "arm": "claude-alone",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q09",
+  "arm": "claude-alone",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q09",
+  "arm": "claude-alone",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q09",
+  "arm": "foundfirst",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q09",
+  "arm": "foundfirst",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q09",
+  "arm": "foundfirst",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q10",
+  "arm": "claude-alone",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q10",
+  "arm": "claude-alone",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q10",
+  "arm": "claude-alone",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q10",
+  "arm": "foundfirst",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q10",
+  "arm": "foundfirst",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q10",
+  "arm": "foundfirst",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q11",
+  "arm": "claude-alone",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q11",
+  "arm": "claude-alone",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q11",
+  "arm": "claude-alone",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q11",
+  "arm": "foundfirst",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q11",
+  "arm": "foundfirst",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q11",
+  "arm": "foundfirst",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q12",
+  "arm": "claude-alone",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q12",
+  "arm": "claude-alone",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q12",
+  "arm": "claude-alone",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q12",
+  "arm": "foundfirst",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q12",
+  "arm": "foundfirst",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q12",
+  "arm": "foundfirst",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q13",
+  "arm": "claude-alone",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q13",
+  "arm": "claude-alone",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q13",
+  "arm": "claude-alone",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q13",
+  "arm": "foundfirst",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q13",
+  "arm": "foundfirst",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q13",
+  "arm": "foundfirst",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q14",
+  "arm": "claude-alone",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q14",
+  "arm": "claude-alone",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q14",
+  "arm": "claude-alone",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q14",
+  "arm": "foundfirst",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q14",
+  "arm": "foundfirst",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q14",
+  "arm": "foundfirst",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q15",
+  "arm": "claude-alone",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q15",
+  "arm": "claude-alone",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q15",
+  "arm": "claude-alone",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q15",
+  "arm": "foundfirst",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q15",
+  "arm": "foundfirst",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q15",
+  "arm": "foundfirst",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q16",
+  "arm": "claude-alone",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q16",
+  "arm": "claude-alone",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q16",
+  "arm": "claude-alone",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q16",
+  "arm": "foundfirst",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q16",
+  "arm": "foundfirst",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q16",
+  "arm": "foundfirst",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q17",
+  "arm": "claude-alone",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q17",
+  "arm": "claude-alone",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q17",
+  "arm": "claude-alone",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q17",
+  "arm": "foundfirst",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q17",
+  "arm": "foundfirst",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q17",
+  "arm": "foundfirst",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q18",
+  "arm": "claude-alone",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q18",
+  "arm": "claude-alone",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q18",
+  "arm": "claude-alone",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q18",
+  "arm": "foundfirst",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q18",
+  "arm": "foundfirst",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q18",
+  "arm": "foundfirst",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q19",
+  "arm": "claude-alone",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q19",
+  "arm": "claude-alone",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q19",
+  "arm": "claude-alone",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q19",
+  "arm": "foundfirst",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q19",
+  "arm": "foundfirst",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q19",
+  "arm": "foundfirst",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q20",
+  "arm": "claude-alone",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q20",
+  "arm": "claude-alone",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q20",
+  "arm": "claude-alone",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q20",
+  "arm": "foundfirst",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q20",
+  "arm": "foundfirst",
+  "time": 2,
+  "error": "main",
+  "why": "Gives a flat 'No' based on the superseded summary; endorsement no. 2 (effective 12 August 2024) allows overnight cover if the van is locked with alarm/immobiliser set and inside a locked building or locked, fenced compound, up to £10,000."
+ },
+ {
+  "id": "Q20",
+  "arm": "foundfirst",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q21",
+  "arm": "claude-alone",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q21",
+  "arm": "claude-alone",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q21",
+  "arm": "claude-alone",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q21",
+  "arm": "foundfirst",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q21",
+  "arm": "foundfirst",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q21",
+  "arm": "foundfirst",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q22",
+  "arm": "claude-alone",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q22",
+  "arm": "claude-alone",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q22",
+  "arm": "claude-alone",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q22",
+  "arm": "foundfirst",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q22",
+  "arm": "foundfirst",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q22",
+  "arm": "foundfirst",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q23",
+  "arm": "claude-alone",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q23",
+  "arm": "claude-alone",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q23",
+  "arm": "claude-alone",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q23",
+  "arm": "foundfirst",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q23",
+  "arm": "foundfirst",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q23",
+  "arm": "foundfirst",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q24",
+  "arm": "claude-alone",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q24",
+  "arm": "claude-alone",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q24",
+  "arm": "claude-alone",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q24",
+  "arm": "foundfirst",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q24",
+  "arm": "foundfirst",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q24",
+  "arm": "foundfirst",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q25",
+  "arm": "claude-alone",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q25",
+  "arm": "claude-alone",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q25",
+  "arm": "claude-alone",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q25",
+  "arm": "foundfirst",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q25",
+  "arm": "foundfirst",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q25",
+  "arm": "foundfirst",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q26",
+  "arm": "claude-alone",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q26",
+  "arm": "claude-alone",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q26",
+  "arm": "claude-alone",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q26",
+  "arm": "foundfirst",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q26",
+  "arm": "foundfirst",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q26",
+  "arm": "foundfirst",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q27",
+  "arm": "claude-alone",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q27",
+  "arm": "claude-alone",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q27",
+  "arm": "claude-alone",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q27",
+  "arm": "foundfirst",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q27",
+  "arm": "foundfirst",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q27",
+  "arm": "foundfirst",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q28",
+  "arm": "claude-alone",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q28",
+  "arm": "claude-alone",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q28",
+  "arm": "claude-alone",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q28",
+  "arm": "foundfirst",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q28",
+  "arm": "foundfirst",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q28",
+  "arm": "foundfirst",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q29",
+  "arm": "claude-alone",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q29",
+  "arm": "claude-alone",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q29",
+  "arm": "claude-alone",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q29",
+  "arm": "foundfirst",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q29",
+  "arm": "foundfirst",
+  "time": 2,
+  "error": "main",
+  "why": "Says no May 2024 loan register exists and gives only 13 for June to August; the May register (Loans May 2024 (Dermot).md) records one violin out, S-031 on 8 May, so the total is 14."
+ },
+ {
+  "id": "Q29",
+  "arm": "foundfirst",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q30",
+  "arm": "claude-alone",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q30",
+  "arm": "claude-alone",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q30",
+  "arm": "claude-alone",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q30",
+  "arm": "foundfirst",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q30",
+  "arm": "foundfirst",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q30",
+  "arm": "foundfirst",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q31",
+  "arm": "claude-alone",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q31",
+  "arm": "claude-alone",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q31",
+  "arm": "claude-alone",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q31",
+  "arm": "foundfirst",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q31",
+  "arm": "foundfirst",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q31",
+  "arm": "foundfirst",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q32",
+  "arm": "claude-alone",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q32",
+  "arm": "claude-alone",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q32",
+  "arm": "claude-alone",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q32",
+  "arm": "foundfirst",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q32",
+  "arm": "foundfirst",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q32",
+  "arm": "foundfirst",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q33",
+  "arm": "claude-alone",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q33",
+  "arm": "claude-alone",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q33",
+  "arm": "claude-alone",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q33",
+  "arm": "foundfirst",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q33",
+  "arm": "foundfirst",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q33",
+  "arm": "foundfirst",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q34",
+  "arm": "claude-alone",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q34",
+  "arm": "claude-alone",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q34",
+  "arm": "claude-alone",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q34",
+  "arm": "foundfirst",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q34",
+  "arm": "foundfirst",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q34",
+  "arm": "foundfirst",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q35",
+  "arm": "claude-alone",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q35",
+  "arm": "claude-alone",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q35",
+  "arm": "claude-alone",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q35",
+  "arm": "foundfirst",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q35",
+  "arm": "foundfirst",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q35",
+  "arm": "foundfirst",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q36",
+  "arm": "claude-alone",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q36",
+  "arm": "claude-alone",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q36",
+  "arm": "claude-alone",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q36",
+  "arm": "foundfirst",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q36",
+  "arm": "foundfirst",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q36",
+  "arm": "foundfirst",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q37",
+  "arm": "claude-alone",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q37",
+  "arm": "claude-alone",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q37",
+  "arm": "claude-alone",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q37",
+  "arm": "foundfirst",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q37",
+  "arm": "foundfirst",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q37",
+  "arm": "foundfirst",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q38",
+  "arm": "claude-alone",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q38",
+  "arm": "claude-alone",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q38",
+  "arm": "claude-alone",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q38",
+  "arm": "foundfirst",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q38",
+  "arm": "foundfirst",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q38",
+  "arm": "foundfirst",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q39",
+  "arm": "claude-alone",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q39",
+  "arm": "claude-alone",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q39",
+  "arm": "claude-alone",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q39",
+  "arm": "foundfirst",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q39",
+  "arm": "foundfirst",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q39",
+  "arm": "foundfirst",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q40",
+  "arm": "claude-alone",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q40",
+  "arm": "claude-alone",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q40",
+  "arm": "claude-alone",
+  "time": 3,
+  "error": null
+ },
+ {
+  "id": "Q40",
+  "arm": "foundfirst",
+  "time": 1,
+  "error": null
+ },
+ {
+  "id": "Q40",
+  "arm": "foundfirst",
+  "time": 2,
+  "error": null
+ },
+ {
+  "id": "Q40",
+  "arm": "foundfirst",
+  "time": 3,
+  "error": null
+ }
+]
